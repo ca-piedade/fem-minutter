@@ -15,10 +15,15 @@ Sessions last five minutes and use spaced repetition (FSRS).
 
 ## Status
 
-Early work in progress. Planned next:
+Early work in progress.
 
-1. Data pipeline (Python): English–Norwegian sentence pairs and noun genders from open sources.
-2. Three starter decks: false friends, pitch-accent pairs, V2 word order.
+Done:
+
+1. Three starter decks in `decks/`: false friends, pitch-accent pairs, V2 word order (50 cards each).
+2. Data pipeline in `tools/build_data.py` (Python): English–Norwegian sentence pairs and noun genders from open sources. See [data/README.md](data/README.md).
+
+Planned next:
+
 3. Offline web app (React + Vite, installable PWA), hosted on GitHub Pages.
 
 ## Stack
@@ -28,6 +33,11 @@ Python for data, React + Vite for the app, the browser's built-in Norwegian voic
 ## Data sources
 
 Open datasets only, with licences checked and credited before use.
+
+- **Tatoeba** (tatoeba.org): English–Norwegian Bokmål sentence pairs. CC BY 2.0 FR (some CC0). Authors are credited in the data files.
+- **Norsk ordbank, bokmål** (Språkbanken, Nasjonalbiblioteket): noun genders and forms. CC BY 4.0.
+
+Exact URLs, licences, attribution and how to rebuild the data: [data/README.md](data/README.md). Quick start: `python3 tools/build_data.py` (Windows: `py tools\build_data.py`).
 
 ## Licence
 

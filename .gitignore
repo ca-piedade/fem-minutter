@@ -1,0 +1,11 @@
+# download cache and raw dumps (never commit)
+.cache/
+raw/
+*.bz2
+*.zip
+
+# generated, about 6 MB: rebuild with python3 tools/build_data.py
+data/noun_genders.csv
+
+__pycache__/
+*.pyc
