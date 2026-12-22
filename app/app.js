@@ -9,6 +9,11 @@
   };
 
   const STORAGE_KEY = "fem_minutter_v1";
+  const SCORES_API_URL = "https://kfspvkpfispmlylemxpp.supabase.co";
+  const SCORES_API_KEY = "sb_publishable_R0OuZqXIIsHbVvWrOGG25w_MRkPjdmo";
+  const XP_PER_CORRECT = 10;
+  const XP_CHECK_PASS_BONUS = 20;
+  const MAX_DAILY_XP = 5000;
   const SESSION_SECONDS = 300; // 5 minutes
   const MAX_EVENTS = 5000;
 
@@ -28,6 +33,14 @@
     const m = String(d.getMonth() + 1).padStart(2, "0");
     const day = String(d.getDate()).padStart(2, "0");
     return y + "-" + m + "-" + day;
+  }
+
+  function lisbonTodayKey(dateObj) {
+    try {
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Lisbon" }).format(dateObj || new Date());
+    } catch (e) {
+      return todayKey(dateObj);
+    }
   }
 
   function shuffle(arr) {
@@ -105,7 +118,10 @@
       seenSaveNotice: false,
       srs: {},
       reviewDays: [],
-      events: []
+      events: [],
+      dailyXp: {},
+      group: null,
+      pendingSyncDays: []
     };
   }
 
@@ -125,7 +141,10 @@
         seenSaveNotice: noticeFlag(parsed),
         srs: parsed.srs || {},
         reviewDays: Array.isArray(parsed.reviewDays) ? parsed.reviewDays : [],
-        events: Array.isArray(parsed.events) ? parsed.events : []
+        events: Array.isArray(parsed.events) ? parsed.events : [],
+        dailyXp: parsed.dailyXp && typeof parsed.dailyXp === "object" ? parsed.dailyXp : {},
+        group: parsed.group && typeof parsed.group === "object" && parsed.group.playerId && parsed.group.secret && parsed.group.inviteCode ? parsed.group : null,
+        pendingSyncDays: Array.isArray(parsed.pendingSyncDays) ? parsed.pendingSyncDays.filter(isDateKey) : []
       };
     } catch (e) {
       return defaultState();
@@ -418,6 +437,411 @@
     else if (currentView === "placement") renderPlacement(main);
   }
 
+
+  // ---------- Private Groups & Weekly Scores (optional, Supabase RPC) ----------
+  let leaderboardState = { loading: false, data: null, error: null };
+  let friendsNotice = null; // { kind: "ok"|"err"|"info", text: string, code?: string }
+  let syncInFlight = false;
+
+  function getUnitsCompletedCount() {
+    let n = 0;
+    for (const k of Object.keys(state.bestChecks || {})) {
+      if (state.bestChecks[k] && state.bestChecks[k].passed) n++;
+    }
+    return n;
+  }
+
+  async function supabaseRpc(fnName, payload) {
+    if (typeof fetch !== "function") {
+      throw new Error("Network requests are not available in this browser.");
+    }
+    const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 10000) : null;
+    try {
+      const res = await fetch(SCORES_API_URL + "/rest/v1/rpc/" + fnName, {
+        method: "POST",
+        headers: {
+          "apikey": SCORES_API_KEY,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload || {}),
+        signal: ctrl ? ctrl.signal : undefined
+      });
+      const text = await res.text();
+      let data = null;
+      try { data = text ? JSON.parse(text) : null; } catch (e) { data = text; }
+      if (!res.ok) {
+        const msg = (data && (data.message || data.hint || data.error)) || ("Server error (" + res.status + ")");
+        throw new Error(msg);
+      }
+      return data;
+    } catch (err) {
+      if (err && err.name === "AbortError") {
+        throw new Error("Request timed out — you may be offline.");
+      }
+      throw err;
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+
+  function queueDaySync(dayKey) {
+    if (!state.group || !isDateKey(dayKey)) return;
+    if (!Array.isArray(state.pendingSyncDays)) state.pendingSyncDays = [];
+    if (state.pendingSyncDays.indexOf(dayKey) === -1) {
+      state.pendingSyncDays.push(dayKey);
+      saveState();
+    }
+  }
+
+  async function flushScoreQueue() {
+    if (syncInFlight || !state.group || !Array.isArray(state.pendingSyncDays) || !state.pendingSyncDays.length) {
+      return;
+    }
+    if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+    syncInFlight = true;
+    try {
+      const pending = state.pendingSyncDays.slice();
+      const remaining = [];
+      const unitsCompleted = getUnitsCompletedCount();
+      const streak = computeStreak();
+      for (const day of pending) {
+        const rec = (state.dailyXp && state.dailyXp[day]) || { xp: 0, sessions: 0 };
+        try {
+          await supabaseRpc("submit_score", {
+            p_player_id: state.group.playerId,
+            p_secret: state.group.secret,
+            p_day: day,
+            p_xp: Math.min(MAX_DAILY_XP, Math.max(0, Number(rec.xp) || 0)),
+            p_sessions: Math.max(0, Number(rec.sessions) || 0),
+            p_units_completed: unitsCompleted,
+            p_streak: streak
+          });
+        } catch (e) {
+          remaining.push(day);
+        }
+      }
+      state.pendingSyncDays = remaining;
+      saveState();
+    } finally {
+      syncInFlight = false;
+    }
+  }
+
+  async function refreshLeaderboard() {
+    if (!state.group) return;
+    leaderboardState.loading = true;
+    leaderboardState.error = null;
+    updateFriendsDom();
+    try {
+      await flushScoreQueue();
+      const data = await supabaseRpc("get_leaderboard", {
+        p_invite_code: state.group.inviteCode,
+        p_player_id: state.group.playerId,
+        p_secret: state.group.secret
+      });
+      leaderboardState.loading = false;
+      leaderboardState.data = data;
+      leaderboardState.error = null;
+    } catch (err) {
+      leaderboardState.loading = false;
+      leaderboardState.error = (err && err.message) ? err.message : "Could not load leaderboard (you may be offline).";
+    }
+    updateFriendsDom();
+  }
+
+  function friendsHomeCardHtml() {
+    if (state.group) {
+      return (
+        '<div class="card friends-home" id="home-friends-card">' +
+          '<div>' +
+            '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
+              '<h3 style="margin:0;">Group: ' + escapeHtml(state.group.groupName) + '</h3>' +
+              '<span class="code-pill">' + escapeHtml(state.group.inviteCode) + '</span>' +
+            '</div>' +
+            '<p>Playing as <strong>' + escapeHtml(state.group.displayName) + '</strong> · Weekly points sync automatically when online.</p>' +
+          '</div>' +
+          '<button type="button" class="btn btn-secondary btn-sm" id="btn-home-friends">View leaderboard</button>' +
+        '</div>'
+      );
+    }
+    return (
+      '<div class="card friends-home" id="home-friends-card">' +
+        '<div>' +
+          '<h3 style="margin:0;">Play with friends</h3>' +
+          '<p>Join or create a private group for a weekly leaderboard. Optional — works 100% offline without one.</p>' +
+        '</div>' +
+        '<button type="button" class="btn btn-secondary btn-sm" id="btn-home-friends">Join or create group</button>' +
+      '</div>'
+    );
+  }
+
+  function buildFriendsSectionInnerHtml() {
+    const privacyLine = '<p class="friends-privacy">Only your display name and weekly points are shared with your group.</p>';
+    const noticeHtml = friendsNotice
+      ? '<div class="friends-msg ' + escapeHtml(friendsNotice.kind) + '" id="friends-msg">' +
+          escapeHtml(friendsNotice.text) +
+          (friendsNotice.code
+            ? ' <span class="code-pill">' + escapeHtml(friendsNotice.code) + '</span> ' +
+              '<button type="button" class="btn btn-secondary btn-sm" id="btn-copy-created-code" style="margin-left:6px;">Copy code</button>'
+            : '') +
+        '</div>'
+      : '';
+
+    if (!state.group) {
+      return (
+        '<h2>Play with friends</h2>' +
+        privacyLine +
+        '<div class="friends-grid">' +
+          '<form class="friends-panel" id="form-join-group" autocomplete="off">' +
+            '<h3>Join a group</h3>' +
+            '<label class="field-label" for="input-join-code">Invite code</label>' +
+            '<input type="text" class="text-input" id="input-join-code" placeholder="e.g. AB3K9M" maxlength="12" required>' +
+            '<label class="field-label" for="input-join-name">Your display name</label>' +
+            '<input type="text" class="text-input" id="input-join-name" placeholder="e.g. Xana" maxlength="30" required>' +
+            '<div class="btn-row" style="margin-top:12px;">' +
+              '<button type="submit" class="btn btn-primary btn-sm" id="btn-join-group">Join group</button>' +
+            '</div>' +
+          '</form>' +
+          '<form class="friends-panel" id="form-create-group" autocomplete="off">' +
+            '<h3>Create a group</h3>' +
+            '<label class="field-label" for="input-create-group-name">Group name</label>' +
+            '<input type="text" class="text-input" id="input-create-group-name" placeholder="e.g. Norwegian study group" maxlength="40" required>' +
+            '<label class="field-label" for="input-create-display-name">Your display name (optional — joins right away)</label>' +
+            '<input type="text" class="text-input" id="input-create-display-name" placeholder="e.g. Xana" maxlength="30">' +
+            '<div class="btn-row" style="margin-top:12px;">' +
+              '<button type="submit" class="btn btn-secondary btn-sm" id="btn-create-group">Create group</button>' +
+            '</div>' +
+          '</form>' +
+        '</div>' +
+        noticeHtml
+      );
+    }
+
+    const lb = leaderboardState.data;
+    const players = (lb && Array.isArray(lb.players)) ? lb.players : [];
+    const weekLabel = lb && lb.week_start && lb.week_end
+      ? 'This week (' + escapeHtml(lb.week_start) + ' to ' + escapeHtml(lb.week_end) + ', Lisbon time)'
+      : 'This week (Lisbon time)';
+
+    let tableHtml = '';
+    if (leaderboardState.loading && !players.length) {
+      tableHtml = '<p style="color:var(--ink-muted);margin:10px 0;">Loading weekly leaderboard…</p>';
+    } else if (leaderboardState.error && !players.length) {
+      tableHtml = '<div class="friends-msg err">' + escapeHtml(leaderboardState.error) + '</div>';
+    } else if (!players.length) {
+      tableHtml = '<p style="color:var(--ink-muted);margin:10px 0;">No scores yet this week. Finish a session to put points on the board!</p>';
+    } else {
+      tableHtml =
+        '<div style="overflow-x:auto;">' +
+          '<table class="data-table" id="leaderboard-table">' +
+            '<thead><tr><th>#</th><th>Player</th><th>Weekly XP</th><th>Streak</th><th>Units</th></tr></thead>' +
+            '<tbody>' +
+              players.map((p, idx) =>
+                '<tr class="' + (p.is_me ? 'is-me' : '') + '">' +
+                  '<td>' + (idx + 1) + '</td>' +
+                  '<td>' + escapeHtml(p.display_name) + (p.is_me ? ' (you)' : '') + '</td>' +
+                  '<td>' + Number(p.weekly_xp || 0) + ' XP</td>' +
+                  '<td>' + Number(p.streak || 0) + 'd</td>' +
+                  '<td>' + Number(p.units_completed || 0) + '/12</td>' +
+                '</tr>'
+              ).join('') +
+            '</tbody>' +
+          '</table>' +
+        '</div>';
+    }
+
+    const pendingNote = (state.pendingSyncDays && state.pendingSyncDays.length)
+      ? '<div class="friends-msg info">Offline scores queued (' + state.pendingSyncDays.length + ' day' + (state.pendingSyncDays.length === 1 ? '' : 's') + ') — will sync automatically when online.</div>'
+      : '';
+
+    return (
+      '<div class="friends-header">' +
+        '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">' +
+          '<h2 style="margin:0;">' + escapeHtml(state.group.groupName) + '</h2>' +
+          '<span class="code-pill" id="group-invite-code">' + escapeHtml(state.group.inviteCode) + '</span>' +
+          '<button type="button" class="btn btn-secondary btn-sm" id="btn-copy-code">Copy code</button>' +
+        '</div>' +
+        '<button type="button" class="btn btn-secondary btn-sm" id="btn-refresh-lb"' + (leaderboardState.loading ? ' disabled' : '') + '>' +
+          (leaderboardState.loading ? 'Refreshing…' : 'Refresh') +
+        '</button>' +
+      '</div>' +
+      privacyLine +
+      '<p style="font-size:0.86rem;margin:0 0 10px;"><strong>' + weekLabel + '</strong> · ' + XP_PER_CORRECT + ' XP per correct answer, +' + XP_CHECK_PASS_BONUS + ' XP per unit check passed.</p>' +
+      tableHtml +
+      pendingNote +
+      (leaderboardState.error && players.length ? '<div class="friends-msg err">' + escapeHtml(leaderboardState.error) + '</div>' : '') +
+      noticeHtml +
+      '<div class="friends-meta">' +
+        '<span>Playing as <strong>' + escapeHtml(state.group.displayName) + '</strong> · Included in Save copy / Load copy.</span>' +
+        '<button type="button" class="btn btn-danger btn-sm" id="btn-leave-group">Leave group</button>' +
+      '</div>'
+    );
+  }
+
+  function updateFriendsDom() {
+    const sec = document.getElementById("friends-section");
+    if (!sec) return;
+    sec.innerHTML = buildFriendsSectionInnerHtml();
+    bindFriendsEvents(sec);
+  }
+
+  function copyTextToClipboard(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast("Invite code copied!")).catch(() => showToast("Code: " + text));
+    } else {
+      showToast("Code: " + text);
+    }
+  }
+
+  function bindFriendsEvents(sec) {
+    const btnCopyCreated = sec.querySelector("#btn-copy-created-code");
+    if (btnCopyCreated && friendsNotice && friendsNotice.code) {
+      btnCopyCreated.addEventListener("click", () => copyTextToClipboard(friendsNotice.code));
+    }
+    const btnCopy = sec.querySelector("#btn-copy-code");
+    if (btnCopy && state.group) {
+      btnCopy.addEventListener("click", () => copyTextToClipboard(state.group.inviteCode));
+    }
+    const btnRefresh = sec.querySelector("#btn-refresh-lb");
+    if (btnRefresh) {
+      btnRefresh.addEventListener("click", () => {
+        friendsNotice = null;
+        refreshLeaderboard();
+      });
+    }
+    const btnLeave = sec.querySelector("#btn-leave-group");
+    if (btnLeave && state.group) {
+      btnLeave.addEventListener("click", async () => {
+        if (!confirm("Leave this group? Your local progress stays in this browser, and you will be removed from the group leaderboard.")) {
+          return;
+        }
+        const prevGroup = state.group;
+        state.group = null;
+        state.pendingSyncDays = [];
+        leaderboardState = { loading: false, data: null, error: null };
+        friendsNotice = { kind: "info", text: "You left " + prevGroup.groupName + "." };
+        saveState();
+        updateFriendsDom();
+        try {
+          await supabaseRpc("leave_group", {
+            p_player_id: prevGroup.playerId,
+            p_secret: prevGroup.secret
+          });
+        } catch (e) {
+          // Best-effort server cleanup; local state is already cleared.
+        }
+      });
+    }
+
+    const formJoin = sec.querySelector("#form-join-group");
+    if (formJoin) {
+      formJoin.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const codeEl = sec.querySelector("#input-join-code");
+        const nameEl = sec.querySelector("#input-join-name");
+        const btn = sec.querySelector("#btn-join-group");
+        const code = (codeEl.value || "").trim().toUpperCase();
+        const name = (nameEl.value || "").trim();
+        if (!code || !name) return;
+        btn.disabled = true;
+        btn.textContent = "Joining…";
+        friendsNotice = null;
+        try {
+          const rows = await supabaseRpc("join_group", {
+            p_invite_code: code,
+            p_display_name: name
+          });
+          const row = Array.isArray(rows) ? rows[0] : rows;
+          if (!row || !row.player_id || !row.player_secret) {
+            throw new Error("Unexpected response from server.");
+          }
+          state.group = {
+            groupId: row.group_id,
+            groupName: row.group_name,
+            inviteCode: row.invite_code,
+            playerId: row.player_id,
+            displayName: row.display_name,
+            secret: row.player_secret
+          };
+          const today = lisbonTodayKey();
+          if (state.dailyXp && state.dailyXp[today]) {
+            queueDaySync(today);
+          }
+          saveState();
+          friendsNotice = { kind: "ok", text: "Joined " + row.group_name + "!" };
+          showToast("Joined group!");
+          refreshLeaderboard();
+        } catch (err) {
+          friendsNotice = { kind: "err", text: (err && err.message) ? err.message : "Could not join group." };
+          updateFriendsDom();
+          const newCodeEl = sec.querySelector("#input-join-code");
+          const newNameEl = sec.querySelector("#input-join-name");
+          if (newCodeEl) newCodeEl.value = code;
+          if (newNameEl) newNameEl.value = name;
+        }
+      });
+    }
+
+    const formCreate = sec.querySelector("#form-create-group");
+    if (formCreate) {
+      formCreate.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const gNameEl = sec.querySelector("#input-create-group-name");
+        const dNameEl = sec.querySelector("#input-create-display-name");
+        const btn = sec.querySelector("#btn-create-group");
+        const gName = (gNameEl.value || "").trim();
+        const dName = (dNameEl.value || "").trim();
+        if (!gName) return;
+        btn.disabled = true;
+        btn.textContent = "Creating…";
+        friendsNotice = null;
+        try {
+          const rows = await supabaseRpc("create_group", { p_name: gName });
+          const grp = Array.isArray(rows) ? rows[0] : rows;
+          if (!grp || !grp.invite_code) {
+            throw new Error("Unexpected response from server.");
+          }
+          if (dName) {
+            const jRows = await supabaseRpc("join_group", {
+              p_invite_code: grp.invite_code,
+              p_display_name: dName
+            });
+            const row = Array.isArray(jRows) ? jRows[0] : jRows;
+            state.group = {
+              groupId: row.group_id,
+              groupName: row.group_name,
+              inviteCode: row.invite_code,
+              playerId: row.player_id,
+              displayName: row.display_name,
+              secret: row.player_secret
+            };
+            const today = lisbonTodayKey();
+            if (state.dailyXp && state.dailyXp[today]) {
+              queueDaySync(today);
+            }
+            saveState();
+            friendsNotice = { kind: "ok", text: "Group created! Share this invite code with friends:", code: grp.invite_code };
+            showToast("Group created!");
+            refreshLeaderboard();
+          } else {
+            friendsNotice = { kind: "ok", text: "Group \"" + grp.name + "\" created! Share this invite code:", code: grp.invite_code };
+            updateFriendsDom();
+            const joinCodeEl = sec.querySelector("#input-join-code");
+            if (joinCodeEl) joinCodeEl.value = grp.invite_code;
+          }
+        } catch (err) {
+          friendsNotice = { kind: "err", text: (err && err.message) ? err.message : "Could not create group." };
+          updateFriendsDom();
+        }
+      });
+    }
+  }
+
+  window.addEventListener("online", () => {
+    flushScoreQueue();
+  });
+
   function renderHome(root) {
     const stats = getOverallStats();
     const hasUnits = DATA.units && DATA.units.length > 0;
@@ -511,6 +935,7 @@
         '</div>';
     }
     html += '</div>';
+    html += friendsHomeCardHtml();
     html += saveReminderHtml();
 
     root.innerHTML = html;
@@ -519,6 +944,13 @@
     if (btnSave) btnSave.addEventListener("click", () => {
       setView("stats");
       const sec = document.getElementById("save-section");
+      if (sec) sec.scrollIntoView({ block: "start" });
+    });
+
+    const btnHomeFriends = document.getElementById("btn-home-friends");
+    if (btnHomeFriends) btnHomeFriends.addEventListener("click", () => {
+      setView("stats");
+      const sec = document.getElementById("friends-section");
       if (sec) sec.scrollIntoView({ block: "start" });
     });
 
@@ -702,6 +1134,9 @@
           '<tbody>' + (rowsHtml || '<tr><td colspan="4">No activity yet.</td></tr>') + '</tbody>' +
         '</table>' +
       '</div>' +
+      '<div class="card" id="friends-section" style="margin-bottom:20px;">' +
+        buildFriendsSectionInnerHtml() +
+      '</div>' +
       '<div class="card" id="save-section">' +
         '<h2>Save your progress</h2>' +
         '<p>Your progress stays only in this browser. Save a copy so you don\'t lose it or can continue on another computer.</p>' +
@@ -713,6 +1148,12 @@
           '<button type="button" class="btn btn-danger btn-sm" id="btn-reset" style="margin-left:auto;">Reset all progress</button>' +
         '</div>' +
       '</div>';
+
+    const friendsSec = document.getElementById("friends-section");
+    if (friendsSec) {
+      bindFriendsEvents(friendsSec);
+      if (state.group) refreshLeaderboard();
+    }
 
     document.getElementById("btn-export").addEventListener("click", exportProgress);
     document.getElementById("input-import").addEventListener("change", importProgress);
@@ -763,7 +1204,10 @@
           ...parsed,
           settings: { ...base.settings, ...(parsed.settings || {}) },
           lastExport: isDateKey(parsed.lastExport) ? parsed.lastExport : null,
-          seenSaveNotice: noticeFlag(parsed)
+          seenSaveNotice: noticeFlag(parsed),
+          dailyXp: parsed.dailyXp && typeof parsed.dailyXp === "object" ? parsed.dailyXp : {},
+          group: parsed.group && typeof parsed.group === "object" && parsed.group.playerId && parsed.group.secret && parsed.group.inviteCode ? parsed.group : null,
+          pendingSyncDays: Array.isArray(parsed.pendingSyncDays) ? parsed.pendingSyncDays.filter(isDateKey) : []
         };
         saveState();
         input.value = "";
@@ -836,7 +1280,7 @@
           '<li><strong>Tatoeba</strong> (<code>tatoeba.org</code>): English–Norwegian Bokmål sentence pairs, used under <strong>CC BY 2.0 FR</strong> (some CC0).</li>' +
           '<li><strong>Norsk ordbank, bokmål</strong> (Språkbanken, Nasjonalbiblioteket): noun genders and inflection forms, used under <strong>CC BY 4.0</strong>.</li>' +
         '</ul>' +
-        '<p style="margin-bottom:0;font-size:0.88rem;">All learning progress is stored locally in your browser via <code>localStorage</code> under key <code>' + STORAGE_KEY + '</code>. Use <em>Save copy</em> and <em>Load copy</em> on the Stats page to back it up or move it to another computer.</p>' +
+        '<p style="margin-bottom:0;font-size:0.88rem;">All learning progress is stored locally in your browser via <code>localStorage</code> under key <code>' + STORAGE_KEY + '</code>. Use <em>Save copy</em> and <em>Load copy</em> on the Stats page to back it up or move it to another computer. Optional private groups share only your display name and weekly points (' + XP_PER_CORRECT + ' XP per correct answer, +' + XP_CHECK_PASS_BONUS + ' XP per unit check passed).</p>' +
       '</div>';
 
     document.getElementById("btn-test-voice").addEventListener("click", () => {
@@ -1510,21 +1954,39 @@
     session.finished = true;
     stopTimer();
 
+    const total = session.results.length;
+    const score = session.results.filter((r) => r.correct).length;
+    let checkPassed = false;
+
     if (session.mode === "check" && session.unitNum) {
-      const total = session.results.length;
-      const score = session.results.filter((r) => r.correct).length;
       const passMark = Math.max(1, Math.ceil(total * 0.75));
-      const passed = score >= passMark;
+      checkPassed = score >= passMark;
       const prev = state.bestChecks[session.unitNum];
-      if (!prev || score > prev.score || (passed && !prev.passed)) {
-        state.bestChecks[session.unitNum] = { score: score, total: total, passed: passed, ts: Date.now() };
+      if (!prev || score > prev.score || (checkPassed && !prev.passed)) {
+        state.bestChecks[session.unitNum] = { score: score, total: total, passed: checkPassed, ts: Date.now() };
       }
-      if (passed) {
+      if (checkPassed) {
         const nextUnit = (DATA.units || []).find((u) => u.unit === session.unitNum + 1);
         if (nextUnit) unlockUnit(nextUnit.unit);
       }
-      saveState();
     }
+
+    const earnedXp = score * XP_PER_CORRECT + (checkPassed ? XP_CHECK_PASS_BONUS : 0);
+    session.earnedXp = earnedXp;
+    const day = lisbonTodayKey();
+    if (!state.dailyXp || typeof state.dailyXp !== "object") state.dailyXp = {};
+    const prevDay = state.dailyXp[day] || { xp: 0, sessions: 0 };
+    state.dailyXp[day] = {
+      xp: Math.min(MAX_DAILY_XP, (Number(prevDay.xp) || 0) + earnedXp),
+      sessions: (Number(prevDay.sessions) || 0) + 1
+    };
+    saveState();
+
+    if (state.group) {
+      queueDaySync(day);
+      flushScoreQueue();
+    }
+
     render();
   }
 
@@ -1564,7 +2026,7 @@
             (isCheck ? (passed ? 'Quick check passed!' : 'Keep practicing') : 'Session complete') +
           '</span>' +
           '<h1 style="margin-top:10px;">' + escapeHtml(session.title) + '</h1>' +
-          '<p style="font-size:1.05rem;">Score: <strong>' + correct + ' / ' + total + ' (' + pct + '%)</strong> · Time: <strong>' + formatTime(session.elapsedSec) + '</strong> · Streak: <strong>' + streak + ' ' + (streak === 1 ? 'day' : 'days') + '</strong></p>' +
+          '<p style="font-size:1.05rem;">Score: <strong>' + correct + ' / ' + total + ' (' + pct + '%)</strong> · <strong>+' + (session.earnedXp || 0) + ' XP</strong> · Time: <strong>' + formatTime(session.elapsedSec) + '</strong> · Streak: <strong>' + streak + ' ' + (streak === 1 ? 'day' : 'days') + '</strong></p>' +
           (isCheck
             ? (passed
                 ? '<p style="color:var(--green);font-weight:600;">' + (nextUnit ? 'Unit ' + nextUnit.unit + ' (' + escapeHtml(nextUnit.title_en) + ') is now unlocked!' : 'You passed the final unit check!') + '</p>'

@@ -870,3 +870,96 @@ p {
 .save-notice { margin-top: 16px; text-align: center; border-style: dashed; }
 .save-notice p { margin: 0 0 10px; font-size: 0.92rem; color: var(--ink-muted); }
 .save-notice .btn-row { justify-content: center; }
+
+/* Play with friends & weekly leaderboard */
+.friends-home {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.friends-home p { margin: 4px 0 0; font-size: 0.88rem; color: var(--ink-muted); }
+.friends-privacy {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+}
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.friends-panel {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+.friends-panel h3 { margin: 0 0 10px; font-size: 1rem; }
+.field-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin: 8px 0 4px;
+}
+.text-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.94rem;
+}
+.text-input:focus {
+  outline: 2px solid var(--navy);
+  outline-offset: 1px;
+}
+.friends-msg {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+}
+.friends-msg.ok { background: var(--green-soft); color: var(--green); }
+.friends-msg.err { background: var(--red-soft); color: var(--red); }
+.friends-msg.info { background: var(--surface-soft); color: var(--ink-muted); }
+.friends-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.code-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--navy);
+  letter-spacing: 0.06em;
+}
+.data-table tr.is-me td {
+  background: var(--green-soft);
+  font-weight: 700;
+}
+.friends-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
