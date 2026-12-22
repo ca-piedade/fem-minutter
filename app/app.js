@@ -1091,6 +1091,8 @@
           (!isListen && item.audio_nb ? renderAudioBar(item.audio_nb, "Listen") : '') +
           '<div class="feedback-box ' + (session.wasCorrect ? 'ok' : 'bad') + '">' +
             '<div class="feedback-title">' + (session.wasCorrect ? 'Correct!' : 'Answer: ' + escapeHtml(item.answer_nb)) + '</div>' +
+            (isListen && item.audio_nb && normalizeText(item.audio_nb) !== normalizeText(item.answer_nb)
+              ? '<div class="feedback-note"><strong>You heard:</strong> ' + escapeHtml(item.audio_nb) + '</div>' : '') +
             (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
           '</div>' +
           '<div style="margin-top:16px;"><button type="button" class="btn btn-primary btn-lg" id="btn-next-item">Next →</button></div>';
