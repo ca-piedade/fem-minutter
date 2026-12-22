@@ -51,6 +51,11 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] "Load copy" asks "This replaces your current progress. Continue?" first. Cancelling changes nothing and the same file can be chosen again.
 - [x] The date of the last saved copy is stored as `lastExport` (YYYY-MM-DD). A small muted line at the bottom of the home screen shows "Last saved copy: today / N days ago" or "No saved copy yet", with a link to the save section. It only shows once the learner has some progress.
 
+## New-user clarity (22 Dec 2026)
+
+- [x] Entry screen (no progress yet): small muted line "Already started on another computer or browser? Load your saved copy." The link opens the Load copy file picker, with the same checks and confirmation. After loading, the user lands on the normal home screen.
+- [x] One-time notice at the end of the first completed session, with "Save copy now" and "Got it". Stored as `seenSaveNotice` in the saved state and in copies. A copy that already has it set will not show the notice again. Older data without the flag counts as seen if the user already has progress.
+
 ## Running card totals
 
 | Part | Items |

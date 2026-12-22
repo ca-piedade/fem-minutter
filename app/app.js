@@ -77,6 +77,13 @@
   }
 
   // ---------- Persistence ----------
+  // The one-time "save a copy" notice: keep the stored flag; for older data without the flag,
+  // treat anyone who already has progress as having seen it.
+  function noticeFlag(parsed) {
+    if (typeof parsed.seenSaveNotice === "boolean") return parsed.seenSaveNotice;
+    return !!parsed.srs && typeof parsed.srs === "object" && Object.keys(parsed.srs).length > 0;
+  }
+
   function isDateKey(v) {
     return typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
   }
@@ -95,6 +102,7 @@
       bestChecks: {},
       placementResult: null,
       lastExport: null,
+      seenSaveNotice: false,
       srs: {},
       reviewDays: [],
       events: []
@@ -114,6 +122,7 @@
         unlockedUnits: Array.isArray(parsed.unlockedUnits) && parsed.unlockedUnits.length ? parsed.unlockedUnits : [1],
         bestChecks: parsed.bestChecks || {},
         lastExport: isDateKey(parsed.lastExport) ? parsed.lastExport : null,
+        seenSaveNotice: noticeFlag(parsed),
         srs: parsed.srs || {},
         reviewDays: Array.isArray(parsed.reviewDays) ? parsed.reviewDays : [],
         events: Array.isArray(parsed.events) ? parsed.events : []
@@ -461,7 +470,11 @@
               ? '<p style="margin-top:10px;margin-bottom:0;font-size:0.85rem;">Last result: suggested <strong>Unit ' + state.placementResult.suggestedUnit + '</strong> (' + state.placementResult.score + '/' + state.placementResult.total + ').</p>'
               : '') +
           '</div>' +
-        '</div>';
+        '</div>' +
+        (!hasAnyProgress()
+          ? '<p class="load-hint">Already started on another computer or browser? <button type="button" class="link-btn" id="btn-load-home">Load your saved copy</button>.' +
+            '<input type="file" id="input-import-home" accept=".json,application/json" style="display:none;"></p>'
+          : '');
     } else {
       html +=
         '<div class="card" style="margin-bottom:16px;">' +
@@ -508,6 +521,13 @@
       const sec = document.getElementById("save-section");
       if (sec) sec.scrollIntoView({ block: "start" });
     });
+
+    const btnLoadHome = document.getElementById("btn-load-home");
+    const inLoadHome = document.getElementById("input-import-home");
+    if (btnLoadHome && inLoadHome) {
+      btnLoadHome.addEventListener("click", () => inLoadHome.click());
+      inLoadHome.addEventListener("change", importProgress);
+    }
 
     const btnBeg = document.getElementById("btn-start-beginner");
     if (btnBeg && hasUnits) btnBeg.addEventListener("click", () => startUnitSession(DATA.units[0].unit, "unit"));
@@ -742,7 +762,8 @@
           ...base,
           ...parsed,
           settings: { ...base.settings, ...(parsed.settings || {}) },
-          lastExport: isDateKey(parsed.lastExport) ? parsed.lastExport : null
+          lastExport: isDateKey(parsed.lastExport) ? parsed.lastExport : null,
+          seenSaveNotice: noticeFlag(parsed)
         };
         saveState();
         input.value = "";
@@ -1518,6 +1539,24 @@
     const missed = session.results.filter((r) => !r.correct);
     const streak = computeStreak();
 
+    // One-time notice after the very first completed session.
+    if (session.showSaveNotice === undefined) {
+      session.showSaveNotice = !state.seenSaveNotice;
+      if (session.showSaveNotice) {
+        state.seenSaveNotice = true;
+        saveState();
+      }
+    }
+    const saveNoticeHtml = session.showSaveNotice
+      ? '<div class="card save-notice" id="save-notice">' +
+          '<p>Your progress is saved in this browser only. Use Save copy to keep a backup or continue on another computer.</p>' +
+          '<div class="btn-row">' +
+            '<button type="button" class="btn btn-primary btn-sm" id="btn-notice-save">Save copy now</button>' +
+            '<button type="button" class="btn btn-secondary btn-sm" id="btn-notice-ok">Got it</button>' +
+          '</div>' +
+        '</div>'
+      : '';
+
     root.innerHTML =
       '<div class="session-shell">' +
         '<div class="card" style="text-align:center;padding:28px 24px;">' +
@@ -1539,6 +1578,7 @@
             '<button type="button" class="btn btn-secondary" id="btn-back-done">' + (session.mode === "deck" ? 'Back to Side practice' : 'Back to Path') + '</button>' +
           '</div>' +
         '</div>' +
+        saveNoticeHtml +
         (missed.length
           ? '<div class="card" style="margin-top:16px;"><h3>Items to review (' + missed.length + ')</h3><ul style="margin:8px 0 0;padding-left:20px;">' +
               missed.map((m) =>
@@ -1550,6 +1590,16 @@
             '</ul></div>'
           : '') +
       '</div>';
+
+    const dismissNotice = () => {
+      session.showSaveNotice = false;
+      const n = document.getElementById("save-notice");
+      if (n) n.remove();
+    };
+    const noticeSave = document.getElementById("btn-notice-save");
+    if (noticeSave) noticeSave.addEventListener("click", () => { exportProgress(); dismissNotice(); });
+    const noticeOk = document.getElementById("btn-notice-ok");
+    if (noticeOk) noticeOk.addEventListener("click", dismissNotice);
 
     const nextU = document.getElementById("btn-go-next-unit");
     if (nextU && nextUnit) nextU.addEventListener("click", () => startUnitSession(nextUnit.unit, "unit"));
