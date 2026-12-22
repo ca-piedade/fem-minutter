@@ -1,59 +1,68 @@
 # Fem minutter
 
-A five-minute, audio-first trainer for English speakers learning Norwegian (Bokmål), built for busy adults.
+A five-minute, audio-first Norwegian (Bokmål) trainer for English speakers.
 
-Most apps teach vocabulary. Fem minutter goes after the things English speakers actually struggle with:
+## ▶ [Open the app](https://ca-piedade.github.io/fem-minutter/)
 
-- **Pitch accent** – minimal pairs that differ only in melody (*tanken* "the tank" vs *tanken* "the thought").
-- **æ, ø, å** – short sound drills, slow then natural speed.
-- **Noun gender** – *en*, *ei*, *et*, learned by sound and colour.
-- **V2 word order** – the verb comes second (*I dag spiser jeg fisk*).
-- **False friends** – *gift*, *fart*, *rar*, *brav*, *eventuelt*, *aktuell*...
-- **Listening** – a speed ladder (slow, normal, fast) and a hands-free mode.
+[![Open the app](https://img.shields.io/badge/%E2%96%B6%20Open%20the%20app-ca--piedade.github.io%2Ffem--minutter-2ea44f?style=for-the-badge)](https://ca-piedade.github.io/fem-minutter/)
 
-Sessions last five minutes and use spaced repetition (FSRS).
+**Works on phone and computer — free, no install, no account.**
 
-## How to try it (offline, no install)
+Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click **Download raw file**) and open it in your browser.
 
-The app is bundled as a single offline HTML file: [`app/fem-minutter.html`](app/fem-minutter.html).
+## What's inside
 
-1. Open [`app/fem-minutter.html`](app/fem-minutter.html) on GitHub and click **Download raw file** (top right of the file view).
-2. Double-click the downloaded `fem-minutter.html` file to open it in Chrome or Edge. No server, npm, or install needed.
-3. For Norwegian audio on Windows: *Settings › Time & language › Speech › Manage voices › Add voices › Norwegian (Bokmål)*, then reopen the file.
+- **12 units, A1–A2:**
+  1. Sounds & greetings
+  2. Numbers & basic words
+  3. Gender: en, ei, et
+  4. Present tense
+  5. Word order (V2)
+  6. Questions
+  7. Nouns in full
+  8. Past & future
+  9. Modal verbs
+  10. Adjective agreement
+  11. Linked sentences
+  12. Everyday scenarios
+- Each unit ends with a short quick check; pass it to unlock the next unit.
+- **Placement test** with an "I don't know" button, or start from scratch as a complete beginner.
+- **Side practice decks:** false friends (*gift*, *fart*, *rar*, *eventuelt*, *aktuell*…), pitch accent, and V2 word order.
+- **5-minute sessions** with spaced repetition (a simple SM-2-style scheduler: items you miss come back sooner).
+- Exercise types: flashcards (Again / Good / Easy), listening, multiple choice, and word ordering.
+- **Audio** through your browser's Norwegian voice, at 3 speeds.
+- Card direction: EN → NO, NO → EN, or mixed. Feedback shows the English translation.
+- **Play with friends (optional):** join a private group with an invite code and see a weekly leaderboard. Only your display name and weekly points are shared.
+- **Save copy / Load copy** to back up your progress or move it to another device.
 
-To rebuild the HTML file after editing decks or units (Python 3.9+, standard library only):
+## Tips
+
+- Your progress is saved **in this browser only**. Use **Save copy** to keep a backup, then **Load copy** on another phone, computer or browser.
+- No sound? Add a Norwegian voice to your device, then reopen the app:
+  - **Windows:** Settings › Time & language › Speech › Manage voices › Add voices › Norwegian (Bokmål)
+  - **Android:** Settings › Text-to-speech › Google engine › Install voice data › Norsk Bokmål (names vary by phone)
+  - **iPhone:** Settings › Accessibility › Spoken Content › Voices › Norwegian
+
+## For developers
+
+The app is a single offline HTML file built from the decks and units. To rebuild it (Python 3.9+, standard library only):
 
 ```
 python3 tools/build_app.py
 ```
 (Windows: `py tools\build_app.py`)
 
-## Status
+- Data pipeline: `python3 tools/build_data.py` (Windows: `py tools\build_data.py`) builds English–Norwegian sentence pairs and noun genders from open sources. See [data/README.md](data/README.md).
+- Decks and their format: [decks/README.md](decks/README.md).
+- Progress, groups/scores design and language review notes: [docs/](docs/).
 
-Early work in progress.
+## Data sources & licence
 
-Done:
-
-1. Three starter decks in `decks/`: false friends, pitch-accent pairs, V2 word order (50 cards each).
-2. Data pipeline in `tools/build_data.py` (Python): English–Norwegian sentence pairs and noun genders from open sources. See [data/README.md](data/README.md).
-
-Planned next:
-
-3. Offline web app (React + Vite, installable PWA), hosted on GitHub Pages.
-
-## Stack
-
-Python for data, React + Vite for the app, the browser's built-in Norwegian voice for audio. No server, no accounts, no paid APIs.
-
-## Data sources
-
-Open datasets only, with licences checked and credited before use.
+Open datasets only, with licences checked and credited.
 
 - **Tatoeba** (tatoeba.org): English–Norwegian Bokmål sentence pairs. CC BY 2.0 FR (some CC0). Authors are credited in the data files.
 - **Norsk ordbank, bokmål** (Språkbanken, Nasjonalbiblioteket): noun genders and forms. CC BY 4.0.
 
-Exact URLs, licences, attribution and how to rebuild the data: [data/README.md](data/README.md). Quick start: `python3 tools/build_data.py` (Windows: `py tools\build_data.py`).
-
-## Licence
+Details and attribution: [data/README.md](data/README.md).
 
 Code under the MIT licence. Data keeps the licence of its source.
