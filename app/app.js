@@ -77,6 +77,10 @@
   }
 
   // ---------- Persistence ----------
+  function isDateKey(v) {
+    return typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+  }
+
   function defaultState() {
     return {
       version: 1,
@@ -90,6 +94,7 @@
       unlockedUnits: [1],
       bestChecks: {},
       placementResult: null,
+      lastExport: null,
       srs: {},
       reviewDays: [],
       events: []
@@ -108,6 +113,7 @@
         settings: { ...base.settings, ...(parsed.settings || {}) },
         unlockedUnits: Array.isArray(parsed.unlockedUnits) && parsed.unlockedUnits.length ? parsed.unlockedUnits : [1],
         bestChecks: parsed.bestChecks || {},
+        lastExport: isDateKey(parsed.lastExport) ? parsed.lastExport : null,
         srs: parsed.srs || {},
         reviewDays: Array.isArray(parsed.reviewDays) ? parsed.reviewDays : [],
         events: Array.isArray(parsed.events) ? parsed.events : []
@@ -492,8 +498,16 @@
         '</div>';
     }
     html += '</div>';
+    html += saveReminderHtml();
 
     root.innerHTML = html;
+
+    const btnSave = document.getElementById("btn-go-save");
+    if (btnSave) btnSave.addEventListener("click", () => {
+      setView("stats");
+      const sec = document.getElementById("save-section");
+      if (sec) sec.scrollIntoView({ block: "start" });
+    });
 
     const btnBeg = document.getElementById("btn-start-beginner");
     if (btnBeg && hasUnits) btnBeg.addEventListener("click", () => startUnitSession(DATA.units[0].unit, "unit"));
@@ -668,12 +682,12 @@
           '<tbody>' + (rowsHtml || '<tr><td colspan="4">No activity yet.</td></tr>') + '</tbody>' +
         '</table>' +
       '</div>' +
-      '<div class="card">' +
-        '<h2>Backup &amp; Restore</h2>' +
-        '<p>Your progress is saved locally in this browser (<code>localStorage</code>). Export a JSON backup anytime to move progress to another computer or keep a safe copy.</p>' +
+      '<div class="card" id="save-section">' +
+        '<h2>Save your progress</h2>' +
+        '<p>Your progress stays only in this browser. Save a copy so you don\'t lose it or can continue on another computer.</p>' +
         '<div class="btn-row">' +
-          '<button type="button" class="btn btn-primary" id="btn-export">Export progress (.json)</button>' +
-          '<label class="btn btn-secondary" style="cursor:pointer;">Import progress (.json)' +
+          '<button type="button" class="btn btn-primary" id="btn-export">Save copy</button>' +
+          '<label class="btn btn-secondary" style="cursor:pointer;">Load copy' +
             '<input type="file" id="input-import" accept=".json,application/json" style="display:none;">' +
           '</label>' +
           '<button type="button" class="btn btn-danger btn-sm" id="btn-reset" style="margin-left:auto;">Reset all progress</button>' +
@@ -683,7 +697,7 @@
     document.getElementById("btn-export").addEventListener("click", exportProgress);
     document.getElementById("input-import").addEventListener("change", importProgress);
     document.getElementById("btn-reset").addEventListener("click", () => {
-      if (confirm("Reset all your Fem minutter progress, streak, and unlocked units? Consider exporting a backup first.")) {
+      if (confirm("Reset all your Fem minutter progress, streak, and unlocked units? Consider saving a copy first.")) {
         state = defaultState();
         saveState();
         showToast("Progress reset.");
@@ -693,6 +707,8 @@
   }
 
   function exportProgress() {
+    state.lastExport = todayKey();
+    saveState();
     const payload = JSON.stringify(state, null, 2);
     const blob = new Blob([payload], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -703,11 +719,12 @@
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    showToast("Progress exported.");
+    showToast("Copy saved.");
   }
 
   function importProgress(ev) {
-    const file = ev.target.files && ev.target.files[0];
+    const input = ev.target;
+    const file = input.files && input.files[0];
     if (!file) return;
     const reader = new FileReader();
     reader.onload = () => {
@@ -716,20 +733,55 @@
         if (!parsed || typeof parsed !== "object" || typeof parsed.srs !== "object") {
           throw new Error("Invalid backup format");
         }
+        if (!confirm("This replaces your current progress. Continue?")) {
+          input.value = "";
+          return;
+        }
         const base = defaultState();
         state = {
           ...base,
           ...parsed,
-          settings: { ...base.settings, ...(parsed.settings || {}) }
+          settings: { ...base.settings, ...(parsed.settings || {}) },
+          lastExport: isDateKey(parsed.lastExport) ? parsed.lastExport : null
         };
         saveState();
-        showToast("Progress imported!");
+        input.value = "";
+        showToast("Copy loaded!");
         render();
       } catch (e) {
-        alert("Could not import that file. Make sure it is a Fem minutter JSON backup.");
+        input.value = "";
+        alert("Could not load that file. Make sure it is a Fem minutter copy (.json) you saved earlier.");
       }
     };
+    reader.onerror = () => { input.value = ""; };
     reader.readAsText(file);
+  }
+
+  function daysSince(dateKey) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateKey || "");
+    if (!m) return null;
+    const then = new Date(+m[1], +m[2] - 1, +m[3]);
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.max(0, Math.round((today - then) / 86400000));
+  }
+
+  function hasAnyProgress() {
+    return Object.keys(state.srs || {}).length > 0 ||
+      (state.reviewDays || []).length > 0 ||
+      Object.keys(state.bestChecks || {}).length > 0 ||
+      !!state.placementResult ||
+      (state.unlockedUnits || [1]).some((n) => n > 1);
+  }
+
+  function saveReminderHtml() {
+    if (!hasAnyProgress()) return "";
+    const d = daysSince(state.lastExport);
+    const txt = d === null ? "No saved copy yet"
+      : d === 0 ? "Last saved copy: today"
+      : d === 1 ? "Last saved copy: 1 day ago"
+      : "Last saved copy: " + d + " days ago";
+    return '<p class="save-reminder" id="save-reminder">' + txt + ' · <button type="button" class="link-btn" id="btn-go-save">Save a copy</button></p>';
   }
 
   function renderAbout(root) {
@@ -763,7 +815,7 @@
           '<li><strong>Tatoeba</strong> (<code>tatoeba.org</code>): English–Norwegian Bokmål sentence pairs, used under <strong>CC BY 2.0 FR</strong> (some CC0).</li>' +
           '<li><strong>Norsk ordbank, bokmål</strong> (Språkbanken, Nasjonalbiblioteket): noun genders and inflection forms, used under <strong>CC BY 4.0</strong>.</li>' +
         '</ul>' +
-        '<p style="margin-bottom:0;font-size:0.88rem;">All learning progress is stored locally in your browser via <code>localStorage</code> under key <code>' + STORAGE_KEY + '</code>.</p>' +
+        '<p style="margin-bottom:0;font-size:0.88rem;">All learning progress is stored locally in your browser via <code>localStorage</code> under key <code>' + STORAGE_KEY + '</code>. Use <em>Save copy</em> and <em>Load copy</em> on the Stats page to back it up or move it to another computer.</p>' +
       '</div>';
 
     document.getElementById("btn-test-voice").addEventListener("click", () => {

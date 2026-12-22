@@ -45,6 +45,12 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 - [x] Placement test: every question now has an "I don't know" button (added by the app, not in `placement.csv`). It counts as unanswered for that unit, shows "No problem, we'll cover this" instead of a wrong-answer message, and moves on. Answering "I don't know" to everything suggests Unit 1.
 
+## Save and load copy (22 Dec 2026)
+
+- [x] The Stats card is now "Save your progress", with a plain-language help line and the buttons "Save copy" and "Load copy". The file is still `fem-minutter-progress-YYYY-MM-DD.json`. Reset is unchanged.
+- [x] "Load copy" asks "This replaces your current progress. Continue?" first. Cancelling changes nothing and the same file can be chosen again.
+- [x] The date of the last saved copy is stored as `lastExport` (YYYY-MM-DD). A small muted line at the bottom of the home screen shows "Last saved copy: today / N days ago" or "No saved copy yet", with a link to the save section. It only shows once the learner has some progress.
+
 ## Running card totals
 
 | Part | Items |

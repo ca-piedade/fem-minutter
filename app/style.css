@@ -859,3 +859,8 @@ p {
   background: var(--surface);
   border: 1px solid var(--border);
 }
+
+/* Save-copy reminder (home) */
+.save-reminder { margin: 20px 0 0; text-align: center; font-size: 0.85rem; color: var(--ink-muted); }
+.link-btn { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
+.link-btn:hover { opacity: 0.8; }
