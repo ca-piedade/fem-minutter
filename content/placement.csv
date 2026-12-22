@@ -1,0 +1,15 @@
+id,unit,skill,question_en,audio_nb,options,answer
+p01,1,greetings,What does this mean?,God morgen,Good morning|Good night|Goodbye,Good morning
+p02,1,sounds,Which word starts with the 'sh' sound?,,kjole|ski|kino,ski
+p03,2,numbers,Which number do you hear?,femten,5|50|15,15
+p04,2,numbers,What number is 'tjue'?,,20|12|2,20
+p05,3,gender,Which article goes with 'hus'?,,ei|et|en,et
+p06,3,gender,Choose the correct phrase: 'a big house'.,,en stor hus|ei stort hus|et stort hus,et stort hus
+p07,4,verbs,Choose the right verb: Hun ___ lærer.,,er|har|bor,er
+p08,4,verbs,Which sentence is correct?,,Jeg snakke ikke norsk.|Jeg snakker ikke norsk.|Jeg ikke snakker norsk.,Jeg snakker ikke norsk.
+p09,5,word order,Which sentence is correct? (Today I eat fish.),,I dag jeg spiser fisk.|Jeg I dag spiser fisk.|I dag spiser jeg fisk.,I dag spiser jeg fisk.
+p10,5,word order,Which sentence is correct? (Afterwards we can eat dinner.),,Etterpå kan vi spise middag.|Etterpå vi kan spise middag.|Vi etterpå kan spise middag.,Etterpå kan vi spise middag.
+p11,5,word order,Which sentence is correct? (Fish I do not like.),,Fisk ikke liker jeg.|Fisk liker jeg ikke.|Fisk jeg liker ikke.,Fisk liker jeg ikke.
+p12,6,questions,What does 'Hvor bor du?' mean?,,Who lives here?|When do you live?|Where do you live?,Where do you live?
+p13,6,questions,What is being asked?,Hvor mange barn har du?,How many children do you have?|How much does it cost?|Where do you live?,How many children do you have?
+p14,6,questions,How do you ask 'Why are you tired?',,Er hvorfor du trøtt?|Hvorfor er du trøtt?|Hvorfor du er trøtt?,Hvorfor er du trøtt?

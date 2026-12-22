@@ -1,0 +1,66 @@
+[
+  {
+    "unit": 1,
+    "slug": "sounds_greetings",
+    "title_en": "Sounds & greetings",
+    "title_nb": "Lyder og hilsener",
+    "file": "u01_sounds_greetings.csv",
+    "goal_en": "Say hello and introduce yourself, and know the sounds æ, ø, å, kj, sj and rs.",
+    "side_decks": [
+      "pitch_accent.csv"
+    ]
+  },
+  {
+    "unit": 2,
+    "slug": "numbers_basics",
+    "title_en": "Numbers & basic words",
+    "title_nb": "Tall og grunnord",
+    "file": "u02_numbers_basics.csv",
+    "goal_en": "Count to 100 and use the small words you need every day.",
+    "side_decks": []
+  },
+  {
+    "unit": 3,
+    "slug": "gender",
+    "title_en": "Gender: en, ei, et",
+    "title_nb": "Kjønn: en, ei, et",
+    "file": "u03_gender.csv",
+    "goal_en": "Pick the right article and the right ending for common nouns.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
+  },
+  {
+    "unit": 4,
+    "slug": "present_tense",
+    "title_en": "Present tense",
+    "title_nb": "Presens",
+    "file": "u04_present_tense.csv",
+    "goal_en": "Use være, ha and common verbs in the present tense, with and without ikke.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
+  },
+  {
+    "unit": 5,
+    "slug": "v2_word_order",
+    "title_en": "Word order (V2)",
+    "title_nb": "Ordstilling (V2)",
+    "file": "u05_v2_word_order.csv",
+    "goal_en": "Put the verb in second position, also after a time word or place word.",
+    "side_decks": [
+      "v2_word_order.csv"
+    ]
+  },
+  {
+    "unit": 6,
+    "slug": "questions",
+    "title_en": "Questions",
+    "title_nb": "Spørsmål",
+    "file": "u06_questions.csv",
+    "goal_en": "Ask who, what, where, when, why and how, and ask yes/no questions.",
+    "side_decks": [
+      "v2_word_order.csv"
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
+u05-001,5,card,I eat fish.,Jeg spiser fisk.,,,Jeg spiser fisk.,"Normal order: subject, verb, rest.",v2
+u05-002,5,card,She lives in Oslo.,Hun bor i Oslo.,,,Hun bor i Oslo.,,v2
+u05-003,5,card,Today I eat fish.,I dag spiser jeg fisk.,,,I dag spiser jeg fisk.,"The verb is always the second element. 'I dag' is first, so the subject comes after the verb.",v2;fronted-adverbial
+u05-004,5,card,Tomorrow I work.,I morgen jobber jeg.,,,I morgen jobber jeg.,,v2;fronted-adverbial
+u05-005,5,card,Now I am tired.,Nå er jeg trøtt.,,,Nå er jeg trøtt.,,v2;fronted-adverbial
+u05-006,5,card,Then we go home.,Så går vi hjem.,,,Så går vi hjem.,,v2;fronted-adverbial
+u05-007,5,card,Here lives my sister.,Her bor søsteren min.,,,Her bor søsteren min.,,v2;fronted-adverbial
+u05-008,5,card,Often we eat late.,Ofte spiser vi sent.,,,Ofte spiser vi sent.,,v2;fronted-adverbial
+u05-009,5,card,Every morning I take the bus.,Hver morgen tar jeg bussen.,,,Hver morgen tar jeg bussen.,,v2;fronted-adverbial
+u05-010,5,card,At home I speak Portuguese.,Hjemme snakker jeg portugisisk.,,,Hjemme snakker jeg portugisisk.,Portuguese is not capitalised in Norwegian.,v2;fronted-adverbial
+u05-011,5,card,On Saturday we visit grandma.,På lørdag besøker vi bestemor.,,,På lørdag besøker vi bestemor.,,v2;fronted-adverbial
+u05-012,5,card,In Norway it is cold in winter.,I Norge er det kaldt om vinteren.,,,I Norge er det kaldt om vinteren.,,v2;fronted-adverbial
+u05-013,5,card,Fish I do not like.,Fisk liker jeg ikke.,,,Fisk liker jeg ikke.,An object can also come first. The verb is still second.,v2;fronted-object
+u05-014,5,card,Coffee I drink in the morning.,Kaffe drikker jeg om morgenen.,,,Kaffe drikker jeg om morgenen.,,v2;fronted-object
+u05-015,5,order,Today I eat fish.,I dag spiser jeg fisk.,,I dag|spiser|jeg|fisk,I dag spiser jeg fisk.,,v2
+u05-016,5,order,Now I am tired.,Nå er jeg trøtt.,,Nå|er|jeg|trøtt,Nå er jeg trøtt.,,v2
+u05-017,5,order,Then we go home.,Så går vi hjem.,,Så|går|vi|hjem,Så går vi hjem.,,v2
+u05-018,5,order,Tomorrow I work.,I morgen jobber jeg.,,I morgen|jobber|jeg,I morgen jobber jeg.,,v2
+u05-019,5,order,Here lives my sister.,Her bor søsteren min.,,Her|bor|søsteren min,Her bor søsteren min.,,v2
+u05-020,5,order,Today I drink coffee.,I dag drikker jeg kaffe.,,I dag|drikker|jeg|kaffe,I dag drikker jeg kaffe.,,v2
+u05-021,5,order,At home we speak Norwegian.,Hjemme snakker vi norsk.,,Hjemme|snakker|vi|norsk,Hjemme snakker vi norsk.,,v2
+u05-022,5,order,Every day I read a book.,Hver dag leser jeg en bok.,,Hver dag|leser|jeg|en bok,Hver dag leser jeg en bok.,,v2
+u05-023,5,order,Often I eat late.,Ofte spiser jeg sent.,,Ofte|spiser|jeg|sent,Ofte spiser jeg sent.,,v2
+u05-024,5,order,On Monday I work at home.,På mandag jobber jeg hjemme.,,På mandag|jobber|jeg|hjemme,På mandag jobber jeg hjemme.,,v2
+u05-025,5,order,Usually we eat fish.,Vanligvis spiser vi fisk.,,Vanligvis|spiser|vi|fisk,Vanligvis spiser vi fisk.,,v2
+u05-026,5,order,In the evening she reads.,Om kvelden leser hun.,,Om kvelden|leser|hun,Om kvelden leser hun.,,v2
+u05-027,5,choice,Which is correct? (Today I eat fish.),I dag spiser jeg fisk.,I dag jeg spiser fisk.|Jeg I dag spiser fisk.|I dag spiser jeg fisk.,,I dag spiser jeg fisk.,,v2
+u05-028,5,choice,Which is correct? (Then we go home.),Så går vi hjem.,Så går vi hjem.|Så vi går hjem.|Vi så går hjem.,,Så går vi hjem.,,v2
+u05-029,5,choice,Which is correct? (Now I am tired.),Nå er jeg trøtt.,Er nå jeg trøtt.|Nå er jeg trøtt.|Nå jeg er trøtt.,,Nå er jeg trøtt.,,v2
+u05-030,5,choice,Which is correct? (Fish I do not like.),Fisk liker jeg ikke.,Fisk jeg liker ikke.|Fisk ikke liker jeg.|Fisk liker jeg ikke.,,Fisk liker jeg ikke.,,v2
+u05-031,5,choice,Which is correct? (She is not at home.),Hun er ikke hjemme.,Hun er ikke hjemme.|Hun ikke er hjemme.|Hun er hjemme ikke.,,Hun er ikke hjemme.,"In a main clause, ikke comes after the verb.",v2;negation
+u05-032,5,choice,Which is correct? (We never eat meat.),Vi spiser aldri kjøtt.,Aldri vi spiser kjøtt.|Vi spiser aldri kjøtt.|Vi aldri spiser kjøtt.,,Vi spiser aldri kjøtt.,,v2;negation
+u05-033,5,choice,Which is correct? (I do not eat fish.),Jeg spiser ikke fisk.,Jeg ikke spiser fisk.|Jeg spiser fisk ikke.|Jeg spiser ikke fisk.,,Jeg spiser ikke fisk.,,v2;negation
+u05-034,5,choice,Which is correct? (Today I cannot come.),I dag kan jeg ikke komme.,I dag kan jeg ikke komme.|I dag jeg kan ikke komme.|I dag kan ikke jeg komme.,,I dag kan jeg ikke komme.,"With a modal verb (kan = can), the modal is second and the other verb goes to the end.",v2;modal
+u05-035,5,choice,Which is correct? (Yesterday we were at home.),I går var vi hjemme.,Vi I går var hjemme.|I går var vi hjemme.|I går vi var hjemme.,,I går var vi hjemme.,var = was/were.,v2
+u05-036,5,choice,Which is correct? (Afterwards we can eat dinner.),Etterpå kan vi spise middag.,Etterpå vi kan spise middag.|Vi etterpå kan spise middag.|Etterpå kan vi spise middag.,,Etterpå kan vi spise middag.,,v2;modal
+u05-037,5,listen,Listen. What do you hear?,Så går vi hjem.,Så går vi hjem.|Så vi går hjem.|Vi går så hjem.,,Så går vi hjem.,,v2;check
+u05-038,5,listen,Listen. What do you hear?,I dag spiser jeg fisk.,Spiser jeg i dag fisk.|I dag spiser jeg fisk.|I dag jeg spiser fisk.,,I dag spiser jeg fisk.,,v2;check
+u05-039,5,choice,"In 'I morgen jobber jeg', which word is the verb in second position?",jobber,jeg|morgen|jobber,,,,v2;check
+u05-040,5,order,Tomorrow I work at home.,I morgen jobber jeg hjemme.,,I morgen|jobber|jeg|hjemme,I morgen jobber jeg hjemme.,,v2;check
+u05-041,5,order,Then I eat fish.,Så spiser jeg fisk.,,Så|spiser|jeg|fisk,Så spiser jeg fisk.,,v2;check
+u05-042,5,order,Today we are not at home.,I dag er vi ikke hjemme.,,I dag|er|vi|ikke|hjemme,I dag er vi ikke hjemme.,,v2;negation;check
+u05-043,5,order,Now I can sleep.,Nå kan jeg sove.,,Nå|kan|jeg|sove,Nå kan jeg sove.,,v2;modal;check
+u05-044,5,choice,Which is correct? (Here I live.),Her bor jeg.,Bor her jeg.|Her bor jeg.|Her jeg bor.,,Her bor jeg.,,v2;check

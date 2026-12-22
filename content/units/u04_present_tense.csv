@@ -1,0 +1,50 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
+u04-001,4,card,I,jeg,,,jeg,,pronouns
+u04-002,4,card,you,du,,,du,,pronouns
+u04-003,4,card,he,han,,,han,,pronouns
+u04-004,4,card,she,hun,,,hun,,pronouns
+u04-005,4,card,we,vi,,,vi,,pronouns
+u04-006,4,card,they,de,,,de,,pronouns
+u04-007,4,card,to be,å være,,,å være,"Present tense: er, for every person.",verbs;være
+u04-008,4,card,to have,å ha,,,å ha,"Present tense: har, for every person.",verbs;ha
+u04-009,4,card,to speak,å snakke,,,å snakke,Present tense = infinitive + r: snakker.,verbs
+u04-010,4,card,to eat,å spise,,,å spise,spiser,verbs
+u04-011,4,card,to live,å bo,,,å bo,bor,verbs
+u04-012,4,card,I am,Jeg er,,,Jeg er,,verbs;være
+u04-013,4,card,you are,Du er,,,Du er,,verbs;være
+u04-014,4,card,She is a teacher.,Hun er lærer.,,,Hun er lærer.,No article before a profession.,verbs;være
+u04-015,4,card,We are at home.,Vi er hjemme.,,,Vi er hjemme.,,verbs;være
+u04-016,4,card,I am tired.,Jeg er trøtt.,,,Jeg er trøtt.,,verbs;være
+u04-017,4,card,I have a car.,Jeg har en bil.,,,Jeg har en bil.,,verbs;ha
+u04-018,4,card,She has a house.,Hun har et hus.,,,Hun har et hus.,,verbs;ha
+u04-019,4,card,We have two children.,Vi har to barn.,,,Vi har to barn.,,verbs;ha
+u04-020,4,listen,Listen. What do you hear?,Jeg er trøtt.,Jeg bor i Lisboa.|Jeg er trøtt.|Jeg har en bil.,,Jeg er trøtt.,,verbs
+u04-021,4,card,I live in Lisbon.,Jeg bor i Lisboa.,,,Jeg bor i Lisboa.,,verbs
+u04-022,4,card,He works at home.,Han jobber hjemme.,,,Han jobber hjemme.,,verbs
+u04-023,4,card,I eat fish.,Jeg spiser fisk.,,,Jeg spiser fisk.,,verbs
+u04-024,4,listen,Listen. What do you hear?,Vi har to barn.,Vi er to barn.|Vi bor i to hus.|Vi har to barn.,,Vi har to barn.,,verbs
+u04-025,4,card,He drinks coffee.,Han drikker kaffe.,,,Han drikker kaffe.,,verbs
+u04-026,4,card,We read a book.,Vi leser en bok.,,,Vi leser en bok.,,verbs
+u04-027,4,card,I speak Norwegian.,Jeg snakker norsk.,,,Jeg snakker norsk.,,verbs
+u04-028,4,card,I like coffee.,Jeg liker kaffe.,,,Jeg liker kaffe.,,verbs
+u04-029,4,order,I live in Lisbon.,Jeg bor i Lisboa.,,Jeg|bor|i|Lisboa,Jeg bor i Lisboa.,,verbs
+u04-030,4,card,She comes from Portugal.,Hun kommer fra Portugal.,,,Hun kommer fra Portugal.,,verbs
+u04-031,4,card,He goes home.,Han går hjem.,,,Han går hjem.,,verbs
+u04-032,4,card,We see the house.,Vi ser huset.,,,Vi ser huset.,,verbs
+u04-033,4,order,He drinks coffee.,Han drikker kaffe.,,Han|drikker|kaffe,Han drikker kaffe.,,verbs
+u04-034,4,card,I sleep.,Jeg sover.,,,Jeg sover.,Infinitive: å sove. Present: sover.,verbs
+u04-035,4,card,They buy bread.,De kjøper brød.,,,De kjøper brød.,,verbs
+u04-036,4,card,I do not speak German.,Jeg snakker ikke tysk.,,,Jeg snakker ikke tysk.,Ikke comes after the verb.,verbs;negation
+u04-037,4,choice,Complete: Han ___ i Oslo. (to live),bor,bor|bo|bodd,,,,verbs
+u04-038,4,card,She does not work.,Hun jobber ikke.,,,Hun jobber ikke.,,verbs;negation
+u04-039,4,card,We are not at home.,Vi er ikke hjemme.,,,Vi er ikke hjemme.,,verbs;negation
+u04-040,4,card,I have no car.,Jeg har ingen bil.,,,Jeg har ingen bil.,,verbs;negation
+u04-041,4,card,He learns Norwegian.,Han lærer norsk.,,,Han lærer norsk.,,verbs
+u04-042,4,choice,Complete: Jeg ___ fisk. (to eat),spiser,spise|spist|spiser,,,,verbs;check
+u04-043,4,choice,Complete: Hun ___ lærer. (to be),er,er|har|bor,,,,verbs;check
+u04-044,4,choice,Complete: Vi ___ to barn. (to have),har,ha|har|er,,,,verbs;check
+u04-045,4,choice,Which is correct?,Jeg snakker ikke norsk.,Jeg ikke snakker norsk.|Jeg snakker norsk ikke.|Jeg snakker ikke norsk.,,Jeg snakker ikke norsk.,,verbs;negation;check
+u04-046,4,listen,Listen. What do you hear?,Han bor i Lisboa.,Han bor i Lisboa.|Han jobber i Lisboa.|Han kommer fra Lisboa.,,Han bor i Lisboa.,,verbs;check
+u04-047,4,listen,Listen. What do you hear?,Hun drikker kaffe.,Hun kjøper kaffe.|Hun drikker kaffe.|Hun liker kaffe.,,Hun drikker kaffe.,,verbs;check
+u04-048,4,order,We speak Norwegian.,Vi snakker norsk.,,Vi|snakker|norsk,Vi snakker norsk.,,verbs;check
+u04-049,4,order,She is not at home.,Hun er ikke hjemme.,,Hun|er|ikke|hjemme,Hun er ikke hjemme.,,verbs;negation;check

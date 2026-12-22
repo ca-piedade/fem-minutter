@@ -1,0 +1,50 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
+u06-001,6,card,what,hva,,,hva,,question-words
+u06-002,6,card,who,hvem,,,hvem,Said 'vem'.,question-words
+u06-003,6,card,where,hvor,,,hvor,,question-words
+u06-004,6,card,when,når,,,når,,question-words
+u06-005,6,card,why,hvorfor,,,hvorfor,,question-words
+u06-006,6,card,how,hvordan,,,hvordan,,question-words
+u06-007,6,card,how much,hvor mye,,,hvor mye,,question-words
+u06-008,6,card,how many,hvor mange,,,hvor mange,,question-words
+u06-009,6,card,What is your name?,Hva heter du?,,,Hva heter du?,"Question word first, then the verb, then the subject.",questions
+u06-010,6,card,Where do you live?,Hvor bor du?,,,Hvor bor du?,,questions
+u06-011,6,card,Where are you from?,Hvor er du fra?,,,Hvor er du fra?,,questions
+u06-012,6,card,How are you?,Hvordan har du det?,,,Hvordan har du det?,Also: Hvordan går det?,questions
+u06-013,6,card,What is that?,Hva er det?,,,Hva er det?,,questions
+u06-014,6,card,Who is that?,Hvem er det?,,,Hvem er det?,,questions
+u06-015,6,card,What do you eat?,Hva spiser du?,,,Hva spiser du?,,questions
+u06-016,6,card,What do you drink?,Hva drikker du?,,,Hva drikker du?,,questions
+u06-017,6,card,Where do you work?,Hvor jobber du?,,,Hvor jobber du?,,questions
+u06-018,6,card,When are you coming?,Når kommer du?,,,Når kommer du?,,questions
+u06-019,6,card,Why are you tired?,Hvorfor er du trøtt?,,,Hvorfor er du trøtt?,,questions
+u06-020,6,listen,Listen. What do you hear?,Hvor bor du?,Hva heter du?|Hvor bor du?|Hvem er du?,,Hvor bor du?,,questions
+u06-021,6,card,How much does it cost?,Hvor mye koster det?,,,Hvor mye koster det?,,questions
+u06-022,6,card,How many children do you have?,Hvor mange barn har du?,,,Hvor mange barn har du?,,questions
+u06-023,6,card,Do you speak Norwegian?,Snakker du norsk?,,,Snakker du norsk?,Yes/no question: the verb comes first.,questions;yes-no
+u06-024,6,listen,Listen. What do you hear?,Snakker du norsk?,Snakker han norsk?|Bor du i Norge?|Snakker du norsk?,,Snakker du norsk?,,questions;yes-no
+u06-025,6,card,Are you tired?,Er du trøtt?,,,Er du trøtt?,,questions;yes-no
+u06-026,6,card,Do you have a car?,Har du en bil?,,,Har du en bil?,,questions;yes-no
+u06-027,6,card,Do you like coffee?,Liker du kaffe?,,,Liker du kaffe?,,questions;yes-no
+u06-028,6,card,Do you live in Lisbon?,Bor du i Lisboa?,,,Bor du i Lisboa?,,questions;yes-no
+u06-029,6,choice,Which word means 'who'?,hvem,hvor|hvem|hva,,hvem,,question-words
+u06-030,6,card,Are you at home?,Er du hjemme?,,,Er du hjemme?,,questions;yes-no
+u06-031,6,card,Is she a teacher?,Er hun lærer?,,,Er hun lærer?,,questions;yes-no
+u06-032,6,card,Do you eat fish?,Spiser du fisk?,,,Spiser du fisk?,,questions;yes-no
+u06-033,6,order,What is your name?,Hva heter du?,,Hva|heter|du,Hva heter du?,,questions
+u06-034,6,card,Are you coming tomorrow?,Kommer du i morgen?,,,Kommer du i morgen?,,questions;yes-no
+u06-035,6,card,Where is the bus?,Hvor er bussen?,,,Hvor er bussen?,,questions
+u06-036,6,card,What time is it?,Hva er klokka?,,,Hva er klokka?,,questions;time
+u06-037,6,choice,Which is correct? (Are you tired?),Er du trøtt?,Er du trøtt?|Du er trøtt?|Trøtt er du?,,Er du trøtt?,,questions;yes-no
+u06-038,6,card,Where is the toilet?,Hvor er toalettet?,,,Hvor er toalettet?,,questions;travel
+u06-039,6,card,Can you help me?,Kan du hjelpe meg?,,,Kan du hjelpe meg?,,questions;yes-no
+u06-040,6,card,"Excuse me, do you speak English?","Unnskyld, snakker du engelsk?",,,"Unnskyld, snakker du engelsk?",,questions;yes-no
+u06-041,6,card,Do you understand?,Forstår du?,,,Forstår du?,,questions;yes-no
+u06-042,6,choice,Which word means 'where'?,hvor,hvem|når|hvor,,hvor,,question-words;check
+u06-043,6,choice,Which word means 'why'?,hvorfor,hvorfor|hvordan|hvem,,hvorfor,,question-words;check
+u06-044,6,choice,Which is correct? (Do you speak Norwegian?),Snakker du norsk?,Gjør du snakker norsk?|Snakker du norsk?|Du snakker norsk?,,Snakker du norsk?,,questions;check
+u06-045,6,choice,Which is correct? (Where do you live?),Hvor bor du?,Hvor du bor?|Bor hvor du?|Hvor bor du?,,Hvor bor du?,,questions;check
+u06-046,6,listen,Listen. What do you hear?,Hva heter du?,Hva heter du?|Hvor bor du?|Hvem er du?,,Hva heter du?,,questions;check
+u06-047,6,listen,Listen. What do you hear?,Hvor mange barn har du?,Hvor bor du?|Hvor mange barn har du?|Hvor mye koster det?,,Hvor mange barn har du?,,questions;check
+u06-048,6,order,Where do you work?,Hvor jobber du?,,Hvor|jobber|du,Hvor jobber du?,,questions;check
+u06-049,6,order,Are you coming tomorrow?,Kommer du i morgen?,,Kommer|du|i morgen,Kommer du i morgen?,,questions;check
