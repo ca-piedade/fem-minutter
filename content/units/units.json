@@ -62,5 +62,65 @@
     "side_decks": [
       "v2_word_order.csv"
     ]
+  },
+  {
+    "unit": 7,
+    "slug": "nouns_full",
+    "title_en": "Nouns in full",
+    "title_nb": "Substantiv i alle former",
+    "file": "u07_nouns_full.csv",
+    "goal_en": "Use definite and plural forms, the irregular plurals, and min, din, sin, vår and deres.",
+    "side_decks": [
+      "pitch_accent.csv"
+    ]
+  },
+  {
+    "unit": 8,
+    "slug": "past_future",
+    "title_en": "Past & future",
+    "title_nb": "Fortid og fremtid",
+    "file": "u08_past_future.csv",
+    "goal_en": "Talk about what happened, what has happened and what you will do.",
+    "side_decks": []
+  },
+  {
+    "unit": 9,
+    "slug": "modals",
+    "title_en": "Modal verbs",
+    "title_nb": "Modale hjelpeverb",
+    "file": "u09_modals.csv",
+    "goal_en": "Use kan, vil, må, skal and bør with a bare infinitive, also in the past.",
+    "side_decks": []
+  },
+  {
+    "unit": 10,
+    "slug": "adjectives",
+    "title_en": "Adjective agreement",
+    "title_nb": "Adjektivbøying",
+    "file": "u10_adjectives.csv",
+    "goal_en": "Make adjectives agree: stor, stort, store, the definite den store bilen, and liten and annen.",
+    "side_decks": []
+  },
+  {
+    "unit": 11,
+    "slug": "linked_sentences",
+    "title_en": "Linked sentences",
+    "title_nb": "Leddsetninger",
+    "file": "u11_linked_sentences.csv",
+    "goal_en": "Join sentences with fordi, når, da, at, som, hvis and om, and get the word order right.",
+    "side_decks": [
+      "v2_word_order.csv"
+    ]
+  },
+  {
+    "unit": 12,
+    "slug": "scenarios",
+    "title_en": "Everyday scenarios",
+    "title_nb": "Hverdagssituasjoner",
+    "file": "u12_scenarios.csv",
+    "goal_en": "Handle a café, a shop, public transport, a phone call, the doctor and small talk at work.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]

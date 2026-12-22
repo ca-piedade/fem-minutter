@@ -13,3 +13,15 @@ p11,5,word order,Which sentence is correct? (Fish I do not like.),,Fisk ikke lik
 p12,6,questions,What does 'Hvor bor du?' mean?,,Who lives here?|When do you live?|Where do you live?,Where do you live?
 p13,6,questions,What is being asked?,Hvor mange barn har du?,How many children do you have?|How much does it cost?|Where do you live?,How many children do you have?
 p14,6,questions,How do you ask 'Why are you tired?',,Er hvorfor du trøtt?|Hvorfor er du trøtt?|Hvorfor du er trøtt?,Hvorfor er du trøtt?
+p15,7,nouns,What is the plural of 'bil'?,,bilen|biler|bil,biler
+p16,7,possessives,Choose the correct phrase: 'my book'.,,boka min|boka mitt|boka mi,boka mi
+p17,8,past,Which sentence is correct? (Yesterday I saw a film.),,I går så jeg en film.|I går jeg så en film.|I går har jeg sett en film.,I går så jeg en film.
+p18,8,perfect,What does this mean?,Jeg har bodd her i fem år.,I lived here five years ago.|I have lived here for five years.|I will live here for five years.,I have lived here for five years.
+p19,9,modals,Which sentence is correct? (I want to sleep.),,Jeg vil å sove.|Jeg vil sover.|Jeg vil sove.,Jeg vil sove.
+p20,9,modals,Which sentence is correct? (Today I have to work.),,I dag må jeg jobbe.|I dag jeg må jobbe.|Jeg i dag må jobbe.,I dag må jeg jobbe.
+p21,10,adjectives,Choose the correct phrase: 'a new house'.,,et ny hus|en nytt hus|et nytt hus,et nytt hus
+p22,10,adjectives,Choose the correct phrase: 'the big cars'.,,de store bilene|de stor bilene|de store biler,de store bilene
+p23,11,subordinate clauses,Which sentence is correct? (I know that she does not live here.),,Jeg vet at hun bor ikke her.|Jeg vet at hun ikke bor her.|Jeg vet at ikke hun bor her.,Jeg vet at hun ikke bor her.
+p24,11,subordinate clauses,"Which sentence is correct? (If it rains, we stay home.)",,"Hvis det regner, blir vi hjemme.|Hvis det regner, vi blir hjemme.|Hvis det regner, blir hjemme vi.","Hvis det regner, blir vi hjemme."
+p25,12,scenarios,How do you politely ask for a coffee?,,"Kan jeg å få en kaffe, takk?|Kan jeg få en kaffe, takk?|Kan jeg får en kaffe, takk?","Kan jeg få en kaffe, takk?"
+p26,12,scenarios,What is the doctor asking?,Hvor gjør det vondt?,How long have you been ill?|Do you have a fever?|Where does it hurt?,Where does it hurt?

@@ -1,0 +1,50 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
+u11-001,11,card,I am at home because I am tired.,Jeg er hjemme fordi jeg er trøtt.,,,Jeg er hjemme fordi jeg er trøtt.,fordi = because. It starts a subordinate clause.,fordi
+u11-002,11,card,I am tired because I work a lot.,Jeg er trøtt fordi jeg jobber mye.,,,Jeg er trøtt fordi jeg jobber mye.,,fordi
+u11-003,11,card,I know that you live in Oslo.,Jeg vet at du bor i Oslo.,,,Jeg vet at du bor i Oslo.,at = that.,at
+u11-004,11,card,She says that she is sick.,Hun sier at hun er syk.,,,Hun sier at hun er syk.,,at
+u11-005,11,card,I think that it is good.,Jeg tror at det er bra.,,,Jeg tror at det er bra.,'at' can be left out: 'Jeg tror det er bra.',at
+u11-006,11,card,I drink coffee when I am tired.,Jeg drikker kaffe når jeg er trøtt.,,,Jeg drikker kaffe når jeg er trøtt.,"når = when, also 'whenever'.",når
+u11-007,11,card,I stay home if it rains.,Jeg blir hjemme hvis det regner.,,,Jeg blir hjemme hvis det regner.,hvis = if (on condition that).,hvis
+u11-008,11,card,I do not know if she is coming.,Jeg vet ikke om hun kommer.,,,Jeg vet ikke om hun kommer.,om = if in the sense of 'whether'.,om
+u11-009,11,card,I know a man who lives here.,Jeg kjenner en mann som bor her.,,,Jeg kjenner en mann som bor her.,"som = who, that or which. It points back to a noun.",som
+u11-010,11,card,I have a friend who lives in Oslo.,Jeg har en venn som bor i Oslo.,,,Jeg har en venn som bor i Oslo.,,som
+u11-011,11,card,We eat while we talk.,Vi spiser mens vi snakker.,,,Vi spiser mens vi snakker.,mens = while.,mens
+u11-012,11,card,I lived in Bergen when I was a child.,Jeg bodde i Bergen da jeg var barn.,,,Jeg bodde i Bergen da jeg var barn.,"da = when, for one event in the past. For the present, the future or something that repeats, use når.",da
+u11-013,11,card,I went home because I was sick.,Jeg gikk hjem fordi jeg var syk.,,,Jeg gikk hjem fordi jeg var syk.,,fordi
+u11-014,11,card,I am at home because I do not have time.,Jeg er hjemme fordi jeg ikke har tid.,,,Jeg er hjemme fordi jeg ikke har tid.,In a subordinate clause 'ikke' comes before the verb: fordi jeg ikke har.,subordinate;ikke
+u11-015,11,card,I know that she does not live here.,Jeg vet at hun ikke bor her.,,,Jeg vet at hun ikke bor her.,,subordinate;ikke
+u11-016,11,card,He says that he is not tired.,Han sier at han ikke er trøtt.,,,Han sier at han ikke er trøtt.,,subordinate;ikke
+u11-017,11,card,I know that she often works late.,Jeg vet at hun ofte jobber sent.,,,Jeg vet at hun ofte jobber sent.,"Adverbs like ofte, alltid and aldri also go before the verb in a subordinate clause.",subordinate;adverbs
+u11-018,11,card,I think that we always eat late.,Jeg tror at vi alltid spiser sent.,,,Jeg tror at vi alltid spiser sent.,,subordinate;adverbs
+u11-019,11,card,She says that she never has time.,Hun sier at hun aldri har tid.,,,Hun sier at hun aldri har tid.,,subordinate;adverbs
+u11-020,11,card,I do not have time.,Jeg har ikke tid.,,,Jeg har ikke tid.,Compare a main clause: 'ikke' comes after the verb.,subordinate;ikke
+u11-021,11,choice,Which is correct? (I know that she does not work here.),Jeg vet at hun ikke jobber her.,Jeg vet at hun jobber ikke her.|Jeg vet at ikke hun jobber her.|Jeg vet at hun ikke jobber her.,,Jeg vet at hun ikke jobber her.,,subordinate;ikke
+u11-022,11,choice,Which is correct? (We stay home because it rains.),Vi blir hjemme fordi det regner.,Vi blir hjemme fordi det regner.|Vi blir hjemme fordi regner det.|Vi blir hjemme fordi det regne.,,Vi blir hjemme fordi det regner.,,fordi;subordinate
+u11-023,11,choice,Which is correct? (I think that we never eat late.),Jeg tror at vi aldri spiser sent.,Jeg tror at vi spiser aldri sent.|Jeg tror at vi aldri spiser sent.|Jeg tror at aldri vi spiser sent.,,Jeg tror at vi aldri spiser sent.,,subordinate;adverbs
+u11-024,11,choice,Which word fits? 'Jeg vet ___ du bor her.' (that),at,som|om|at,,at,,at
+u11-025,11,choice,Which word fits? 'Jeg har en venn ___ bor i Oslo.' (who),som,som|at|fordi,,som,,som
+u11-026,11,choice,Which word fits? 'Jeg vet ikke ___ hun kommer.' (whether),om,hvis|om|at,,om,,om
+u11-027,11,card,"When I am tired, I drink coffee.","Når jeg er trøtt, drikker jeg kaffe.",,,"Når jeg er trøtt, drikker jeg kaffe.","The subordinate clause fills the first position. So the main clause verb comes next, and the subject after it: drikker jeg.",fronted;v2
+u11-028,11,card,"If it rains, we stay home.","Hvis det regner, blir vi hjemme.",,,"Hvis det regner, blir vi hjemme.",,fronted;v2
+u11-029,11,card,"Because I was sick, I went home.","Fordi jeg var syk, gikk jeg hjem.",,,"Fordi jeg var syk, gikk jeg hjem.",,fronted;v2
+u11-030,11,card,"When I was a child, I lived in Bergen.","Da jeg var barn, bodde jeg i Bergen.",,,"Da jeg var barn, bodde jeg i Bergen.",,fronted;v2
+u11-031,11,card,"While we eat, we talk.","Mens vi spiser, snakker vi.",,,"Mens vi spiser, snakker vi.",,fronted;v2
+u11-032,11,card,"When she comes, we eat.","Når hun kommer, spiser vi.",,,"Når hun kommer, spiser vi.",,fronted;v2
+u11-033,11,choice,"Which is correct? (If it rains, we stay home.)","Hvis det regner, blir vi hjemme.","Hvis det regner, vi blir hjemme.|Hvis regner det, blir vi hjemme.|Hvis det regner, blir vi hjemme.",,"Hvis det regner, blir vi hjemme.",,fronted;v2
+u11-034,11,choice,"Which is correct? (When I am tired, I drink coffee.)","Når jeg er trøtt, drikker jeg kaffe.","Når jeg er trøtt, drikker jeg kaffe.|Når jeg er trøtt, jeg drikker kaffe.|Når jeg er trøtt, jeg kaffe drikker.",,"Når jeg er trøtt, drikker jeg kaffe.",,fronted;v2
+u11-035,11,card,"I am tired, but I am working.","Jeg er trøtt, men jeg jobber.",,,"Jeg er trøtt, men jeg jobber.","og, men and eller join two main clauses and do not change the word order.",main-clauses
+u11-036,11,card,"I eat fish, and she eats meat.","Jeg spiser fisk, og hun spiser kjøtt.",,,"Jeg spiser fisk, og hun spiser kjøtt.",,main-clauses
+u11-037,11,card,Do you want coffee or tea?,Vil du ha kaffe eller te?,,,Vil du ha kaffe eller te?,,main-clauses
+u11-038,11,card,I do not know when she is coming.,Jeg vet ikke når hun kommer.,,,Jeg vet ikke når hun kommer.,"Question words like når, hvor and hvem also start a subordinate clause: subject first, then the verb.",subordinate;question-words
+u11-039,11,card,Can you tell me where the station is?,Kan du si meg hvor stasjonen er?,,,Kan du si meg hvor stasjonen er?,,subordinate;question-words
+u11-040,11,listen,Listen. What do you hear?,Jeg er hjemme fordi jeg ikke har tid.,Jeg er hjemme fordi jeg ikke har tid.|Jeg er hjemme fordi jeg er trøtt.|Jeg er hjemme fordi jeg ikke har bil.,,Jeg er hjemme fordi jeg ikke har tid.,,fordi;subordinate
+u11-041,11,listen,Listen. What do you hear?,"Når jeg er trøtt, drikker jeg kaffe.","Når jeg er trøtt, drikker jeg te.|Når jeg er trøtt, drikker jeg kaffe.|Hvis jeg er trøtt, sover jeg.",,"Når jeg er trøtt, drikker jeg kaffe.",,fronted;v2
+u11-042,11,choice,Which is correct? (I think that he does not like fish.),Jeg tror at han ikke liker fisk.,Jeg tror at han liker ikke fisk.|Jeg tror at ikke han liker fisk.|Jeg tror at han ikke liker fisk.,,Jeg tror at han ikke liker fisk.,,subordinate;ikke;check
+u11-043,11,choice,"Which word fits? '___ jeg var barn, bodde jeg i Lisboa.' (When I was a child)",Da,Da|Hvis|At,,Da,,da;check
+u11-044,11,listen,Listen. What do you hear?,"Hvis det regner, blir vi hjemme.","Hvis det regner, er vi hjemme.|Hvis det regner, blir vi hjemme.|Fordi det regner, blir vi hjemme.",,"Hvis det regner, blir vi hjemme.",,fronted;v2;check
+u11-045,11,order,I am at home because I am sick.,Jeg er hjemme fordi jeg er syk.,,Jeg|er|hjemme|fordi|jeg|er|syk,Jeg er hjemme fordi jeg er syk.,,fordi;check
+u11-046,11,order,I know that she does not work here.,Jeg vet at hun ikke jobber her.,,Jeg|vet|at|hun|ikke|jobber|her,Jeg vet at hun ikke jobber her.,,subordinate;ikke;check
+u11-047,11,order,"If it is cold, we stay inside.","Hvis det er kaldt, blir vi inne.",,Hvis|det|er|kaldt|blir|vi|inne,"Hvis det er kaldt, blir vi inne.",,fronted;v2;check
+u11-048,11,order,"When I work, I drink coffee.","Når jeg jobber, drikker jeg kaffe.",,Når|jeg|jobber|drikker|jeg|kaffe,"Når jeg jobber, drikker jeg kaffe.",,fronted;v2;check
+u11-049,11,order,I do not know if she is coming.,Jeg vet ikke om hun kommer.,,Jeg|vet|ikke|om|hun|kommer,Jeg vet ikke om hun kommer.,,om;check

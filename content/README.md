@@ -56,7 +56,7 @@ Each unit has 40 to 50 items, from easier to harder. The **last 8 items** carry 
 
 `id,unit,skill,question_en,audio_nb,options,answer`
 
-14 items, 2 to 3 per unit, easiest first. `options` are separated by `|`, `answer` equals one option exactly, `audio_nb` is empty when there is nothing to play. Unit means the unit the question belongs to: the first unit where a learner gets one wrong is a good place to start.
+26 items, 2 to 3 per unit for units 1 to 12, easiest first. `options` are separated by `|`, `answer` equals one option exactly, `audio_nb` is empty when there is nothing to play. Unit means the unit the question belongs to: the first unit where a learner gets one wrong is a good place to start.
 
 ## Credits
 

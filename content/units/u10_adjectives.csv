@@ -1,0 +1,51 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
+u10-001,10,card,a big car,en stor bil,,,en stor bil,With en-nouns the adjective keeps its basic form.,adjectives;en
+u10-002,10,card,a big house,et stort hus,,,et stort hus,With et-nouns add -t.,adjectives;et
+u10-003,10,card,big cars,store biler,,,store biler,With plural nouns add -e.,adjectives;plural
+u10-004,10,card,a big bed,ei stor seng,,,ei stor seng,ei-nouns use the same form as en-nouns.,adjectives;ei
+u10-005,10,card,a new car,en ny bil,,,en ny bil,,adjectives;en
+u10-006,10,card,a new house,et nytt hus,,,et nytt hus,"ny becomes nytt, with a double t.",adjectives;et
+u10-007,10,card,new books,nye bøker,,,nye bøker,,adjectives;plural
+u10-008,10,card,a good day,en god dag,,,en god dag,,adjectives;en
+u10-009,10,card,a good child,et godt barn,,,et godt barn,,adjectives;et
+u10-010,10,card,good friends,gode venner,,,gode venner,,adjectives;plural
+u10-011,10,card,a nice house,et fint hus,,,et fint hus,,adjectives;et
+u10-012,10,card,an expensive hotel,et dyrt hotell,,,et dyrt hotell,,adjectives;et
+u10-013,10,card,a red house,et rødt hus,,,et rødt hus,,adjectives;et
+u10-014,10,card,cold water,kaldt vann,,,kaldt vann,"'vann' is an et-noun, so the adjective takes -t even without an article.",adjectives;et
+u10-015,10,card,an old house,et gammelt hus,,,et gammelt hus,"gammel, gammelt, gamle: the e before the l drops out in the plural.",adjectives;et
+u10-016,10,card,old friends,gamle venner,,,gamle venner,,adjectives;plural
+u10-017,10,choice,Which is correct? (a big house),et stort hus,et stort hus|et stor hus|en stort hus,,et stort hus,,adjectives;et
+u10-018,10,choice,Which is correct? (new cars),nye biler,ny biler|nye biler|nytt biler,,nye biler,,adjectives;plural
+u10-019,10,card,The car is big.,Bilen er stor.,,,Bilen er stor.,After 'er' the adjective agrees too.,adjectives;predicative
+u10-020,10,card,The house is big.,Huset er stort.,,,Huset er stort.,,adjectives;predicative
+u10-021,10,card,The cars are big.,Bilene er store.,,,Bilene er store.,,adjectives;predicative
+u10-022,10,card,The book is new.,Boka er ny.,,,Boka er ny.,,adjectives;predicative
+u10-023,10,listen,Listen. What do you hear?,Huset er stort.,Huset er stort.|Bilen er stor.|Husene er store.,,Huset er stort.,,adjectives;predicative
+u10-024,10,card,a cheap car,en billig bil,,,en billig bil,,adjectives;ig
+u10-025,10,card,a cheap house,et billig hus,,,et billig hus,Adjectives that end in -ig do not take -t.,adjectives;ig
+u10-026,10,card,a difficult word,et vanskelig ord,,,et vanskelig ord,,adjectives;ig
+u10-027,10,card,cheap cars,billige biler,,,billige biler,The plural still adds -e.,adjectives;ig;plural
+u10-028,10,card,a tired boy,en trøtt gutt,,,en trøtt gutt,,adjectives;en
+u10-029,10,card,a tired child,et trøtt barn,,,et trøtt barn,Adjectives that already end in -tt do not take another -t.,adjectives;et
+u10-030,10,card,an interesting film,en interessant film,,,en interessant film,,adjectives;en
+u10-031,10,card,a Norwegian house,et norsk hus,,,et norsk hus,Adjectives that end in -sk do not take -t.,adjectives;et
+u10-032,10,card,a small car,en liten bil,,,en liten bil,"liten, lita, lite, små: this adjective is irregular.",adjectives;liten
+u10-033,10,card,a small house,et lite hus,,,et lite hus,,adjectives;liten
+u10-034,10,card,a small bed,ei lita seng,,,ei lita seng,'ei liten seng' is also correct.,adjectives;liten
+u10-035,10,card,small cars,små biler,,,små biler,,adjectives;liten;plural
+u10-036,10,card,another car,en annen bil,,,en annen bil,"annen, annet, andre.",adjectives;annen
+u10-037,10,card,another house,et annet hus,,,et annet hus,,adjectives;annen
+u10-038,10,card,other cars,andre biler,,,andre biler,,adjectives;annen;plural
+u10-039,10,card,the big car,den store bilen,,,den store bilen,Definite: den/det/de + adjective ending in -e + the noun with its definite ending.,adjectives;definite
+u10-040,10,card,the big house,det store huset,,,det store huset,,adjectives;definite
+u10-041,10,card,the big cars,de store bilene,,,de store bilene,,adjectives;definite;plural
+u10-042,10,card,the new book,den nye boka,,,den nye boka,,adjectives;definite
+u10-043,10,choice,Which is correct? (the small house),det lille huset,det lite huset|det små huset|det lille huset,,det lille huset,"In the definite, liten becomes lille.",adjectives;definite;liten;check
+u10-044,10,choice,Which is correct? (a cheap house),et billig hus,et billig hus|et billigt hus|et billige hus,,et billig hus,,adjectives;ig;check
+u10-045,10,listen,Listen. What do you hear?,Jeg har en ny bil.,Jeg har et nytt hus.|Jeg har en ny bil.|Jeg har nye biler.,,Jeg har en ny bil.,,adjectives;check
+u10-046,10,order,The big house is old.,Det store huset er gammelt.,,Det|store|huset|er|gammelt,Det store huset er gammelt.,,adjectives;definite;check
+u10-047,10,order,My new car is red.,Min nye bil er rød.,,Min|nye|bil|er|rød,Min nye bil er rød.,"After a possessive before the noun, the adjective ends in -e and the noun is indefinite.",adjectives;possessive;check
+u10-048,10,order,She has a small house.,Hun har et lite hus.,,Hun|har|et|lite|hus,Hun har et lite hus.,,adjectives;liten;check
+u10-049,10,choice,Which is correct? (the small children),de små barna,de lille barna|de små barn|de små barna,,de små barna,,adjectives;definite;liten;check
+u10-050,10,order,The other cars are expensive.,De andre bilene er dyre.,,De|andre|bilene|er|dyre,De andre bilene er dyre.,,adjectives;annen;check

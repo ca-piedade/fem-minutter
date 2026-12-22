@@ -1,12 +1,12 @@
 # Progress
 
-Last updated: 22 December 2026 (Lisbon time).
+Last updated: 22 December 2026 (Lisbon time). Content for units 1 to 12 is complete.
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
 ## Path: "Start from zero"
 
-Units 7 to 11 are proposed titles and can change.
+Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises everything in everyday situations.
 
 - [x] 1. Sounds & greetings (50 items)
 - [x] 2. Numbers & basic words (50 items)
@@ -14,20 +14,13 @@ Units 7 to 11 are proposed titles and can change.
 - [x] 4. Present tense (49 items)
 - [x] 5. Word order, V2 (44 items)
 - [x] 6. Questions (49 items)
-- [ ] 7. Negation and adjectives (proposed)
-- [ ] 8. Past tense (proposed)
-- [ ] 9. Modal verbs: kan, vil, skal, må (proposed)
-- [ ] 10. Time, days and daily routine (proposed)
-- [ ] 11. Prepositions and A2 review (proposed)
-- [x] Placement test (14 items, units 1 to 6; extend when units 7 to 11 exist)
-
-## Scenarios (proposed)
-
-- [ ] Introducing yourself
-- [ ] Café and shop
-- [ ] Transport and directions
-- [ ] Doctor and pharmacy
-- [ ] Phone and email
+- [x] 7. Nouns in full (50 items)
+- [x] 8. Past & future (50 items)
+- [x] 9. Modal verbs (49 items)
+- [x] 10. Adjective agreement (50 items)
+- [x] 11. Linked sentences (49 items)
+- [x] 12. Everyday scenarios: café, shop, transport, small talk at work, phone, doctor (50 items)
+- [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
 
 ## Side decks
 
@@ -49,8 +42,11 @@ Units 7 to 11 are proposed titles and can change.
 | Part | Items |
 |---|---|
 | Units 1 to 6 | 291 |
-| Placement | 14 |
+| Units 7 to 12 | 298 |
+| Placement | 26 |
 | Side decks | 150 |
-| **Total** | **455** |
+| **Total** | **765** |
+
+Some Norwegian items carry "verify" in their note, because their wording or tone should be checked by a native speaker before release. See `content/` (search for "verify").
 
 Checks: `python3 tools/validate_content.py` and `python3 tools/validate_decks.py` both pass.

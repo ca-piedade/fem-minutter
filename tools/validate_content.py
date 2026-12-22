@@ -18,6 +18,8 @@ PLACEMENT_HEADER = ["id", "unit", "skill", "question_en", "audio_nb", "options",
 UNIT_KEYS = ["unit", "slug", "title_en", "title_nb", "file", "goal_en", "side_decks"]
 TYPES = {"card", "listen", "choice", "order"}
 MIN_ITEMS, MAX_ITEMS, CHECK_ITEMS = 40, 50, 8
+EXPECTED_UNITS = 12  # units 1-12: A1 core (1-6), A2 (7-11), everyday scenarios (12)
+MIN_PLACEMENT, MAX_PLACEMENT = 24, 36  # 2 to 3 per unit
 
 
 def norm(s):
@@ -102,14 +104,18 @@ def main():
         print(f"{path.name}: {len(rows)} items {types}")
     if unit_numbers != sorted(unit_numbers) or len(set(unit_numbers)) != len(unit_numbers):
         errors.append("units.json: unit numbers must be unique and ascending")
+    if unit_numbers != list(range(1, len(unit_numbers) + 1)):
+        errors.append("units.json: units must be numbered 1, 2, 3 ... without gaps")
+    if len(unit_numbers) != EXPECTED_UNITS:
+        errors.append(f"units.json: {len(unit_numbers)} units, expected {EXPECTED_UNITS}")
 
     pp = root / "content" / "placement.csv"
     if not pp.exists():
         errors.append("placement.csv missing")
     else:
         rows = read_csv(pp, PLACEMENT_HEADER, errors)
-        if not (12 <= len(rows) <= 15):
-            errors.append(f"placement.csv: {len(rows)} items, expected 12-15")
+        if not (MIN_PLACEMENT <= len(rows) <= MAX_PLACEMENT):
+            errors.append(f"placement.csv: {len(rows)} items, expected {MIN_PLACEMENT}-{MAX_PLACEMENT}")
         ids = [r["id"] for r in rows]
         if len(set(ids)) != len(ids):
             errors.append("placement.csv: duplicate ids")
