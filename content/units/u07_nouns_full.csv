@@ -1,0 +1,51 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
+u07-001,7,card,the house,huset,,,huset,et-nouns add -et.,definite;et
+u07-002,7,card,the boy,gutten,,,gutten,en-nouns add -en.,definite;en
+u07-003,7,card,the woman,kvinna,,,kvinna,ei-nouns usually take -a. 'kvinnen' is also correct.,definite;ei
+u07-004,7,card,the book,boka,,,boka,'boken' is also correct.,definite;ei
+u07-005,7,card,the child,barnet,,,barnet,,definite;et
+u07-006,7,card,the apple,eplet,,,eplet,Nouns that already end in -e only add -t.,definite;et
+u07-007,7,card,the week,uka,,,uka,ei uke: the -e drops out and -a comes on. 'uken' is also correct.,definite;ei
+u07-008,7,card,the door,døra,,,døra,'døren' is also correct.,definite;ei
+u07-009,7,listen,Listen. What do you hear?,boka,huset|boka|gutten,,boka,,definite
+u07-010,7,choice,Which is the definite form of 'et bord'?,bordet,borden|bordene|bordet,,bordet,"et-noun, so -et.",definite;et
+u07-011,7,choice,Which is the definite form of 'ei seng'?,senga,senga|sengene|senget,,senga,'sengen' is also correct.,definite;ei
+u07-012,7,card,two cars,to biler,,,to biler,Most en-nouns add -er in the plural.,plural
+u07-013,7,card,three boys,tre gutter,,,tre gutter,Ends in a consonant: add -er (gutt + er).,plural
+u07-014,7,card,four women,fire kvinner,,,fire kvinner,Nouns that end in -e only add -r.,plural
+u07-015,7,card,two books,to bøker,,,to bøker,"Irregular: the vowel changes, bok becomes bøk-.",plural;irregular
+u07-016,7,card,two houses,to hus,,,to hus,Many one-syllable et-nouns do not change in the plural.,plural;et
+u07-017,7,card,two children,to barn,,,to barn,,plural;et
+u07-018,7,card,five apples,fem epler,,,fem epler,eple becomes epler.,plural;et
+u07-019,7,choice,Which is the plural of 'et språk'?,språk,språker|språkene|språk,,språk,"et-nouns like språk, år, rom and bord stay the same.",plural;et
+u07-020,7,card,the cars,bilene,,,bilene,Definite plural: usually -ene.,plural;definite
+u07-021,7,card,the books,bøkene,,,bøkene,,plural;definite;irregular
+u07-022,7,card,the houses,husene,,,husene,The plural 'hus' adds -ene when it is definite.,plural;definite
+u07-023,7,card,the children,barna,,,barna,Irregular: barn becomes barna.,plural;definite;irregular
+u07-024,7,listen,Listen. What do you hear?,bøkene,bøker|bøkene|boken,,bøkene,,plural;definite
+u07-025,7,card,men (plural of 'en mann'),menn,,,menn,Irregular.,plural;irregular
+u07-026,7,card,the men,mennene,,,mennene,,plural;definite;irregular
+u07-027,7,card,brothers (plural of 'en bror'),brødre,,,brødre,Irregular: bror becomes brødre.,plural;irregular
+u07-028,7,card,daughters (plural of 'ei datter'),døtre,,,døtre,Irregular.,plural;irregular
+u07-029,7,card,feet (plural of 'en fot'),føtter,,,føtter,Irregular: fot becomes føtt-.,plural;irregular
+u07-030,7,card,hands (plural of 'ei hand'),hender,,,hender,Irregular.,plural;irregular
+u07-031,7,card,trees (plural of 'et tre'),trær,,,trær,Irregular.,plural;irregular
+u07-032,7,card,my car,bilen min,,,bilen min,"Norwegians usually put min after the noun, and the noun takes its definite form. 'min bil' is also correct but stresses 'my'.",possessive;en
+u07-033,7,card,my house,huset mitt,,,huset mitt,"The possessive agrees with the noun: en-noun min, ei-noun mi, et-noun mitt.",possessive;et
+u07-034,7,card,my book,boka mi,,,boka mi,"ei-noun, so mi.",possessive;ei
+u07-035,7,card,my children,barna mine,,,barna mine,Plural: mine.,possessive;plural
+u07-036,7,card,your car (one person),bilen din,,,bilen din,"din, di, ditt and dine work like min, mi, mitt and mine.",possessive;en
+u07-037,7,card,our house,huset vårt,,,huset vårt,"vår, vårt and våre: 'vår' is used for both en- and ei-nouns.",possessive;et
+u07-038,7,card,our books,bøkene våre,,,bøkene våre,,possessive;plural
+u07-039,7,card,their car,bilen deres,,,bilen deres,'deres' never changes.,possessive
+u07-040,7,card,his car,bilen hans,,,bilen hans,'hans' and 'hennes' never change.,possessive
+u07-041,7,card,He washes his own car.,Han vasker bilen sin.,,,Han vasker bilen sin.,'sin' is used when it refers back to the subject. 'hans' would mean another man's car.,possessive;reflexive
+u07-042,7,card,She reads her own book.,Hun leser boka si.,,,Hun leser boka si.,"sin, si, sitt, sine: ei-noun, so si.",possessive;reflexive
+u07-043,7,choice,Which is correct? (my book),boka mi,boka min|boka mitt|boka mi,,boka mi,,possessive;check
+u07-044,7,choice,Which is correct? (our house),huset vårt,huset vårt|huset vår|huset våre,,huset vårt,,possessive;check
+u07-045,7,choice,Which is the plural of 'ei seng'?,senger,sengene|senger|seng,,senger,,plural;check
+u07-046,7,listen,Listen. What do you hear?,Barna mine er hjemme.,Barnet mitt er hjemme.|Bøkene mine er hjemme.|Barna mine er hjemme.,,Barna mine er hjemme.,,possessive;plural;check
+u07-047,7,order,Where are my keys?,Hvor er nøklene mine?,,Hvor|er|nøklene|mine,Hvor er nøklene mine?,nøkkel → nøkler → nøklene.,possessive;plural;check
+u07-048,7,order,She reads her own book.,Hun leser boka si.,,Hun|leser|boka|si,Hun leser boka si.,,possessive;reflexive;check
+u07-049,7,choice,Which is correct? (He loves his own wife.),Han elsker kona si.,Han elsker kona hans.|Han elsker kona sin.|Han elsker kona si.,,Han elsker kona si.,"kone is feminine, so si.",possessive;reflexive;check
+u07-050,7,order,Our children live in Oslo.,Barna våre bor i Oslo.,,Barna|våre|bor|i Oslo,Barna våre bor i Oslo.,,possessive;plural;check
