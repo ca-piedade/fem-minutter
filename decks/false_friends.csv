@@ -2,7 +2,7 @@ id,norwegian,english_meaning,looks_like,trap_note,example_nb,example_en,tags
 ff01,gift,married; poison,EN gift (= present); DE Gift (= poison),"As an adjective gift = married. As a noun it means poison, like German Gift. A present is a gave.",Hun er gift med en lærer.,She is married to a teacher.,adj;noun;EN;DE
 ff02,fart,speed,EN fart (flatulence),Completely innocent: fart = speed. Not the German Fahrt (trip).,Bilen kjørte i høy fart.,The car was driving at high speed.,noun;EN;DE
 ff03,rar,"strange, odd",EN rare; PT raro,Not rare. Rare = sjelden.,Det var en rar lyd i huset.,There was a strange sound in the house.,adj;EN
-ff04,brav,"well-behaved, good (children, pets)",EN brave,Not brave. Brave = modig. German brav is the same word.,Barnet var veldig brav hos tannlegen.,The child was very well-behaved at the dentist.,adj;EN
+ff04,stole,to trust (stole på),EN stole (past of steal),Not to steal (= stjele). Stole på = to trust.,Jeg stoler på deg.,I trust you.,verb;EN
 ff05,eventuelt,possibly; if need be,EN eventually; DE eventuell,Not eventually. Eventually = til slutt / etter hvert.,Vi kan eventuelt møtes på søndag.,We could possibly meet on Sunday.,adv;EN;DE
 ff06,aktuell,"relevant, current, topical",EN actual; DE aktuell,Not actual. Actual = faktisk / virkelig.,Er jobben fortsatt aktuell for deg?,Is the job still relevant for you?,adj;EN
 ff07,lager,"warehouse, stock (also: makes)","DE Lager (storage, camp); EN lager (beer)",Also the present tense of lage (to make): Han lager mat. Context decides.,Varene ligger på lageret.,The goods are in the warehouse.,noun;verb-form;DE
@@ -33,7 +33,7 @@ ff31,middag,dinner (main evening meal),DE Mittag (midday); EN midday,Lunch = lun
 ff32,tung,heavy,EN tongue; DE Zunge,Tongue = tunge.,Kofferten er veldig tung.,The suitcase is very heavy.,adj;EN;DE
 ff33,elev,pupil (at school),"EN elevator, elevate",At university you are a student.,Eleven har lekser til i morgen.,The pupil has homework for tomorrow.,noun;EN;school
 ff34,sympatisk,"nice, likeable",EN sympathetic; DE sympathisch,Sympathetic (feeling for others) = medfølende.,Naboen min er veldig sympatisk.,My neighbour is very nice.,adj;EN
-ff35,artig,polite (of children); fun,EN arty,Vær artig = be polite. Colloquially also amusing.,Vær artig og si takk!,Be polite and say thank you!,adj;EN
+ff35,artig,"fun, amusing, nice",EN arty,"Not arty. Artig means fun or amusing (very common in central and northern Norway, and understood everywhere).",Det var en artig historie.,That was a funny story.,adj;EN
 ff36,mens,while,EN men's,Not a plural or possessive. It joins two clauses.,Jeg leser mens han lager middag.,I read while he makes dinner.,conj;EN
 ff37,pose,bag (plastic or paper),EN pose,Pose (EN) = stilling.,Jeg trenger en pose til brødet.,I need a bag for the bread.,noun;EN
 ff38,heter,is called (hete),"EN heat, hot; DE heißen",Hot = varm / het. Hva heter du? = What are you called?,Hva heter du?,What is your name?,verb;EN;DE
@@ -47,5 +47,5 @@ ff45,gal,"crazy, mad",EN gal (girl),Galt (neuter) = wrong.,Han er helt gal!,He i
 ff46,bord,table,"EN board; DE Bord (board, shipboard)",Board = brett / planke.,Vi sitter ved bordet.,We are sitting at the table.,noun;EN;DE
 ff47,gave,"present, gift",EN gave; DE Gabe,Not the past of give.,Jeg fikk en fin gave til jul.,I got a nice present for Christmas.,noun;EN;DE
 ff48,vits,joke,EN wits; DE Witz,Not intelligence. Vits = joke.,Han fortalte en god vits.,He told a good joke.,noun;EN;DE
-ff49,bruke,"to use; to spend (time, money)",DE brauchen (to need),Need = trenge.,Jeg bruker bussen til jobben.,I use the bus to get to work.,verb;DE
+ff49,bruke,"to use; to spend (time, money)",DE brauchen (to need),Need = trenge.,Jeg bruker mye tid på norsk.,I spend a lot of time on Norwegian.,verb;DE
 ff50,dyr,expensive; animal,EN dear,Two words with one spelling: dyr (expensive) and et dyr (an animal).,Den jakken er for dyr.,That jacket is too expensive.,adj;noun;EN

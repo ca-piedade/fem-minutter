@@ -35,7 +35,7 @@ u09-033,9,card,I could not sleep.,Jeg kunne ikke sove.,,,Jeg kunne ikke sove.,Pa
 u09-034,9,card,I had to work.,Jeg måtte jobbe.,,,Jeg måtte jobbe.,må becomes måtte.,modals;past,
 u09-035,9,card,I wanted to go home.,Jeg ville gå hjem.,,,Jeg ville gå hjem.,vil becomes ville.,modals;past,
 u09-036,9,card,We were going to leave.,Vi skulle reise.,,,Vi skulle reise.,skal becomes skulle.,modals;past,
-u09-037,9,card,You ought to have called.,Du burde ha ringt.,,,Du burde ha ringt.,"verify: bør becomes burde. After burde, 'ha' + participle looks back in time.",modals;past,
+u09-037,9,card,You ought to have called.,Du burde ha ringt.,,,Du burde ha ringt.,"bør becomes burde. After burde, 'ha' + participle looks back in time.",modals;past,
 u09-038,9,listen,Listen. What do you hear?,Jeg vil gjerne ha en kaffe.,Jeg vil gjerne ha en kake.|Jeg vil ikke ha en kaffe.|Jeg vil gjerne ha en kaffe.,,Jeg vil gjerne ha en kaffe.,,modals;vil,I would like a coffee.
 u09-039,9,listen,Listen. Choose the best reply.,"Ja, selvfølgelig.","Ja, selvfølgelig.|Jeg heter Anna.|Jeg bor i Oslo.",,Kan jeg få en kaffe?,A natural reply to a polite request.,modals;kan,"Kan jeg få en kaffe? = Can I have a coffee? → Ja, selvfølgelig. = Yes, of course."
 u09-040,9,choice,Which is the past of 'må'? (I had to go.),måtte,måttet|måtte|måt,,måtte,,modals;past,had to

@@ -29,13 +29,13 @@ u08-027,8,card,He has gone home.,Han har gått hjem.,,,Han har gått hjem.,,perf
 u08-028,8,card,They have come.,De har kommet.,,,De har kommet.,,perfect,
 u08-029,8,card,I have not slept.,Jeg har ikke sovet.,,,Jeg har ikke sovet.,'ikke' comes after har.,perfect,
 u08-030,8,card,She has lived here for five years.,Hun har bodd her i fem år.,,,Hun har bodd her i fem år.,Use the perfect when something started in the past and still goes on.,perfect,
-u08-031,8,card,I have forgotten.,Jeg har glemt.,,,Jeg har glemt.,,perfect,
+u08-031,8,card,I have forgotten it.,Jeg har glemt det.,,,Jeg har glemt det.,,perfect,
 u08-032,8,choice,Which is correct? (Yesterday I saw a film.),I går så jeg en film.,I går har jeg sett en film.|I går så jeg en film.|I går jeg så en film.,,I går så jeg en film.,"With a clear past time like 'i går', use the past tense, and the verb stays second.",preteritum;v2,Yesterday I saw a film.
 u08-033,8,choice,Which is correct? (I have lived here since 2020.),Jeg har bodd her siden 2020.,Jeg har bor her siden 2020.|Jeg bor har siden 2020.|Jeg har bodd her siden 2020.,,Jeg har bodd her siden 2020.,,perfect,I have lived here since 2020.
 u08-034,8,card,I am going to travel tomorrow.,Jeg skal reise i morgen.,,,Jeg skal reise i morgen.,skal + infinitive is a plan or a decision.,future;skal,
 u08-035,8,card,We are going to eat at seven.,Vi skal spise klokka sju.,,,Vi skal spise klokka sju.,'klokken sju' is also correct.,future;skal,
 u08-036,8,card,It is going to rain.,Det kommer til å regne.,,,Det kommer til å regne.,"kommer til å is for things you expect, not plans.",future;kommer-til-å,
-u08-037,8,card,I am going to be late.,Jeg kommer til å komme for sent.,,,Jeg kommer til å komme for sent.,verify: also fine: Jeg kommer for sent.,future;kommer-til-å,
+u08-037,8,card,I am going to be late.,Jeg kommer til å komme for sent.,,,Jeg kommer til å komme for sent.,Also fine: Jeg kommer for sent.,future;kommer-til-å,
 u08-038,8,card,Tomorrow I work.,I morgen jobber jeg.,,,I morgen jobber jeg.,The present tense plus a time word often means the future. The verb stays second.,future;present;v2,
 u08-039,8,card,Next week she travels to Oslo.,Neste uke reiser hun til Oslo.,,,Neste uke reiser hun til Oslo.,,future;present;v2,
 u08-040,8,card,What are you going to do?,Hva skal du gjøre?,,,Hva skal du gjøre?,,future;skal,

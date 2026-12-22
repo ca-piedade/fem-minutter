@@ -8,7 +8,7 @@ u12-006,12,listen,Listen. Choose the best reply.,"Jeg vil gjerne ha en kaffe, ta
 u12-007,12,card,Can I have the bill?,Kan jeg få regningen?,,,Kan jeg få regningen?,,scenario;cafe,
 u12-008,12,order,How much does it cost?,Hvor mye koster det?,,Hvor|mye|koster|det,Hvor mye koster det?,,scenario;shop,How much does it cost?
 u12-009,12,card,It is too expensive.,Det er for dyrt.,,,Det er for dyrt.,,scenario;shop,
-u12-010,12,card,"I am just looking, thank you.","Jeg ser meg bare rundt, takk.",,,"Jeg ser meg bare rundt, takk.",verify: a very common idiom for browsing.,scenario;shop,
+u12-010,12,card,"I am just looking, thank you.","Jeg ser meg bare rundt, takk.",,,"Jeg ser meg bare rundt, takk.","A very common idiom for browsing. Also common: Jeg bare titter, takk.",scenario;shop,
 u12-011,12,card,Where is the fitting room?,Hvor er prøverommet?,,,Hvor er prøverommet?,,scenario;shop,
 u12-012,12,card,Is it on sale?,Er det på tilbud?,,,Er det på tilbud?,,scenario;shop,
 u12-013,12,card,I will take it.,Jeg tar den.,,,Jeg tar den.,For an et-noun you would say 'Jeg tar det.',scenario;shop,
@@ -39,7 +39,7 @@ u12-037,12,listen,Listen. What do you hear?,Jeg har vondt i halsen.,Jeg har vond
 u12-038,12,card,I have a fever.,Jeg har feber.,,,Jeg har feber.,,scenario;doctor,
 u12-039,12,card,I have a cough.,Jeg hoster.,,,Jeg hoster.,,scenario;doctor,
 u12-040,12,card,Where does it hurt?,Hvor gjør det vondt?,,,Hvor gjør det vondt?,,scenario;doctor,
-u12-041,12,card,How long have you been ill?,Hvor lenge har du vært syk?,,,Hvor lenge har du vært syk?,verify: also common: Hvor lenge har du vært dårlig?,scenario;doctor,
+u12-041,12,card,How long have you been ill?,Hvor lenge har du vært syk?,,,Hvor lenge har du vært syk?,Also common: Hvor lenge har du vært dårlig?,scenario;doctor,
 u12-042,12,card,I am allergic to penicillin.,Jeg er allergisk mot penicillin.,,,Jeg er allergisk mot penicillin.,,scenario;doctor,
 u12-043,12,choice,Which is correct? (Can I have a bag?),Kan jeg få en pose?,Kan jeg får en pose?|Kan jeg få en pose?|Kan jeg å få en pose?,,Kan jeg få en pose?,After a modal verb the infinitive has no 'å'.,scenario;shop;check,Can I have a bag?
 u12-044,12,listen,Listen. Choose the best reply.,Jeg har vondt i hodet.,Jeg heter Anna.|Det er for dyrt.|Jeg har vondt i hodet.,,Hvor gjør det vondt?,,scenario;doctor;check,Hvor gjør det vondt? = Where does it hurt? → Jeg har vondt i hodet. = I have a headache.
