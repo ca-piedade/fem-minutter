@@ -1,0 +1,51 @@
+id,norwegian,english_meaning,looks_like,trap_note,example_nb,example_en,tags
+ff01,gift,married; poison,EN gift (= present); DE Gift (= poison),"As an adjective gift = married. As a noun it means poison, like German Gift. A present is a gave.",Hun er gift med en lærer.,She is married to a teacher.,adj;noun;EN;DE
+ff02,fart,speed,EN fart (flatulence),Completely innocent: fart = speed. Not the German Fahrt (trip).,Bilen kjørte i høy fart.,The car was driving at high speed.,noun;EN;DE
+ff03,rar,"strange, odd",EN rare; PT raro,Not rare. Rare = sjelden.,Det var en rar lyd i huset.,There was a strange sound in the house.,adj;EN
+ff04,brav,"well-behaved, good (children, pets)",EN brave,Not brave. Brave = modig. German brav is the same word.,Barnet var veldig brav hos tannlegen.,The child was very well-behaved at the dentist.,adj;EN
+ff05,eventuelt,possibly; if need be,EN eventually; DE eventuell,Not eventually. Eventually = til slutt / etter hvert.,Vi kan eventuelt møtes på søndag.,We could possibly meet on Sunday.,adv;EN;DE
+ff06,aktuell,"relevant, current, topical",EN actual; DE aktuell,Not actual. Actual = faktisk / virkelig.,Er jobben fortsatt aktuell for deg?,Is the job still relevant for you?,adj;EN
+ff07,lager,"warehouse, stock (also: makes)","DE Lager (storage, camp); EN lager (beer)",Also the present tense of lage (to make): Han lager mat. Context decides.,Varene ligger på lageret.,The goods are in the warehouse.,noun;verb-form;DE
+ff08,sky,cloud,EN sky,The sky is himmelen.,Det er en mørk sky over byen.,There is a dark cloud over the city.,noun;EN
+ff09,barn,child,EN barn,A barn is a låve. The plural indefinite is also barn: to barn (two children).,Barna leker i hagen.,The children are playing in the garden.,noun;EN
+ff10,pen,"pretty, neat",EN pen,A pen is a penn (two n).,Hun har på seg en pen kjole.,She is wearing a pretty dress.,adj;EN;clothes
+ff11,vente,to wait,"EN vent, want",Not want. Want = ville / ønske. German warten = vente.,Jeg venter på bussen.,I am waiting for the bus.,verb;EN;DE
+ff12,mark,"ground, field, countryside",EN mark; DE Mark (money),Not a mark or stain (= merke / flekk).,Kua står ute på marken.,The cow is out in the field.,noun;EN;DE
+ff13,tak,roof,EN tack; DE Tag (day),Not thanks: thanks is takk (double k).,Det ligger snø på taket.,There is snow on the roof.,noun;EN;DE
+ff14,bad,bath; swim,EN bad,Bad (poor) = dårlig.,Jeg tok et varmt bad etter treningen.,I took a hot bath after the workout.,noun;EN
+ff15,handle,to shop; to buy,EN handle; DE handeln (to trade),Not to handle or hold (= holde / håndtere). Handle om = to be about.,Vi skal handle mat i dag.,We are going to buy groceries today.,verb;EN;DE
+ff16,slem,"naughty, mean, bad",EN slim,Slim = slank / tynn.,Ikke vær slem mot lillebroren din.,Don't be mean to your little brother.,adj;EN
+ff17,sen / sent,late,EN sent (past of send),"Sen is the adjective form, sent the neuter form and the adverb.",Toget kom for sent.,The train came too late.,adj;adv;EN
+ff18,full,full; drunk,EN full; DE voll,About a person full can mean drunk. Full after eating = mett.,Han var full etter festen.,He was drunk after the party.,adj;EN;DE
+ff19,mett,full (after eating),EN met,"Use mett for a full stomach, not full.","Takk for maten, jeg er helt mett.","Thanks for the meal, I am completely full.",adj;EN
+ff20,sur,sour; grumpy,EN sure; DE sauer,Sure = sikker.,Melken har blitt sur.,The milk has gone sour.,adj;EN;DE
+ff21,bli,to become; to stay,"EN be; DE bleiben (stay), werden (become)",Not simply to be (= være). Bli covers both become and stay.,Jeg blir hjemme i kveld.,I am staying home tonight.,verb;EN;DE
+ff22,få,to get; to be allowed to,EN few,Få is also the word for few: få folk. Jeg fikk = I got.,Jeg fikk en e-post i går.,I got an email yesterday.,verb;EN
+ff23,spise,to eat,EN spice; DE Speise (dish),Not spice (= krydder).,Jeg spiser frokost klokka sju.,I eat breakfast at seven o'clock.,verb;EN;DE
+ff24,fylle,to fill; to turn (an age),EN fill,Fylle 40 år = to turn 40.,Han fyller 40 år i morgen.,He turns 40 tomorrow.,verb;EN
+ff25,gate,street,EN gate,A gate = en port.,Jeg bor i en rolig gate.,I live on a quiet street.,noun;EN
+ff26,by,"city, town",EN by,The English word by = ved / av / med.,Oslo er en stor by.,Oslo is a big city.,noun;EN
+ff27,lur,"clever, cunning",EN lure,Also en lur = a nap.,Det var en lur idé.,That was a clever idea.,adj;noun;EN
+ff28,kopp,cup,DE Kopf (head); EN cop,Head = hode.,Jeg vil gjerne ha en kopp te.,I would like a cup of tea.,noun;DE
+ff29,arm,arm,DE arm (poor),Poor = fattig.,Jeg har vondt i armen.,My arm hurts.,noun;DE
+ff30,kinn,cheek,DE Kinn (chin),Chin = hake.,Hun kysset ham på kinnet.,She kissed him on the cheek.,noun;DE
+ff31,middag,dinner (main evening meal),DE Mittag (midday); EN midday,Lunch = lunsj. Midday = klokka tolv.,Vi spiser middag klokka seks.,We eat dinner at six o'clock.,noun;DE;EN;food
+ff32,tung,heavy,EN tongue; DE Zunge,Tongue = tunge.,Kofferten er veldig tung.,The suitcase is very heavy.,adj;EN;DE
+ff33,elev,pupil (at school),"EN elevator, elevate",At university you are a student.,Eleven har lekser til i morgen.,The pupil has homework for tomorrow.,noun;EN;school
+ff34,sympatisk,"nice, likeable",EN sympathetic; DE sympathisch,Sympathetic (feeling for others) = medfølende.,Naboen min er veldig sympatisk.,My neighbour is very nice.,adj;EN
+ff35,artig,polite (of children); fun,EN arty,Vær artig = be polite. Colloquially also amusing.,Vær artig og si takk!,Be polite and say thank you!,adj;EN
+ff36,mens,while,EN men's,Not a plural or possessive. It joins two clauses.,Jeg leser mens han lager middag.,I read while he makes dinner.,conj;EN
+ff37,pose,bag (plastic or paper),EN pose,Pose (EN) = stilling.,Jeg trenger en pose til brødet.,I need a bag for the bread.,noun;EN
+ff38,heter,is called (hete),"EN heat, hot; DE heißen",Hot = varm / het. Hva heter du? = What are you called?,Hva heter du?,What is your name?,verb;EN;DE
+ff39,pinlig,embarrassing,EN painful,Painful = smertefull / vond.,Det var så pinlig!,That was so embarrassing!,adj;EN
+ff40,trist,sad,DE trist (dreary); EN tryst,"German trist is gloomy, Norwegian trist is sad.",Hun ble trist da hun leste brevet.,She became sad when she read the letter.,adj;DE
+ff41,frakk,overcoat,EN frock,Frock or dress = kjole.,"Det er kaldt, ta på deg frakken.","It is cold, put on your coat.",noun;EN;clothes
+ff42,dress,suit,EN dress,Dress = kjole.,Han hadde på seg dress i bryllupet.,He wore a suit at the wedding.,noun;EN;clothes
+ff43,ost,cheese,DE Ost (east),East = øst.,Jeg vil ha ost på brødet.,I want cheese on my bread.,noun;DE;food
+ff44,avis,newspaper,EN advice; PT aviso (notice),Advice = råd.,Han leser avisen hver morgen.,He reads the newspaper every morning.,noun;EN;PT
+ff45,gal,"crazy, mad",EN gal (girl),Galt (neuter) = wrong.,Han er helt gal!,He is completely crazy!,adj;EN
+ff46,bord,table,"EN board; DE Bord (board, shipboard)",Board = brett / planke.,Vi sitter ved bordet.,We are sitting at the table.,noun;EN;DE
+ff47,gave,"present, gift",EN gave; DE Gabe,Not the past of give.,Jeg fikk en fin gave til jul.,I got a nice present for Christmas.,noun;EN;DE
+ff48,vits,joke,EN wits; DE Witz,Not intelligence. Vits = joke.,Han fortalte en god vits.,He told a good joke.,noun;EN;DE
+ff49,bruke,"to use; to spend (time, money)",DE brauchen (to need),Need = trenge.,Jeg bruker bussen til jobben.,I use the bus to get to work.,verb;DE
+ff50,dyr,expensive; animal,EN dear,Two words with one spelling: dyr (expensive) and et dyr (an animal).,Den jakken er for dyr.,That jacket is too expensive.,adj;noun;EN

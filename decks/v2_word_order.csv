@@ -1,0 +1,51 @@
+id,english,norwegian_correct,common_wrong,chunks,rule_note,tags
+v201,Today I eat fish.,I dag spiser jeg fisk.,I dag jeg spiser fisk.,I dag|spiser|jeg|fisk,"The verb is always in second position. If the sentence starts with a time word, the subject comes after the verb.",fronted-adverbial
+v202,Tomorrow I am working.,I morgen jobber jeg.,I morgen jeg jobber.,I morgen|jobber|jeg,"Time word first, then the verb, then the subject.",fronted-adverbial
+v203,Then we go home.,Så går vi hjem.,Så vi går hjem.,Så|går|vi|hjem,Så (then) in first position pushes the subject behind the verb.,fronted-adverbial
+v204,Now I am tired.,Nå er jeg trøtt.,Nå jeg er trøtt.,Nå|er|jeg|trøtt,Also with the verb to be: verb second.,fronted-adverbial
+v205,Usually I drink coffee in the morning.,Vanligvis drikker jeg kaffe om morgenen.,Vanligvis jeg drikker kaffe om morgenen.,Vanligvis|drikker|jeg|kaffe|om morgenen,Verb second after a fronted adverb.,fronted-adverbial
+v206,Yesterday we saw a film.,I går så vi en film.,I går vi så en film.,I går|så|vi|en film,"Verb second, also in the past tense.",fronted-adverbial
+v207,On Saturday we visit grandma.,På lørdag besøker vi bestemor.,På lørdag vi besøker bestemor.,På lørdag|besøker|vi|bestemor,A whole phrase can stand first. The verb still comes next.,fronted-adverbial
+v208,In Norway it is cold in winter.,I Norge er det kaldt om vinteren.,I Norge det er kaldt om vinteren.,I Norge|er|det|kaldt|om vinteren,"Place first, then the verb, then det.",fronted-adverbial
+v209,Here lives my sister.,Her bor søsteren min.,Her søsteren min bor.,Her|bor|søsteren min,"Her (here) in first position: verb, then subject.",fronted-adverbial
+v210,Unfortunately I cannot come.,Dessverre kan jeg ikke komme.,Dessverre jeg kan ikke komme.,Dessverre|kan|jeg|ikke|komme,"Verb second, then subject, then ikke.",fronted-adverbial;modal
+v211,Often we eat late.,Ofte spiser vi sent.,Ofte vi spiser sent.,Ofte|spiser|vi|sent,Verb second after ofte.,fronted-adverbial
+v212,After work I go to training.,Etter jobben går jeg på trening.,Etter jobben jeg går på trening.,Etter jobben|går|jeg|på trening,A longer phrase counts as one chunk in first position.,fronted-adverbial
+v213,At home I speak Portuguese.,Hjemme snakker jeg portugisisk.,Hjemme jeg snakker portugisisk.,Hjemme|snakker|jeg|portugisisk,Verb second after hjemme.,fronted-adverbial
+v214,Every morning I take the bus.,Hver morgen tar jeg bussen.,Hver morgen jeg tar bussen.,Hver morgen|tar|jeg|bussen,Verb second after a time phrase.,fronted-adverbial
+v215,Last week I was in Bergen.,Forrige uke var jeg i Bergen.,Forrige uke jeg var i Bergen.,Forrige uke|var|jeg|i Bergen,Verb second in the past tense.,fronted-adverbial
+v216,Fish I do not like.,Fisk liker jeg ikke.,Fisk jeg liker ikke.,Fisk|liker|jeg|ikke,An object can also come first. The verb is still second.,fronted-object
+v217,This book I have read.,Denne boka har jeg lest.,Denne boka jeg har lest.,Denne boka|har|jeg|lest,"With two verbs, the first one (har) takes second position.",fronted-object
+v218,Coffee I only drink in the morning.,Kaffe drikker jeg bare om morgenen.,Kaffe jeg drikker bare om morgenen.,Kaffe|drikker|jeg|bare|om morgenen,"Fronted object: verb second, subject next.",fronted-object
+v219,Norwegian I learn every day.,Norsk lærer jeg hver dag.,Norsk jeg lærer hver dag.,Norsk|lærer|jeg|hver dag,"Fronted object, emphasis on what you learn.",fronted-object
+v220,I do not eat fish because I do not like it.,Jeg spiser ikke fisk fordi jeg ikke liker det.,Jeg spiser ikke fisk fordi jeg liker det ikke.,Jeg|spiser|ikke|fisk|fordi|jeg|ikke|liker|det,"Main clause: verb, then ikke. Subordinate clause: ikke goes before the verb.",subordinate;negation
+v221,I know that he is not at home.,Jeg vet at han ikke er hjemme.,Jeg vet at han er ikke hjemme.,Jeg|vet|at|han|ikke|er|hjemme,After at the negation comes before the verb.,subordinate;negation
+v222,I think that he is not at work.,Jeg tror at han ikke er på jobb.,Jeg tror at han ikke på jobb er.,Jeg|tror|at|han|ikke|er|på jobb,"The verb does not go to the end, as in German (dass er nicht auf der Arbeit ist). In Norwegian: at + subject + ikke + verb.",subordinate;negation;DE
+v223,She says that she never eats meat.,Hun sier at hun aldri spiser kjøtt.,Hun sier at hun spiser aldri kjøtt.,Hun|sier|at|hun|aldri|spiser|kjøtt,After at the adverb aldri comes before the verb.,subordinate
+v224,He thinks that she is always nice.,Han synes at hun alltid er hyggelig.,Han synes at hun er alltid hyggelig.,Han|synes|at|hun|alltid|er|hyggelig,After at the adverb alltid comes before the verb.,subordinate
+v225,I do not know if he is coming.,Jeg vet ikke om han kommer.,Jeg ikke vet om han kommer.,Jeg|vet|ikke|om|han|kommer,In the main clause the verb is before ikke.,negation;subordinate
+v226,I say that I am not hungry.,Jeg sier at jeg ikke er sulten.,Jeg sier at jeg er ikke sulten.,Jeg|sier|at|jeg|ikke|er|sulten,In the subordinate clause ikke stands before er.,subordinate;negation
+v227,I am not coming because I am ill.,Jeg kommer ikke fordi jeg er syk.,Jeg ikke kommer fordi jeg er syk.,Jeg|kommer|ikke|fordi|jeg|er|syk,"Main clause: verb, then ikke.",negation;subordinate
+v228,"Because it is raining, we stay at home.","Fordi det regner, blir vi hjemme.","Fordi det regner, vi blir hjemme.",Fordi det regner|blir|vi|hjemme,A subordinate clause in first position counts as one chunk. The verb of the main clause comes next.,fronted-clause
+v229,"When I am tired, I sleep.","Når jeg er trøtt, sover jeg.","Når jeg er trøtt, jeg sover.",Når jeg er trøtt|sover|jeg,"Subordinate clause first, then verb, then subject.",fronted-clause
+v230,"If it rains tomorrow, we take the bus.","Hvis det regner i morgen, tar vi bussen.","Hvis det regner i morgen, vi tar bussen.",Hvis det regner i morgen|tar|vi|bussen,"After hvis-clause: verb, then subject.",fronted-clause
+v231,"When she comes home, she cooks dinner.","Når hun kommer hjem, lager hun middag.","Når hun kommer hjem, hun lager middag.",Når hun kommer hjem|lager|hun|middag,Same pattern: verb second after the whole clause.,fronted-clause
+v232,She is not at home.,Hun er ikke hjemme.,Hun ikke er hjemme.,Hun|er|ikke|hjemme,In a main clause ikke stands after the verb.,negation
+v233,We never eat meat.,Vi spiser aldri kjøtt.,Vi aldri spiser kjøtt.,Vi|spiser|aldri|kjøtt,In a main clause aldri stands after the verb.,negation
+v234,I always drink tea in the evening.,Jeg drikker alltid te om kvelden.,Jeg alltid drikker te om kvelden.,Jeg|drikker|alltid|te|om kvelden,Main clause: alltid stands after the verb.,negation
+v235,What are you eating?,Hva spiser du?,Hva du spiser?,Hva|spiser|du,In questions with a question word the verb is second.,question
+v236,Where do you live?,Hvor bor du?,Hvor du bor?,Hvor|bor|du,"Question word, verb, subject.",question
+v237,When are you coming?,Når kommer du?,Når du kommer?,Når|kommer|du,"Question word, verb, subject.",question
+v238,Why are you tired?,Hvorfor er du trøtt?,Hvorfor du er trøtt?,Hvorfor|er|du|trøtt,"Question word, verb, subject.",question
+v239,Do you speak Norwegian?,Snakker du norsk?,Du snakker norsk?,Snakker|du|norsk,Yes/no question: the verb comes first. Norwegian has no do-support.,question
+v240,Are you coming tomorrow?,Kommer du i morgen?,Du kommer i morgen?,Kommer|du|i morgen,Yes/no question: verb first.,question
+v241,Who is that?,Hvem er det?,Hvem det er?,Hvem|er|det,"Question word, verb, then the rest.",question
+v242,How much does it cost?,Hvor mye koster det?,Hvor mye det koster?,Hvor mye|koster|det,A question phrase can have two words and still counts as one chunk.,question
+v243,Now I want to eat.,Nå vil jeg spise.,Nå jeg vil spise.,Nå|vil|jeg|spise,"With a modal, the modal is second and the main verb stays at the end.",fronted-adverbial;modal
+v244,Tomorrow I must work.,I morgen må jeg jobbe.,I morgen jeg må jobbe.,I morgen|må|jeg|jobbe,The modal verb is second; the infinitive follows.,fronted-adverbial;modal
+v245,Today I cannot come.,I dag kan jeg ikke komme.,I dag jeg kan ikke komme.,I dag|kan|jeg|ikke|komme,"Modal, subject, ikke, infinitive.",fronted-adverbial;modal;negation
+v246,Afterwards we can eat dinner.,Etterpå kan vi spise middag.,Etterpå vi kan spise middag.,Etterpå|kan|vi|spise|middag,"Modal second, then the subject.",fronted-adverbial;modal
+v247,On Monday I have a Norwegian class.,På mandag har jeg norsktime.,På mandag jeg har norsktime.,På mandag|har|jeg|norsktime,Verb second after a day phrase.,fronted-adverbial
+v248,In the evening we usually watch TV.,Om kvelden ser vi vanligvis på TV.,Om kvelden vi ser vanligvis på TV.,Om kvelden|ser|vi|vanligvis|på TV,"Verb second, then subject, then the adverb.",fronted-adverbial
+v249,Sometimes I walk to work.,Noen ganger går jeg til jobben.,Noen ganger jeg går til jobben.,Noen ganger|går|jeg|til jobben,Noen ganger is one chunk in first position.,fronted-adverbial
+v250,Then the bus comes.,Så kommer bussen.,Så bussen kommer.,Så|kommer|bussen,"The subject can be a noun: verb second, noun after.",fronted-adverbial

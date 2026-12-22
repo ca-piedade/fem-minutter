@@ -1,0 +1,51 @@
+id,word,accent,meaning_en,pair_id,pair_word,pair_meaning_en,example_nb,note,tags
+pa01,bønder,1,farmers,p1,bønner,beans,Mange bønder bor på landet.,"True minimal pair. Irregular plural of bonde, with accent 1.",minimal-pair;noun
+pa02,bønner,2,beans,p1,bønder,farmers,Jeg liker grønne bønner til middag.,True minimal pair (bønne + r). The plural of bønn (prayers) may sound like bønder; verify by ear.,minimal-pair;noun;verify
+pa03,tanken,1,the tank,p2,tanken,the thought,Tanken er nesten tom.,True minimal pair. One-syllable stem tank + en.,minimal-pair;noun
+pa04,tanken,2,the thought,p2,tanken,the tank,Tanken på reisen gjør meg glad.,True minimal pair. Two-syllable stem tanke + n.,minimal-pair;noun
+pa05,hender,1,hands,p3,hender,happens,Hun har kalde hender.,"True minimal pair. Plural of hånd, accent 1.",minimal-pair;noun
+pa06,hender,2,happens,p3,hender,hands,Det hender at jeg tar bussen.,"True minimal pair. Verb hende, accent 2.",minimal-pair;verb
+pa07,bilen,1,the car,,,,Bilen står utenfor huset.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa08,boken,1,the book,,,,Boken ligger på bordet.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa09,gutten,1,the boy,,,,Gutten spiser et eple.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa10,hunden,1,the dog,,,,Hunden sover i sofaen.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa11,dagen,1,the day,,,,Dagen var lang.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa12,huset,1,the house,,,,Huset er gult.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa13,bordet,1,the table,,,,Bordet er stort.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa14,brødet,1,the bread,,,,Brødet er ferskt.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa15,byen,1,the city,,,,Byen er stor.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa16,fisken,1,the fish,,,,Fisken er god.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa17,regnet,1,the rain,,,,Regnet faller hele dagen.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa18,solen,1,the sun,,,,Solen skinner i dag.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa19,bøker,1,books,,,,Jeg leser mange bøker.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa20,biler,1,cars,,,,Det er mange biler i gata.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa21,hunder,1,dogs,,,,Naboen har to hunder.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa22,venner,1,friends,,,,Jeg har gode venner.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa23,barna,1,the children,,,,Barna leker ute.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa24,stolen,1,the chair,,,,Stolen er blå.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa25,døren,1,the door,,,,Døren er åpen.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa26,veien,1,the road,,,,Veien er lang.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa27,katten,1,the cat,,,,Katten sitter i vinduet.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa28,maten,1,the food,,,,Maten er klar.,Rule: one-syllable stem + ending gives accent 1.,contrast;accent1;noun
+pa29,sommerferie,2,summer holiday,,,,Vi har sommerferie i juli.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa30,kjøkkenbord,2,kitchen table,,,,Vi spiser ved kjøkkenbordet.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa31,bilnøkkel,2,car key,,,,Hvor er bilnøkkelen min?,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa32,bokhylle,2,bookshelf,,,,Jeg trenger en ny bokhylle.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa33,tannbørste,2,toothbrush,,,,Jeg har glemt tannbørsten.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa34,sykkelvei,2,cycle path,,,,Det er en god sykkelvei til skolen.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa35,sovesofa,2,sofa bed,,,,Vi har en sovesofa i stua.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa36,skolebok,2,school book,,,,Jeg har glemt skoleboka mi.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa37,vinterjakke,2,winter jacket,,,,Jeg trenger en ny vinterjakke.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa38,fotballkamp,2,football match,,,,Vi ser en fotballkamp i kveld.,Rule: compound words normally have accent 2. verify by ear.,contrast;accent2;compound;verify
+pa39,jente,2,girl,,,,Hun er en glad jente.,"Two-syllable word with stress on the first syllable, accent 2.",contrast;accent2;noun
+pa40,jenter,2,girls,,,,Det er mange jenter i klassen.,"Two-syllable word with stress on the first syllable, accent 2.",contrast;accent2;noun
+pa41,gutter,2,boys,,,,Det er to gutter i hagen.,"Two-syllable word with stress on the first syllable, accent 2.",contrast;accent2;noun
+pa42,bestemor,2,grandmother,,,,Bestemor bor i Bergen.,Rule: compound words normally have accent 2. verify by ear.,contrast;accent2;compound;verify
+pa43,hverdag,2,"weekday, everyday life",,,,Hverdagen min er travel.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa44,søndag,2,Sunday,,,,Vi drar på tur på søndag.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa45,dagbok,2,diary,,,,Hun skriver i dagboka hver kveld.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa46,skolegård,2,schoolyard,,,,Barna leker i skolegården.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa47,togstasjon,2,train station,,,,Hvor er togstasjonen?,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa48,morgenmat,2,breakfast,,,,Vi spiser morgenmat sammen.,Rule: compound words normally have accent 2.,contrast;accent2;compound
+pa49,arbeidsdag,2,working day,,,,Det var en lang arbeidsdag.,Rule: compound words normally have accent 2. verify by ear.,contrast;accent2;compound;verify
+pa50,bursdag,2,birthday,,,,I dag har jeg bursdag.,Rule: compound words normally have accent 2.,contrast;accent2;compound
