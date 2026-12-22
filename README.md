@@ -13,6 +13,21 @@ Most apps teach vocabulary. Fem minutter goes after the things English speakers 
 
 Sessions last five minutes and use spaced repetition (FSRS).
 
+## How to try it (offline, no install)
+
+The app is bundled as a single offline HTML file: [`app/fem-minutter.html`](app/fem-minutter.html).
+
+1. Open [`app/fem-minutter.html`](app/fem-minutter.html) on GitHub and click **Download raw file** (top right of the file view).
+2. Double-click the downloaded `fem-minutter.html` file to open it in Chrome or Edge. No server, npm, or install needed.
+3. For Norwegian audio on Windows: *Settings › Time & language › Speech › Manage voices › Add voices › Norwegian (Bokmål)*, then reopen the file.
+
+To rebuild the HTML file after editing decks or units (Python 3.9+, standard library only):
+
+```
+python3 tools/build_app.py
+```
+(Windows: `py tools\build_app.py`)
+
 ## Status
 
 Early work in progress.
