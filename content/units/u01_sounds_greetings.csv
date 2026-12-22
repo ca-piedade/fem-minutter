@@ -1,51 +1,51 @@
-id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
-u01-001,1,card,Hello (informal),Hei,,,Hei,"Use it for everyone, any time of day.",greetings
-u01-002,1,card,Thank you,Takk,,,Takk,Two k's: the vowel is short.,greetings
-u01-003,1,card,Yes,Ja,,,Ja,Said like 'ya'. J is like English y.,greetings
-u01-004,1,card,No,Nei,,,Nei,,greetings
-u01-005,1,card,Here you are / You're welcome,Vær så god,,,Vær så god,"Said when you hand something over, or when someone thanks you.",greetings
-u01-006,1,card,Please (when asking for something),Vær så snill,,,Vær så snill,,greetings
-u01-007,1,card,Good morning,God morgen,,,God morgen,Final d in 'god' is silent: 'goo'.,greetings;silent-letters
-u01-008,1,card,Good evening,God kveld,,,God kveld,,greetings
-u01-009,1,card,Good night,God natt,,,God natt,,greetings
-u01-010,1,card,Goodbye,Ha det bra,,,Ha det bra,Literally 'have it well'. Short form: Ha det.,greetings
-u01-011,1,card,See you!,Vi ses,,,Vi ses,,greetings
-u01-012,1,card,Sorry / Excuse me,Unnskyld,,,Unnskyld,,greetings
-u01-013,1,card,Thank you very much,Tusen takk,,,Tusen takk,Literally 'a thousand thanks'.,greetings
-u01-014,1,card,Welcome,Velkommen,,,Velkommen,,greetings
-u01-015,1,card,My name is Anna.,Jeg heter Anna.,,,Jeg heter Anna.,"Heter = is called. J is like y, and 'jeg' sounds like 'yai'.",greetings
-u01-016,1,card,What is your name?,Hva heter du?,,,Hva heter du?,Hv is just a v sound: 'va'.,greetings;silent-letters
-u01-017,1,card,Nice to meet you.,Hyggelig å møte deg.,,,Hyggelig å møte deg.,,greetings
-u01-018,1,card,How are you?,Hvordan går det?,,,Hvordan går det?,Literally 'how goes it'.,greetings
-u01-019,1,card,"Fine, thanks.","Bra, takk.",,,"Bra, takk.",,greetings
-u01-020,1,listen,Listen. What do you hear?,Hei,Nei|Hei|Ha det,,Hei,,greetings
-u01-021,1,card,And you?,Og du?,,,Og du?,'og' is said 'o'; the g is silent.,greetings;silent-letters
-u01-022,1,card,I come from Portugal.,Jeg kommer fra Portugal.,,,Jeg kommer fra Portugal.,,greetings
-u01-023,1,card,year (practise the å sound),år,,,år,Å is like the 'o' in 'more'.,sounds;å
-u01-024,1,card,to go (å sound),gå,,,gå,,sounds;å
-u01-025,1,choice,How do you say 'Thank you'?,Takk,Takk|Hei|Ja,,Takk,,greetings
-u01-026,1,card,berry (practise the æ sound),bær,,,bær,"Æ is like the 'a' in 'cat', but longer.",sounds;æ
-u01-027,1,card,pear (æ sound),pære,,,pære,,sounds;æ
-u01-028,1,card,island (practise the ø sound),øy,,,øy,"Ø is like German ö, or the 'ur' in 'burn' without the r.",sounds;ø
-u01-029,1,listen,Listen. What do you hear?,Ha det bra,God morgen|Ha det bra|God natt,,Ha det bra,,greetings
-u01-030,1,card,beer (ø sound),øl,,,øl,,sounds;ø
-u01-031,1,card,dress (practise the kj sound),kjole,,,kjole,"Kj is like the 'ch' in German 'ich'. Before i, y and j, k also gets this sound.",sounds;kj
-u01-032,1,card,cinema (k before i),kino,,,kino,K before i sounds like kj.,sounds;kj
-u01-033,1,card,chocolate (practise the sj sound),sjokolade,,,sjokolade,Sj is like English 'sh'.,sounds;sj
-u01-034,1,choice,How do you say 'Goodbye'?,Ha det bra,Ha det bra|God morgen|Hyggelig å møte deg,,Ha det bra,,greetings
-u01-035,1,card,ski (sk before i is also 'sj'),ski,,,ski,"Sk before i, y and ø is said 'sh': 'shee'.",sounds;sj
-u01-036,1,card,Norwegian (practise the rs sound),norsk,,,norsk,Rs is usually said 'sh' in Eastern Norwegian.,sounds;rs
-u01-037,1,card,first (rs sound),første,,,første,,sounds;rs
-u01-038,1,order,I come from Portugal.,Jeg kommer fra Portugal.,,Jeg|kommer|fra|Portugal,Jeg kommer fra Portugal.,,greetings
-u01-039,1,card,what (hv is just v),hva,,,hva,The h is silent: 'va'.,sounds;silent-letters
-u01-040,1,card,home (hj is just j),hjem,,,hjem,The h is silent: 'yem'.,sounds;silent-letters
-u01-041,1,card,roof (long vowel: one k),tak,,,tak,One consonant after the vowel means the vowel is long.,sounds;long-short
-u01-042,1,card,thanks (short vowel: two k's),takk,,,takk,Two consonants after the vowel mean the vowel is short.,sounds;long-short
-u01-043,1,choice,Which three letters come after Z in the Norwegian alphabet?,"æ, ø, å","æ, ø, å|ä, ö, å|é, è, ç",,,The Norwegian alphabet has 29 letters.,sounds;alphabet;check
-u01-044,1,listen,Listen. What do you hear?,God kveld,God natt|God kveld|God morgen,,God kveld,,greetings;check
-u01-045,1,listen,Listen. Choose the best reply.,Jeg heter Anna.,"Jeg kommer fra Portugal.|Bra, takk.|Jeg heter Anna.",,Hva heter du?,,greetings;check
-u01-046,1,listen,Listen. Choose the best reply.,"Bra, takk.","Bra, takk.|Ha det bra.|Vi ses.",,Hvordan går det?,,greetings;check
-u01-047,1,choice,Which word starts with the 'sh' sound?,ski,kjole|ski|kino,,,Sk before i is said 'sh'. Kino and kjole start with the kj sound.,sounds;sj;check
-u01-048,1,choice,Which word means 'what' and is said 'va'?,hva,hvem|hvor|hva,,hva,,silent-letters;check
-u01-049,1,order,My name is Anna.,Jeg heter Anna.,,Jeg|heter|Anna,Jeg heter Anna.,,greetings;check
-u01-050,1,order,Nice to meet you.,Hyggelig å møte deg.,,Hyggelig|å|møte|deg,Hyggelig å møte deg.,,greetings;check
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u01-001,1,card,Hello (informal),Hei,,,Hei,"Use it for everyone, any time of day.",greetings,
+u01-002,1,card,Thank you,Takk,,,Takk,Two k's: the vowel is short.,greetings,
+u01-003,1,card,Yes,Ja,,,Ja,Said like 'ya'. J is like English y.,greetings,
+u01-004,1,card,No,Nei,,,Nei,,greetings,
+u01-005,1,card,Here you are / You're welcome,Vær så god,,,Vær så god,"Said when you hand something over, or when someone thanks you.",greetings,
+u01-006,1,card,Please (when asking for something),Vær så snill,,,Vær så snill,,greetings,
+u01-007,1,card,Good morning,God morgen,,,God morgen,Final d in 'god' is silent: 'goo'.,greetings;silent-letters,
+u01-008,1,card,Good evening,God kveld,,,God kveld,,greetings,
+u01-009,1,card,Good night,God natt,,,God natt,,greetings,
+u01-010,1,card,Goodbye,Ha det bra,,,Ha det bra,Literally 'have it well'. Short form: Ha det.,greetings,
+u01-011,1,card,See you!,Vi ses,,,Vi ses,,greetings,
+u01-012,1,card,Sorry / Excuse me,Unnskyld,,,Unnskyld,,greetings,
+u01-013,1,card,Thank you very much,Tusen takk,,,Tusen takk,Literally 'a thousand thanks'.,greetings,
+u01-014,1,card,Welcome,Velkommen,,,Velkommen,,greetings,
+u01-015,1,card,My name is Anna.,Jeg heter Anna.,,,Jeg heter Anna.,"Heter = is called. J is like y, and 'jeg' sounds like 'yai'.",greetings,
+u01-016,1,card,What is your name?,Hva heter du?,,,Hva heter du?,Hv is just a v sound: 'va'.,greetings;silent-letters,
+u01-017,1,card,Nice to meet you.,Hyggelig å møte deg.,,,Hyggelig å møte deg.,,greetings,
+u01-018,1,card,How are you?,Hvordan går det?,,,Hvordan går det?,Literally 'how goes it'.,greetings,
+u01-019,1,card,"Fine, thanks.","Bra, takk.",,,"Bra, takk.",,greetings,
+u01-020,1,listen,Listen. What do you hear?,Hei,Nei|Hei|Ha det,,Hei,,greetings,Hello
+u01-021,1,card,And you?,Og du?,,,Og du?,'og' is said 'o'; the g is silent.,greetings;silent-letters,
+u01-022,1,card,I come from Portugal.,Jeg kommer fra Portugal.,,,Jeg kommer fra Portugal.,,greetings,
+u01-023,1,card,year (practise the å sound),år,,,år,Å is like the 'o' in 'more'.,sounds;å,
+u01-024,1,card,to go (å sound),gå,,,gå,,sounds;å,
+u01-025,1,choice,How do you say 'Thank you'?,Takk,Takk|Hei|Ja,,Takk,,greetings,Thank you
+u01-026,1,card,berry (practise the æ sound),bær,,,bær,"Æ is like the 'a' in 'cat', but longer.",sounds;æ,
+u01-027,1,card,pear (æ sound),pære,,,pære,,sounds;æ,
+u01-028,1,card,island (practise the ø sound),øy,,,øy,"Ø is like German ö, or the 'ur' in 'burn' without the r.",sounds;ø,
+u01-029,1,listen,Listen. What do you hear?,Ha det bra,God morgen|Ha det bra|God natt,,Ha det bra,,greetings,Goodbye
+u01-030,1,card,beer (ø sound),øl,,,øl,,sounds;ø,
+u01-031,1,card,dress (practise the kj sound),kjole,,,kjole,"Kj is like the 'ch' in German 'ich'. Before i, y and j, k also gets this sound.",sounds;kj,
+u01-032,1,card,cinema (k before i),kino,,,kino,K before i sounds like kj.,sounds;kj,
+u01-033,1,card,chocolate (practise the sj sound),sjokolade,,,sjokolade,Sj is like English 'sh'.,sounds;sj,
+u01-034,1,choice,How do you say 'Goodbye'?,Ha det bra,Ha det bra|God morgen|Hyggelig å møte deg,,Ha det bra,,greetings,Goodbye
+u01-035,1,card,ski (sk before i is also 'sj'),ski,,,ski,"Sk before i, y and ø is said 'sh': 'shee'.",sounds;sj,
+u01-036,1,card,Norwegian (practise the rs sound),norsk,,,norsk,Rs is usually said 'sh' in Eastern Norwegian.,sounds;rs,
+u01-037,1,card,first (rs sound),første,,,første,,sounds;rs,
+u01-038,1,order,I come from Portugal.,Jeg kommer fra Portugal.,,Jeg|kommer|fra|Portugal,Jeg kommer fra Portugal.,,greetings,I come from Portugal.
+u01-039,1,card,what (hv is just v),hva,,,hva,The h is silent: 'va'.,sounds;silent-letters,
+u01-040,1,card,home (hj is just j),hjem,,,hjem,The h is silent: 'yem'.,sounds;silent-letters,
+u01-041,1,card,roof (long vowel: one k),tak,,,tak,One consonant after the vowel means the vowel is long.,sounds;long-short,
+u01-042,1,card,thanks (short vowel: two k's),takk,,,takk,Two consonants after the vowel mean the vowel is short.,sounds;long-short,
+u01-043,1,choice,Which three letters come after Z in the Norwegian alphabet?,"æ, ø, å","æ, ø, å|ä, ö, å|é, è, ç",,,The Norwegian alphabet has 29 letters.,sounds;alphabet;check,
+u01-044,1,listen,Listen. What do you hear?,God kveld,God natt|God kveld|God morgen,,God kveld,,greetings;check,Good evening
+u01-045,1,listen,Listen. Choose the best reply.,Jeg heter Anna.,"Jeg kommer fra Portugal.|Bra, takk.|Jeg heter Anna.",,Hva heter du?,,greetings;check,Hva heter du? = What is your name? → Jeg heter Anna. = My name is Anna.
+u01-046,1,listen,Listen. Choose the best reply.,"Bra, takk.","Bra, takk.|Ha det bra.|Vi ses.",,Hvordan går det?,,greetings;check,"Hvordan går det? = How are you? → Bra, takk. = Fine, thanks."
+u01-047,1,choice,Which word starts with the 'sh' sound?,ski,kjole|ski|kino,,,Sk before i is said 'sh'. Kino and kjole start with the kj sound.,sounds;sj;check,ski
+u01-048,1,choice,Which word means 'what' and is said 'va'?,hva,hvem|hvor|hva,,hva,,silent-letters;check,what
+u01-049,1,order,My name is Anna.,Jeg heter Anna.,,Jeg|heter|Anna,Jeg heter Anna.,,greetings;check,My name is Anna.
+u01-050,1,order,Nice to meet you.,Hyggelig å møte deg.,,Hyggelig|å|møte|deg,Hyggelig å møte deg.,,greetings;check,Nice to meet you.

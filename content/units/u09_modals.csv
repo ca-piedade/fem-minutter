@@ -1,50 +1,50 @@
-id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
-u09-001,9,card,I can swim.,Jeg kan svømme.,,,Jeg kan svømme.,"kan = can. After a modal verb the next verb is a bare infinitive, with no 'å'.",modals;kan
-u09-002,9,card,She can speak Norwegian.,Hun kan snakke norsk.,,,Hun kan snakke norsk.,,modals;kan
-u09-003,9,card,Can you help me?,Kan du hjelpe meg?,,,Kan du hjelpe meg?,In questions the modal comes first.,modals;kan
-u09-004,9,card,Can I have a coffee?,Kan jeg få en kaffe?,,,Kan jeg få en kaffe?,'få' means 'get' or 'have'. This is a polite request.,modals;kan
-u09-005,9,card,I cannot come.,Jeg kan ikke komme.,,,Jeg kan ikke komme.,'ikke' comes right after the modal.,modals;kan;negation
-u09-006,9,card,I want to learn Norwegian.,Jeg vil lære norsk.,,,Jeg vil lære norsk.,vil = want to.,modals;vil
-u09-007,9,card,Do you want tea?,Vil du ha te?,,,Vil du ha te?,'vil' + ha = want to have.,modals;vil
-u09-008,9,card,"I would like a coffee, please.",Jeg vil gjerne ha en kaffe.,,,Jeg vil gjerne ha en kaffe.,'gjerne' makes it polite.,modals;vil
-u09-009,9,card,We want to travel.,Vi vil reise.,,,Vi vil reise.,,modals;vil
-u09-010,9,choice,Which is correct? (I want to sleep.),Jeg vil sove.,Jeg vil å sove.|Jeg vil sove.|Jeg vil sover.,,Jeg vil sove.,No 'å' and no present tense after a modal verb.,modals;vil
-u09-011,9,card,I must go now.,Jeg må gå nå.,,,Jeg må gå nå.,"må = must, have to.",modals;må
-u09-012,9,card,You must eat.,Du må spise.,,,Du må spise.,,modals;må
-u09-013,9,card,We have to work tomorrow.,Vi må jobbe i morgen.,,,Vi må jobbe i morgen.,,modals;må
-u09-014,9,card,You must not smoke here.,Du må ikke røyke her.,,,Du må ikke røyke her.,'må ikke' means must not.,modals;må;negation
-u09-015,9,card,You do not need to come.,Du trenger ikke å komme.,,,Du trenger ikke å komme.,"'trenger' is not a modal verb, so it takes 'å'.",modals;må;negation
-u09-016,9,listen,Listen. What do you hear?,Jeg må gå nå.,Jeg kan gå nå.|Jeg må gå nå.|Jeg vil gå nå.,,Jeg må gå nå.,,modals;må
-u09-017,9,card,Shall we go?,Skal vi gå?,,,Skal vi gå?,"skal vi = shall we, a suggestion.",modals;skal
-u09-018,9,card,I am going to buy bread.,Jeg skal kjøpe brød.,,,Jeg skal kjøpe brød.,skal also means a plan.,modals;skal
-u09-019,9,card,You should sleep more.,Du bør sove mer.,,,Du bør sove mer.,"bør = should, advice.",modals;bør
-u09-020,9,card,You should call the doctor.,Du bør ringe legen.,,,Du bør ringe legen.,,modals;bør
-u09-021,9,choice,Which one means 'should'?,bør,bør|må|vil,,bør,,modals;bør
-u09-022,9,choice,Which is correct? (I cannot come.),Jeg kan ikke komme.,Jeg ikke kan komme.|Jeg kan ikke komme.|Jeg kan komme ikke.,,Jeg kan ikke komme.,,modals;negation
-u09-023,9,card,Today I have to work.,I dag må jeg jobbe.,,,I dag må jeg jobbe.,"The modal is the second element, so the subject moves behind it.",modals;v2
-u09-024,9,card,Tomorrow we can eat together.,I morgen kan vi spise sammen.,,,I morgen kan vi spise sammen.,,modals;v2
-u09-025,9,card,Can you speak more slowly?,Kan du snakke saktere?,,,Kan du snakke saktere?,,modals;kan
-u09-026,9,card,I can speak a little Norwegian.,Jeg kan snakke litt norsk.,,,Jeg kan snakke litt norsk.,,modals;kan
-u09-027,9,card,May I come in?,Får jeg komme inn?,,,Får jeg komme inn?,"'få' can also mean 'may', to ask permission.",modals;få
-u09-028,9,card,You can sit here.,Du kan sitte her.,,,Du kan sitte her.,,modals;kan
-u09-029,9,card,Can I pay by card?,Kan jeg betale med kort?,,,Kan jeg betale med kort?,,modals;kan
-u09-030,9,card,He has to work a lot.,Han må jobbe mye.,,,Han må jobbe mye.,,modals;må
-u09-031,9,card,I do not want to wait.,Jeg vil ikke vente.,,,Jeg vil ikke vente.,,modals;vil;negation
-u09-032,9,card,Today she cannot come.,I dag kan hun ikke komme.,,,I dag kan hun ikke komme.,"Verb second, then the subject, then ikke.",modals;v2;negation
-u09-033,9,card,I could not sleep.,Jeg kunne ikke sove.,,,Jeg kunne ikke sove.,Past forms: kan becomes kunne.,modals;past
-u09-034,9,card,I had to work.,Jeg måtte jobbe.,,,Jeg måtte jobbe.,må becomes måtte.,modals;past
-u09-035,9,card,I wanted to go home.,Jeg ville gå hjem.,,,Jeg ville gå hjem.,vil becomes ville.,modals;past
-u09-036,9,card,We were going to leave.,Vi skulle reise.,,,Vi skulle reise.,skal becomes skulle.,modals;past
-u09-037,9,card,You ought to have called.,Du burde ha ringt.,,,Du burde ha ringt.,"verify: bør becomes burde. After burde, 'ha' + participle looks back in time.",modals;past
-u09-038,9,listen,Listen. What do you hear?,Jeg vil gjerne ha en kaffe.,Jeg vil gjerne ha en kake.|Jeg vil ikke ha en kaffe.|Jeg vil gjerne ha en kaffe.,,Jeg vil gjerne ha en kaffe.,,modals;vil
-u09-039,9,listen,Listen. Choose the best reply.,"Ja, selvfølgelig.","Ja, selvfølgelig.|Jeg heter Anna.|Jeg bor i Oslo.",,Kan jeg få en kaffe?,A natural reply to a polite request.,modals;kan
-u09-040,9,choice,Which is the past of 'må'? (I had to go.),måtte,måttet|måtte|måt,,måtte,,modals;past
-u09-041,9,choice,Which is correct? (We must go home.),Vi må gå hjem.,Vi må å gå hjem.|Vi må går hjem.|Vi må gå hjem.,,Vi må gå hjem.,,modals;må
-u09-042,9,choice,Which is correct? (I could not sleep.),Jeg kunne ikke sove.,Jeg kunne ikke sove.|Jeg kan ikke sovet.|Jeg kunne ikke å sove.,,Jeg kunne ikke sove.,,modals;past;check
-u09-043,9,listen,Listen. What do you hear?,Du bør sove mer.,Du kan sove mer.|Du bør sove mer.|Du må sove mer.,,Du bør sove mer.,,modals;bør;check
-u09-044,9,order,Can you help me?,Kan du hjelpe meg?,,Kan|du|hjelpe|meg,Kan du hjelpe meg?,,modals;kan;check
-u09-045,9,order,I do not want to eat fish.,Jeg vil ikke spise fisk.,,Jeg|vil|ikke|spise|fisk,Jeg vil ikke spise fisk.,,modals;vil;negation;check
-u09-046,9,order,Tomorrow I must work.,I morgen må jeg jobbe.,,I morgen|må|jeg|jobbe,I morgen må jeg jobbe.,,modals;v2;check
-u09-047,9,order,Shall we eat together?,Skal vi spise sammen?,,Skal|vi|spise|sammen,Skal vi spise sammen?,,modals;skal;check
-u09-048,9,order,You should call the doctor.,Du bør ringe legen.,,Du|bør|ringe|legen,Du bør ringe legen.,,modals;bør;check
-u09-049,9,order,Today we cannot come.,I dag kan vi ikke komme.,,I dag|kan|vi|ikke|komme,I dag kan vi ikke komme.,,modals;v2;negation;check
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u09-001,9,card,I can swim.,Jeg kan svømme.,,,Jeg kan svømme.,"kan = can. After a modal verb the next verb is a bare infinitive, with no 'å'.",modals;kan,
+u09-002,9,card,She can speak Norwegian.,Hun kan snakke norsk.,,,Hun kan snakke norsk.,,modals;kan,
+u09-003,9,card,Can you help me?,Kan du hjelpe meg?,,,Kan du hjelpe meg?,In questions the modal comes first.,modals;kan,
+u09-004,9,card,Can I have a coffee?,Kan jeg få en kaffe?,,,Kan jeg få en kaffe?,'få' means 'get' or 'have'. This is a polite request.,modals;kan,
+u09-005,9,card,I cannot come.,Jeg kan ikke komme.,,,Jeg kan ikke komme.,'ikke' comes right after the modal.,modals;kan;negation,
+u09-006,9,card,I want to learn Norwegian.,Jeg vil lære norsk.,,,Jeg vil lære norsk.,vil = want to.,modals;vil,
+u09-007,9,card,Do you want tea?,Vil du ha te?,,,Vil du ha te?,'vil' + ha = want to have.,modals;vil,
+u09-008,9,card,"I would like a coffee, please.",Jeg vil gjerne ha en kaffe.,,,Jeg vil gjerne ha en kaffe.,'gjerne' makes it polite.,modals;vil,
+u09-009,9,card,We want to travel.,Vi vil reise.,,,Vi vil reise.,,modals;vil,
+u09-010,9,choice,Which is correct? (I want to sleep.),Jeg vil sove.,Jeg vil å sove.|Jeg vil sove.|Jeg vil sover.,,Jeg vil sove.,No 'å' and no present tense after a modal verb.,modals;vil,I want to sleep.
+u09-011,9,card,I must go now.,Jeg må gå nå.,,,Jeg må gå nå.,"må = must, have to.",modals;må,
+u09-012,9,card,You must eat.,Du må spise.,,,Du må spise.,,modals;må,
+u09-013,9,card,We have to work tomorrow.,Vi må jobbe i morgen.,,,Vi må jobbe i morgen.,,modals;må,
+u09-014,9,card,You must not smoke here.,Du må ikke røyke her.,,,Du må ikke røyke her.,'må ikke' means must not.,modals;må;negation,
+u09-015,9,card,You do not need to come.,Du trenger ikke å komme.,,,Du trenger ikke å komme.,"'trenger' is not a modal verb, so it takes 'å'.",modals;må;negation,
+u09-016,9,listen,Listen. What do you hear?,Jeg må gå nå.,Jeg kan gå nå.|Jeg må gå nå.|Jeg vil gå nå.,,Jeg må gå nå.,,modals;må,I have to go now.
+u09-017,9,card,Shall we go?,Skal vi gå?,,,Skal vi gå?,"skal vi = shall we, a suggestion.",modals;skal,
+u09-018,9,card,I am going to buy bread.,Jeg skal kjøpe brød.,,,Jeg skal kjøpe brød.,skal also means a plan.,modals;skal,
+u09-019,9,card,You should sleep more.,Du bør sove mer.,,,Du bør sove mer.,"bør = should, advice.",modals;bør,
+u09-020,9,card,You should call the doctor.,Du bør ringe legen.,,,Du bør ringe legen.,,modals;bør,
+u09-021,9,choice,Which one means 'should'?,bør,bør|må|vil,,bør,,modals;bør,should
+u09-022,9,choice,Which is correct? (I cannot come.),Jeg kan ikke komme.,Jeg ikke kan komme.|Jeg kan ikke komme.|Jeg kan komme ikke.,,Jeg kan ikke komme.,,modals;negation,I cannot come.
+u09-023,9,card,Today I have to work.,I dag må jeg jobbe.,,,I dag må jeg jobbe.,"The modal is the second element, so the subject moves behind it.",modals;v2,
+u09-024,9,card,Tomorrow we can eat together.,I morgen kan vi spise sammen.,,,I morgen kan vi spise sammen.,,modals;v2,
+u09-025,9,card,Can you speak more slowly?,Kan du snakke saktere?,,,Kan du snakke saktere?,,modals;kan,
+u09-026,9,card,I can speak a little Norwegian.,Jeg kan snakke litt norsk.,,,Jeg kan snakke litt norsk.,,modals;kan,
+u09-027,9,card,May I come in?,Får jeg komme inn?,,,Får jeg komme inn?,"'få' can also mean 'may', to ask permission.",modals;få,
+u09-028,9,card,You can sit here.,Du kan sitte her.,,,Du kan sitte her.,,modals;kan,
+u09-029,9,card,Can I pay by card?,Kan jeg betale med kort?,,,Kan jeg betale med kort?,,modals;kan,
+u09-030,9,card,He has to work a lot.,Han må jobbe mye.,,,Han må jobbe mye.,,modals;må,
+u09-031,9,card,I do not want to wait.,Jeg vil ikke vente.,,,Jeg vil ikke vente.,,modals;vil;negation,
+u09-032,9,card,Today she cannot come.,I dag kan hun ikke komme.,,,I dag kan hun ikke komme.,"Verb second, then the subject, then ikke.",modals;v2;negation,
+u09-033,9,card,I could not sleep.,Jeg kunne ikke sove.,,,Jeg kunne ikke sove.,Past forms: kan becomes kunne.,modals;past,
+u09-034,9,card,I had to work.,Jeg måtte jobbe.,,,Jeg måtte jobbe.,må becomes måtte.,modals;past,
+u09-035,9,card,I wanted to go home.,Jeg ville gå hjem.,,,Jeg ville gå hjem.,vil becomes ville.,modals;past,
+u09-036,9,card,We were going to leave.,Vi skulle reise.,,,Vi skulle reise.,skal becomes skulle.,modals;past,
+u09-037,9,card,You ought to have called.,Du burde ha ringt.,,,Du burde ha ringt.,"verify: bør becomes burde. After burde, 'ha' + participle looks back in time.",modals;past,
+u09-038,9,listen,Listen. What do you hear?,Jeg vil gjerne ha en kaffe.,Jeg vil gjerne ha en kake.|Jeg vil ikke ha en kaffe.|Jeg vil gjerne ha en kaffe.,,Jeg vil gjerne ha en kaffe.,,modals;vil,I would like a coffee.
+u09-039,9,listen,Listen. Choose the best reply.,"Ja, selvfølgelig.","Ja, selvfølgelig.|Jeg heter Anna.|Jeg bor i Oslo.",,Kan jeg få en kaffe?,A natural reply to a polite request.,modals;kan,"Kan jeg få en kaffe? = Can I have a coffee? → Ja, selvfølgelig. = Yes, of course."
+u09-040,9,choice,Which is the past of 'må'? (I had to go.),måtte,måttet|måtte|måt,,måtte,,modals;past,had to
+u09-041,9,choice,Which is correct? (We must go home.),Vi må gå hjem.,Vi må å gå hjem.|Vi må går hjem.|Vi må gå hjem.,,Vi må gå hjem.,,modals;må,We have to go home.
+u09-042,9,choice,Which is correct? (I could not sleep.),Jeg kunne ikke sove.,Jeg kunne ikke sove.|Jeg kan ikke sovet.|Jeg kunne ikke å sove.,,Jeg kunne ikke sove.,,modals;past;check,I could not sleep.
+u09-043,9,listen,Listen. What do you hear?,Du bør sove mer.,Du kan sove mer.|Du bør sove mer.|Du må sove mer.,,Du bør sove mer.,,modals;bør;check,You should sleep more.
+u09-044,9,order,Can you help me?,Kan du hjelpe meg?,,Kan|du|hjelpe|meg,Kan du hjelpe meg?,,modals;kan;check,Can you help me?
+u09-045,9,order,I do not want to eat fish.,Jeg vil ikke spise fisk.,,Jeg|vil|ikke|spise|fisk,Jeg vil ikke spise fisk.,,modals;vil;negation;check,I do not want to eat fish.
+u09-046,9,order,Tomorrow I must work.,I morgen må jeg jobbe.,,I morgen|må|jeg|jobbe,I morgen må jeg jobbe.,,modals;v2;check,Tomorrow I have to work.
+u09-047,9,order,Shall we eat together?,Skal vi spise sammen?,,Skal|vi|spise|sammen,Skal vi spise sammen?,,modals;skal;check,Shall we eat together?
+u09-048,9,order,You should call the doctor.,Du bør ringe legen.,,Du|bør|ringe|legen,Du bør ringe legen.,,modals;bør;check,You should call the doctor.
+u09-049,9,order,Today we cannot come.,I dag kan vi ikke komme.,,I dag|kan|vi|ikke|komme,I dag kan vi ikke komme.,,modals;v2;negation;check,Today we cannot come.

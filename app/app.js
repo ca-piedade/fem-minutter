@@ -84,7 +84,8 @@
       settings: {
         speechRate: 1.0,
         autoPlay: true,
-        voiceBannerDismissed: false
+        voiceBannerDismissed: false,
+        direction: "en-no"
       },
       unlockedUnits: [1],
       bestChecks: {},
@@ -117,6 +118,9 @@
   }
 
   let state = loadState();
+  if (["en-no", "no-en", "mixed"].indexOf(state.settings.direction) === -1) {
+    state.settings.direction = "en-no";
+  }
 
   function saveState() {
     try {
@@ -894,6 +898,7 @@
     session.shuffledOptions = [];
     session.orderBank = [];
     session.orderTray = [];
+    session.dir = isDirectionItem(item) ? pickDirection() : "en-no";
 
     if (item.type === "choice" || item.type === "listen") {
       if (item.options && item.options.length > 0) {
@@ -913,13 +918,51 @@
       session.orderTray = [];
     }
 
-    if (state.settings.autoPlay && (item.type === "listen" || item.type === "pitch") && item.audio_nb) {
+    if (state.settings.autoPlay && (item.type === "listen" || item.type === "pitch" || (isDirectionItem(item) && session.dir === "no-en")) && item.audio_nb) {
       setTimeout(() => {
         if (currentView === "session" && currentItem() && currentItem().id === item.id) {
           speak(item.audio_nb);
         }
       }, 160);
     }
+  }
+
+  // ---------- Card direction (EN -> NO, NO -> EN, Mixed) ----------
+  function isDirectionItem(item) {
+    return !!item && item.type === "card" && (item.deck === "false_friends" || !item.deck);
+  }
+
+  function pickDirection() {
+    const d = state.settings.direction;
+    if (d === "mixed") return Math.random() < 0.5 ? "en-no" : "no-en";
+    return d === "no-en" ? "no-en" : "en-no";
+  }
+
+  function renderDirectionToggle() {
+    const cur = state.settings.direction;
+    const opts = [
+      { v: "en-no", label: "EN → NO" },
+      { v: "no-en", label: "NO → EN" },
+      { v: "mixed", label: "Mixed" }
+    ];
+    return (
+      '<div class="dir-toggle" role="group" aria-label="Card direction">' +
+        '<span class="dir-label">Card direction</span>' +
+        '<div class="speed-group">' +
+          opts.map((o) =>
+            '<button type="button" class="speed-btn ' + (cur === o.v ? 'active' : '') + '" data-dir="' + o.v + '" aria-pressed="' + (cur === o.v ? 'true' : 'false') + '">' + o.label + '</button>'
+          ).join("") +
+        '</div>' +
+        (session && session.revealed ? '<span class="dir-hint">applies from the next card</span>' : '') +
+      '</div>'
+    );
+  }
+
+  function renderTranslation(item) {
+    const t = (item.translation_en || "").trim();
+    if (!t) return "";
+    const isReply = t.indexOf("→") >= 0;
+    return '<div class="feedback-translation">' + escapeHtml(isReply ? t : "= " + t) + '</div>';
   }
 
   function renderAudioBar(audioText, label) {
@@ -972,20 +1015,36 @@
     let bodyHtml = "";
 
     if (item.deck === "false_friends") {
+      const toEn = session.dir === "no-en";
       bodyHtml =
         '<div class="item-meta">' +
           '<span class="badge badge-navy">False friend</span>' +
+          '<span class="badge badge-amber">' + (toEn ? 'NO → EN' : 'EN → NO') + '</span>' +
           '<span style="font-size:0.84rem;color:var(--ink-muted);">' + escapeHtml((item.tags || []).join(" · ")) + '</span>' +
-        '</div>' +
-        '<div class="prompt-main">' + escapeHtml(item.norwegian) + '</div>' +
-        (item.looks_like ? '<div class="prompt-sub">Looks like: <strong>' + escapeHtml(item.looks_like) + '</strong></div>' : '') +
-        renderAudioBar(item.norwegian, "Listen to word");
-      if (!session.revealed) {
-        bodyHtml += '<button type="button" class="btn btn-primary btn-lg" id="btn-reveal">Show meaning</button>';
+        '</div>';
+      if (toEn) {
+        bodyHtml +=
+          '<div class="prompt-main">' + escapeHtml(item.norwegian) + '</div>' +
+          (item.looks_like ? '<div class="prompt-sub">Looks like: <strong>' + escapeHtml(item.looks_like) + '</strong></div>' : '') +
+          renderAudioBar(item.norwegian, "Listen to word");
+        if (!session.revealed) {
+          bodyHtml += '<button type="button" class="btn btn-primary btn-lg" id="btn-reveal">Show meaning</button>';
+        }
       } else {
         bodyHtml +=
+          '<div class="prompt-main">' + escapeHtml(item.english_meaning) + '</div>' +
+          '<div class="prompt-sub">Which Norwegian word is this? Watch out for false friends.</div>';
+        if (!session.revealed) {
+          bodyHtml += '<button type="button" class="btn btn-primary btn-lg" id="btn-reveal">Show Norwegian</button>';
+        } else {
+          bodyHtml += renderAudioBar(item.norwegian, "Listen to word");
+        }
+      }
+      if (session.revealed) {
+        bodyHtml +=
           '<div class="feedback-box">' +
-            '<div class="feedback-title">' + escapeHtml(item.english_meaning) + '</div>' +
+            '<div class="feedback-title">' + (toEn ? escapeHtml(item.english_meaning) : escapeHtml(item.norwegian) + ' <span class="feedback-translation" style="display:inline;margin:0 0 0 6px;">= ' + escapeHtml(item.english_meaning) + '</span>') + '</div>' +
+            (!toEn && item.looks_like ? '<div class="feedback-note">Looks like: <strong>' + escapeHtml(item.looks_like) + '</strong></div>' : '') +
             (item.trap_note ? '<div class="feedback-note">' + escapeHtml(item.trap_note) + '</div>' : '') +
             (item.example_nb
               ? '<div class="example-box"><div><strong>' + escapeHtml(item.example_nb) + '</strong>' +
@@ -1058,6 +1117,7 @@
           '<div class="feedback-box ' + (session.wasCorrect ? 'ok' : 'bad') + '">' +
             '<div class="feedback-title">' + (session.wasCorrect ? 'Correct!' : 'Correct order:') + '</div>' +
             '<div style="font-size:1.1rem;font-weight:700;margin-top:4px;">' + escapeHtml(item.answer_nb) + '</div>' +
+            renderTranslation(item) +
             (item.common_wrong ? '<div class="feedback-note"><strong>Common mistake:</strong> <s>' + escapeHtml(item.common_wrong) + '</s></div>' : '') +
             (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
           '</div>' +
@@ -1091,6 +1151,9 @@
           (!isListen && item.audio_nb ? renderAudioBar(item.audio_nb, "Listen") : '') +
           '<div class="feedback-box ' + (session.wasCorrect ? 'ok' : 'bad') + '">' +
             '<div class="feedback-title">' + (session.wasCorrect ? 'Correct!' : 'Answer: ' + escapeHtml(item.answer_nb)) + '</div>' +
+            (session.wasCorrect && (item.translation_en || "").trim() && (item.translation_en || "").indexOf("→") < 0
+              ? '<div style="font-size:1.05rem;font-weight:700;">' + escapeHtml(item.answer_nb) + '</div>' : '') +
+            renderTranslation(item) +
             (isListen && item.audio_nb && normalizeText(item.audio_nb) !== normalizeText(item.answer_nb)
               ? '<div class="feedback-note"><strong>You heard:</strong> ' + escapeHtml(item.audio_nb) + '</div>' : '') +
             (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
@@ -1098,23 +1161,43 @@
           '<div style="margin-top:16px;"><button type="button" class="btn btn-primary btn-lg" id="btn-next-item">Next →</button></div>';
       }
     } else {
+      const toEn = isDirectionItem(item) && session.dir === "no-en";
       bodyHtml =
         '<div class="item-meta">' +
           '<span class="badge badge-navy">' + (item.type === "listen" ? 'Listen &amp; recall' : 'Flashcard') + '</span>' +
+          (isDirectionItem(item) ? '<span class="badge badge-amber">' + (toEn ? 'NO → EN' : 'EN → NO') + '</span>' : '') +
           (item.is_check ? '<span class="badge badge-amber">Quick check</span>' : '') +
-        '</div>' +
-        '<div class="prompt-main">' + escapeHtml(item.prompt_en || item.audio_nb || "") + '</div>' +
-        (item.type === "listen" && item.audio_nb ? renderAudioBar(item.audio_nb, "Listen") : '');
-      if (!session.revealed) {
-        bodyHtml += '<button type="button" class="btn btn-primary btn-lg" id="btn-reveal">Show answer</button>';
+        '</div>';
+      if (toEn) {
+        bodyHtml +=
+          '<div class="prompt-main">' + escapeHtml(item.answer_nb) + '</div>' +
+          renderAudioBar(item.audio_nb || item.answer_nb, "Listen");
+        if (!session.revealed) {
+          bodyHtml += '<button type="button" class="btn btn-primary btn-lg" id="btn-reveal">Show English</button>';
+        } else {
+          bodyHtml +=
+            '<div class="feedback-box">' +
+              '<div class="feedback-title" style="font-size:1.2rem;">' + escapeHtml(item.prompt_en) + '</div>' +
+              (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
+            '</div>' +
+            renderSelfGradeRow();
+        }
       } else {
         bodyHtml +=
-          (item.audio_nb ? renderAudioBar(item.audio_nb, "Listen") : '') +
-          '<div class="feedback-box">' +
-            '<div class="feedback-title" style="font-size:1.2rem;">' + escapeHtml(item.answer_nb) + '</div>' +
-            (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
-          '</div>' +
-          renderSelfGradeRow();
+          '<div class="prompt-main">' + escapeHtml(item.prompt_en || item.audio_nb || "") + '</div>' +
+          (item.type === "listen" && item.audio_nb ? renderAudioBar(item.audio_nb, "Listen") : '');
+        if (!session.revealed) {
+          bodyHtml += '<button type="button" class="btn btn-primary btn-lg" id="btn-reveal">Show answer</button>';
+        } else {
+          bodyHtml +=
+            (item.audio_nb ? renderAudioBar(item.audio_nb, "Listen") : '') +
+            '<div class="feedback-box">' +
+              '<div class="feedback-title" style="font-size:1.2rem;">' + escapeHtml(item.answer_nb) + '</div>' +
+              renderTranslation(item) +
+              (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
+            '</div>' +
+            renderSelfGradeRow();
+        }
       }
     }
 
@@ -1141,6 +1224,7 @@
             '<button type="button" class="btn btn-secondary btn-sm" id="btn-keep-going">Keep going</button>' +
           '</div>' +
         '</div>' +
+        (isDirectionItem(item) ? renderDirectionToggle() : '') +
         '<div class="card session-card">' +
           bodyHtml +
           '<div class="kbd-hint">Shortcuts: <strong>R</strong> replay audio · <strong>1–4</strong> pick option / grade · <strong>Enter</strong> reveal or next</div>' +
@@ -1195,12 +1279,26 @@
       });
     });
 
+    root.querySelectorAll("[data-dir]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.settings.direction = btn.getAttribute("data-dir");
+        saveState();
+        if (!session.revealed) {
+          session.dir = pickDirection();
+          if (state.settings.autoPlay && session.dir === "no-en" && item.audio_nb) {
+            setTimeout(() => speak(item.audio_nb), 120);
+          }
+        }
+        render();
+      });
+    });
+
     const revealBtn = document.getElementById("btn-reveal");
     if (revealBtn) {
       revealBtn.addEventListener("click", () => {
         session.revealed = true;
         render();
-        if (state.settings.autoPlay && item.audio_nb && item.deck !== "false_friends") {
+        if (state.settings.autoPlay && item.audio_nb && session.dir !== "no-en") {
           speak(item.audio_nb);
         }
       });
@@ -1429,6 +1527,7 @@
       answers: [],
       answered: false,
       selectedOption: null,
+      unknown: false,
       wasCorrect: null,
       shuffledOptions: shuffle(DATA.placement[0].options || []),
       finished: false
@@ -1476,11 +1575,18 @@
               return '<button type="button" class="' + cls + '" data-pl-opt="' + idx + '" ' + (session.answered ? 'disabled' : '') + '>' +
                 '<span class="option-key">' + (idx + 1) + '</span><span>' + escapeHtml(opt) + '</span></button>';
             }).join("") +
+            '<button type="button" class="idk-btn' + (session.unknown ? ' chosen' : '') + '" id="btn-pl-idk" ' + (session.answered ? 'disabled' : '') + '>' +
+              "I don't know" + '</button>' +
           '</div>' +
           (session.answered
-            ? '<div class="feedback-box ' + (session.wasCorrect ? 'ok' : 'bad') + '">' +
-                '<div class="feedback-title">' + (session.wasCorrect ? 'Correct!' : 'Answer: ' + escapeHtml(q.answer)) + '</div>' +
-              '</div>' +
+            ? (session.unknown
+                ? '<div class="feedback-box neutral">' +
+                    '<div class="feedback-title">No problem — we\'ll cover this.</div>' +
+                    '<div class="feedback-note">For the record: ' + escapeHtml(q.answer) + '</div>' +
+                  '</div>'
+                : '<div class="feedback-box ' + (session.wasCorrect ? 'ok' : 'bad') + '">' +
+                    '<div class="feedback-title">' + (session.wasCorrect ? 'Correct!' : 'Answer: ' + escapeHtml(q.answer)) + '</div>' +
+                  '</div>') +
               '<div style="margin-top:16px;"><button type="button" class="btn btn-primary btn-lg" id="btn-pl-next">' +
                 (session.index + 1 < session.questions.length ? 'Next question →' : 'See my level →') +
               '</button></div>'
@@ -1513,6 +1619,19 @@
       });
     });
 
+    const idkBtn = document.getElementById("btn-pl-idk");
+    if (idkBtn) {
+      idkBtn.addEventListener("click", () => {
+        if (session.answered) return;
+        session.answered = true;
+        session.unknown = true;
+        session.selectedOption = null;
+        session.wasCorrect = false;
+        session.answers.push({ q: q, correct: false, chosen: null, unknown: true });
+        render();
+      });
+    }
+
     const nextBtn = document.getElementById("btn-pl-next");
     if (nextBtn) {
       nextBtn.addEventListener("click", () => {
@@ -1521,6 +1640,7 @@
           finishPlacement();
         } else {
           session.answered = false;
+          session.unknown = false;
           session.selectedOption = null;
           session.wasCorrect = null;
           session.shuffledOptions = shuffle(session.questions[session.index].options || []);

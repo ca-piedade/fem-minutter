@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 22 December 2026 (Lisbon time). Content for units 1 to 12 is complete.
+Last updated: 22 December 2026 (Lisbon time). Content for units 1 to 12 is complete. The app has a card direction switch and English translations in feedback.
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -36,6 +36,14 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 - [ ] App (React + Vite PWA): in progress by another worker, see `app/`
 - [ ] Hosting on GitHub Pages (needs Xana's approval before the repo goes public)
+
+## Direction switch and translations (22 Dec 2026)
+
+- [x] Card direction switch on the session screen: EN → NO, NO → EN or Mixed. Saved in the browser (`settings.direction`). Works on unit cards and on the false-friends deck. Spaced repetition stays per item, not per direction.
+- [x] New last column `translation_en` in every unit CSV. Filled for listen, choice and order items with a Norwegian answer: 93 items in units 1 to 6 and 88 in units 7 to 12 (181 in all). Shown after answering as "= ...". Reply-type listen items show both lines (question and reply).
+- [x] `tools/validate_content.py` accepts the column and warns (does not fail) when a listen, choice or order item in units 1 to 6 has no translation.
+
+- [x] Placement test: every question now has an "I don't know" button (added by the app, not in `placement.csv`). It counts as unanswered for that unit, shows "No problem, we'll cover this" instead of a wrong-answer message, and moves on. Answering "I don't know" to everything suggests Unit 1.
 
 ## Running card totals
 

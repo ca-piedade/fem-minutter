@@ -28,7 +28,7 @@ An array of objects with exactly these keys:
 
 UTF-8, header row, comma separated, fields with commas or quotes are quoted.
 
-`id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags`
+`id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en`
 
 | Column | Meaning |
 |---|---|
@@ -42,10 +42,11 @@ UTF-8, header row, comma separated, fields with commas or quotes are quoted.
 | `audio_nb` | Norwegian text for text-to-speech. Usually equal to `answer_nb`. Empty when there is nothing to say aloud. Required for `listen`. |
 | `note` | short teaching note, shown after the answer |
 | `tags` | topics separated by `;` |
+| `translation_en` | optional, always the last column. English meaning of the Norwegian answer, shown after the learner answers as "= ...". Filled for `listen`, `choice` and `order` items (units 1 to 12 so far). Leave it empty for `card` items (`prompt_en` is already the English) and for `choice` items whose options are not Norwegian words (numbers, letter lists). For a "choose the best reply" `listen` item write both sides, for example `Hva vil du ha? = What would you like? → Jeg vil gjerne ha en kaffe, takk. = I'd like a coffee, please.` The app shows text that contains `→` as it is, and puts "= " in front of anything else. `tools/validate_content.py` prints a warning, not an error, when a listen, choice or order item in units 1 to 6 with a Norwegian answer has no `translation_en`. |
 
 Types:
 
-- `card`: show `prompt_en`, reveal `answer_nb`, the learner rates themselves.
+- `card`: show `prompt_en`, reveal `answer_nb`, the learner rates themselves. The app has a direction switch (EN → NO, NO → EN or Mixed, saved in the browser): with NO → EN it shows `answer_nb` with a play button and reveals `prompt_en`. The same switch works on the false-friends deck (`english_meaning` and `norwegian`).
 - `listen`: play `audio_nb`, the learner picks from `options`. The prompt is either "what do you hear" (the answer is the spoken text) or "choose the best reply" (the answer is a fitting reply).
 - `choice`: show `prompt_en`, pick from `options`.
 - `order`: put `chunks` in order. Joining the chunks with spaces gives `answer_nb`, apart from punctuation (commas and final punctuation are not in the chunks).

@@ -1,51 +1,51 @@
-id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
-u12-001,12,card,"Can I have a coffee, please?","Kan jeg få en kaffe, takk?",,,"Kan jeg få en kaffe, takk?",The polite way to order: Kan jeg få ...?,scenario;cafe
-u12-002,12,listen,Listen. What do you hear?,Jeg vil gjerne ha en kopp te.,Jeg vil gjerne ha en kopp kaffe.|Jeg vil gjerne ha et kakestykke.|Jeg vil gjerne ha en kopp te.,,Jeg vil gjerne ha en kopp te.,,scenario;cafe
-u12-003,12,card,"A table for two, please.","Et bord til to, takk.",,,"Et bord til to, takk.",,scenario;cafe
-u12-004,12,card,Do you have milk?,Har dere melk?,,,Har dere melk?,"'dere' is 'you' for several people, here the staff.",scenario;cafe
-u12-005,12,card,What do you recommend?,Hva anbefaler du?,,,Hva anbefaler du?,,scenario;cafe
-u12-006,12,listen,Listen. Choose the best reply.,"Jeg vil gjerne ha en kaffe, takk.","Jeg vil gjerne ha en kaffe, takk.|Jeg heter Ola.|Jeg bor i Bergen.",,Hva vil du ha?,A natural reply to the waiter's question.,scenario;cafe
-u12-007,12,card,Can I have the bill?,Kan jeg få regningen?,,,Kan jeg få regningen?,,scenario;cafe
-u12-008,12,order,How much does it cost?,Hvor mye koster det?,,Hvor|mye|koster|det,Hvor mye koster det?,,scenario;shop
-u12-009,12,card,It is too expensive.,Det er for dyrt.,,,Det er for dyrt.,,scenario;shop
-u12-010,12,card,"I am just looking, thank you.","Jeg ser meg bare rundt, takk.",,,"Jeg ser meg bare rundt, takk.",verify: a very common idiom for browsing.,scenario;shop
-u12-011,12,card,Where is the fitting room?,Hvor er prøverommet?,,,Hvor er prøverommet?,,scenario;shop
-u12-012,12,card,Is it on sale?,Er det på tilbud?,,,Er det på tilbud?,,scenario;shop
-u12-013,12,card,I will take it.,Jeg tar den.,,,Jeg tar den.,For an et-noun you would say 'Jeg tar det.',scenario;shop
-u12-014,12,card,Do you take cards?,Tar dere kort?,,,Tar dere kort?,,scenario;shop
-u12-015,12,card,"Can I have a receipt, please?","Kan jeg få kvittering, takk?",,,"Kan jeg få kvittering, takk?",,scenario;shop
-u12-016,12,card,"One ticket to the city centre, please.","En billett til sentrum, takk.",,,"En billett til sentrum, takk.",,scenario;transport
-u12-017,12,order,When does the bus leave?,Når går bussen?,,Når|går|bussen,Når går bussen?,gå also means 'leave' or 'run' for buses and trains.,scenario;transport
-u12-018,12,card,Does this bus go to the airport?,Går denne bussen til flyplassen?,,,Går denne bussen til flyplassen?,,scenario;transport
-u12-019,12,card,Which platform does the train go from?,Hvilket spor går toget fra?,,,Hvilket spor går toget fra?,"spor is an et-noun, so 'hvilket'.",scenario;transport
-u12-020,12,card,Where do I get off?,Hvor skal jeg gå av?,,,Hvor skal jeg gå av?,,scenario;transport
-u12-021,12,card,The train is late.,Toget er forsinket.,,,Toget er forsinket.,,scenario;transport
-u12-022,12,card,"Excuse me, is this seat free?","Unnskyld, er denne plassen ledig?",,,"Unnskyld, er denne plassen ledig?",,scenario;transport
-u12-023,12,listen,Listen. Choose the best reply.,"Ja, den går til sentrum.","Jeg kjøper en billett i morgen.|Toget er forsinket.|Ja, den går til sentrum.",,Går denne bussen til sentrum?,,scenario;transport
-u12-024,12,card,How was the weekend?,Hvordan var helgen?,,,Hvordan var helgen?,,scenario;work
-u12-025,12,card,"It was nice, thanks. And you?","Den var fin, takk. Og du?",,,"Den var fin, takk. Og du?",,scenario;work
-u12-026,12,card,Do you want to have lunch with us?,Vil du spise lunsj med oss?,,,Vil du spise lunsj med oss?,,scenario;work
-u12-027,12,card,I am working from home today.,Jeg jobber hjemmefra i dag.,,,Jeg jobber hjemmefra i dag.,,scenario;work
-u12-028,12,card,I have a meeting at ten.,Jeg har et møte klokka ti.,,,Jeg har et møte klokka ti.,,scenario;work
-u12-029,12,card,Have a nice weekend!,Ha en fin helg!,,,Ha en fin helg!,,scenario;work
-u12-030,12,listen,Listen. What do you hear?,Kan jeg få snakke med Ola?,Kan jeg få snakke med Ola?|Kan jeg få snakke med Anna?|Kan jeg få en time hos Ola?,,Kan jeg få snakke med Ola?,,scenario;phone
-u12-031,12,card,"One moment, please.","Et øyeblikk, takk.",,,"Et øyeblikk, takk.",,scenario;phone
-u12-032,12,card,He is not here right now.,Han er ikke her akkurat nå.,,,Han er ikke her akkurat nå.,,scenario;phone
-u12-033,12,card,Can I leave a message?,Kan jeg legge igjen en beskjed?,,,Kan jeg legge igjen en beskjed?,,scenario;phone
-u12-034,12,card,Can you call me back?,Kan du ringe meg tilbake?,,,Kan du ringe meg tilbake?,,scenario;phone
-u12-035,12,card,I am calling to book an appointment.,Jeg ringer for å bestille time.,,,Jeg ringer for å bestille time.,'time' also means appointment.,scenario;phone
-u12-036,12,card,I have a headache.,Jeg har vondt i hodet.,,,Jeg har vondt i hodet.,'Jeg har vondt i ...' + the body part: it hurts there.,scenario;doctor
-u12-037,12,listen,Listen. What do you hear?,Jeg har vondt i halsen.,Jeg har vondt i hodet.|Jeg har vondt i halsen.|Jeg har vondt i magen.,,Jeg har vondt i halsen.,,scenario;doctor
-u12-038,12,card,I have a fever.,Jeg har feber.,,,Jeg har feber.,,scenario;doctor
-u12-039,12,card,I have a cough.,Jeg hoster.,,,Jeg hoster.,,scenario;doctor
-u12-040,12,card,Where does it hurt?,Hvor gjør det vondt?,,,Hvor gjør det vondt?,,scenario;doctor
-u12-041,12,card,How long have you been ill?,Hvor lenge har du vært syk?,,,Hvor lenge har du vært syk?,verify: also common: Hvor lenge har du vært dårlig?,scenario;doctor
-u12-042,12,card,I am allergic to penicillin.,Jeg er allergisk mot penicillin.,,,Jeg er allergisk mot penicillin.,,scenario;doctor
-u12-043,12,choice,Which is correct? (Can I have a bag?),Kan jeg få en pose?,Kan jeg får en pose?|Kan jeg få en pose?|Kan jeg å få en pose?,,Kan jeg få en pose?,After a modal verb the infinitive has no 'å'.,scenario;shop;check
-u12-044,12,listen,Listen. Choose the best reply.,Jeg har vondt i hodet.,Jeg heter Anna.|Det er for dyrt.|Jeg har vondt i hodet.,,Hvor gjør det vondt?,,scenario;doctor;check
-u12-045,12,listen,Listen. Choose the best reply.,"Den var fin, takk.","Den var fin, takk.|Toget er forsinket.|Jeg har feber.",,Hvordan var helgen?,,scenario;work;check
-u12-046,12,order,When does the train leave?,Når går toget?,,Når|går|toget,Når går toget?,,scenario;transport;check
-u12-047,12,order,I would like to speak to Anna.,Jeg vil gjerne snakke med Anna.,,Jeg|vil|gjerne|snakke|med|Anna,Jeg vil gjerne snakke med Anna.,,scenario;phone;check
-u12-048,12,order,I have been ill since yesterday.,Jeg har vært syk siden i går.,,Jeg|har|vært|syk|siden|i går,Jeg har vært syk siden i går.,,scenario;doctor;check
-u12-049,12,order,I would like a coffee and a bun.,Jeg vil gjerne ha en kaffe og en bolle.,,Jeg|vil|gjerne|ha|en kaffe|og|en bolle,Jeg vil gjerne ha en kaffe og en bolle.,,scenario;cafe;check
-u12-050,12,choice,Which is correct? (I am calling to book an appointment.),Jeg ringer for å bestille time.,Jeg ringer å bestille time.|Jeg ringer for bestille time.|Jeg ringer for å bestille time.,,Jeg ringer for å bestille time.,,scenario;phone;check
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u12-001,12,card,"Can I have a coffee, please?","Kan jeg få en kaffe, takk?",,,"Kan jeg få en kaffe, takk?",The polite way to order: Kan jeg få ...?,scenario;cafe,
+u12-002,12,listen,Listen. What do you hear?,Jeg vil gjerne ha en kopp te.,Jeg vil gjerne ha en kopp kaffe.|Jeg vil gjerne ha et kakestykke.|Jeg vil gjerne ha en kopp te.,,Jeg vil gjerne ha en kopp te.,,scenario;cafe,I would like a cup of tea.
+u12-003,12,card,"A table for two, please.","Et bord til to, takk.",,,"Et bord til to, takk.",,scenario;cafe,
+u12-004,12,card,Do you have milk?,Har dere melk?,,,Har dere melk?,"'dere' is 'you' for several people, here the staff.",scenario;cafe,
+u12-005,12,card,What do you recommend?,Hva anbefaler du?,,,Hva anbefaler du?,,scenario;cafe,
+u12-006,12,listen,Listen. Choose the best reply.,"Jeg vil gjerne ha en kaffe, takk.","Jeg vil gjerne ha en kaffe, takk.|Jeg heter Ola.|Jeg bor i Bergen.",,Hva vil du ha?,A natural reply to the waiter's question.,scenario;cafe,"Hva vil du ha? = What would you like? → Jeg vil gjerne ha en kaffe, takk. = I'd like a coffee, please."
+u12-007,12,card,Can I have the bill?,Kan jeg få regningen?,,,Kan jeg få regningen?,,scenario;cafe,
+u12-008,12,order,How much does it cost?,Hvor mye koster det?,,Hvor|mye|koster|det,Hvor mye koster det?,,scenario;shop,How much does it cost?
+u12-009,12,card,It is too expensive.,Det er for dyrt.,,,Det er for dyrt.,,scenario;shop,
+u12-010,12,card,"I am just looking, thank you.","Jeg ser meg bare rundt, takk.",,,"Jeg ser meg bare rundt, takk.",verify: a very common idiom for browsing.,scenario;shop,
+u12-011,12,card,Where is the fitting room?,Hvor er prøverommet?,,,Hvor er prøverommet?,,scenario;shop,
+u12-012,12,card,Is it on sale?,Er det på tilbud?,,,Er det på tilbud?,,scenario;shop,
+u12-013,12,card,I will take it.,Jeg tar den.,,,Jeg tar den.,For an et-noun you would say 'Jeg tar det.',scenario;shop,
+u12-014,12,card,Do you take cards?,Tar dere kort?,,,Tar dere kort?,,scenario;shop,
+u12-015,12,card,"Can I have a receipt, please?","Kan jeg få kvittering, takk?",,,"Kan jeg få kvittering, takk?",,scenario;shop,
+u12-016,12,card,"One ticket to the city centre, please.","En billett til sentrum, takk.",,,"En billett til sentrum, takk.",,scenario;transport,
+u12-017,12,order,When does the bus leave?,Når går bussen?,,Når|går|bussen,Når går bussen?,gå also means 'leave' or 'run' for buses and trains.,scenario;transport,When does the bus leave?
+u12-018,12,card,Does this bus go to the airport?,Går denne bussen til flyplassen?,,,Går denne bussen til flyplassen?,,scenario;transport,
+u12-019,12,card,Which platform does the train go from?,Hvilket spor går toget fra?,,,Hvilket spor går toget fra?,"spor is an et-noun, so 'hvilket'.",scenario;transport,
+u12-020,12,card,Where do I get off?,Hvor skal jeg gå av?,,,Hvor skal jeg gå av?,,scenario;transport,
+u12-021,12,card,The train is late.,Toget er forsinket.,,,Toget er forsinket.,,scenario;transport,
+u12-022,12,card,"Excuse me, is this seat free?","Unnskyld, er denne plassen ledig?",,,"Unnskyld, er denne plassen ledig?",,scenario;transport,
+u12-023,12,listen,Listen. Choose the best reply.,"Ja, den går til sentrum.","Jeg kjøper en billett i morgen.|Toget er forsinket.|Ja, den går til sentrum.",,Går denne bussen til sentrum?,,scenario;transport,"Går denne bussen til sentrum? = Does this bus go to the city centre? → Ja, den går til sentrum. = Yes, it goes to the city centre."
+u12-024,12,card,How was the weekend?,Hvordan var helgen?,,,Hvordan var helgen?,,scenario;work,
+u12-025,12,card,"It was nice, thanks. And you?","Den var fin, takk. Og du?",,,"Den var fin, takk. Og du?",,scenario;work,
+u12-026,12,card,Do you want to have lunch with us?,Vil du spise lunsj med oss?,,,Vil du spise lunsj med oss?,,scenario;work,
+u12-027,12,card,I am working from home today.,Jeg jobber hjemmefra i dag.,,,Jeg jobber hjemmefra i dag.,,scenario;work,
+u12-028,12,card,I have a meeting at ten.,Jeg har et møte klokka ti.,,,Jeg har et møte klokka ti.,,scenario;work,
+u12-029,12,card,Have a nice weekend!,Ha en fin helg!,,,Ha en fin helg!,,scenario;work,
+u12-030,12,listen,Listen. What do you hear?,Kan jeg få snakke med Ola?,Kan jeg få snakke med Ola?|Kan jeg få snakke med Anna?|Kan jeg få en time hos Ola?,,Kan jeg få snakke med Ola?,,scenario;phone,Can I speak to Ola?
+u12-031,12,card,"One moment, please.","Et øyeblikk, takk.",,,"Et øyeblikk, takk.",,scenario;phone,
+u12-032,12,card,He is not here right now.,Han er ikke her akkurat nå.,,,Han er ikke her akkurat nå.,,scenario;phone,
+u12-033,12,card,Can I leave a message?,Kan jeg legge igjen en beskjed?,,,Kan jeg legge igjen en beskjed?,,scenario;phone,
+u12-034,12,card,Can you call me back?,Kan du ringe meg tilbake?,,,Kan du ringe meg tilbake?,,scenario;phone,
+u12-035,12,card,I am calling to book an appointment.,Jeg ringer for å bestille time.,,,Jeg ringer for å bestille time.,'time' also means appointment.,scenario;phone,
+u12-036,12,card,I have a headache.,Jeg har vondt i hodet.,,,Jeg har vondt i hodet.,'Jeg har vondt i ...' + the body part: it hurts there.,scenario;doctor,
+u12-037,12,listen,Listen. What do you hear?,Jeg har vondt i halsen.,Jeg har vondt i hodet.|Jeg har vondt i halsen.|Jeg har vondt i magen.,,Jeg har vondt i halsen.,,scenario;doctor,I have a sore throat.
+u12-038,12,card,I have a fever.,Jeg har feber.,,,Jeg har feber.,,scenario;doctor,
+u12-039,12,card,I have a cough.,Jeg hoster.,,,Jeg hoster.,,scenario;doctor,
+u12-040,12,card,Where does it hurt?,Hvor gjør det vondt?,,,Hvor gjør det vondt?,,scenario;doctor,
+u12-041,12,card,How long have you been ill?,Hvor lenge har du vært syk?,,,Hvor lenge har du vært syk?,verify: also common: Hvor lenge har du vært dårlig?,scenario;doctor,
+u12-042,12,card,I am allergic to penicillin.,Jeg er allergisk mot penicillin.,,,Jeg er allergisk mot penicillin.,,scenario;doctor,
+u12-043,12,choice,Which is correct? (Can I have a bag?),Kan jeg få en pose?,Kan jeg får en pose?|Kan jeg få en pose?|Kan jeg å få en pose?,,Kan jeg få en pose?,After a modal verb the infinitive has no 'å'.,scenario;shop;check,Can I have a bag?
+u12-044,12,listen,Listen. Choose the best reply.,Jeg har vondt i hodet.,Jeg heter Anna.|Det er for dyrt.|Jeg har vondt i hodet.,,Hvor gjør det vondt?,,scenario;doctor;check,Hvor gjør det vondt? = Where does it hurt? → Jeg har vondt i hodet. = I have a headache.
+u12-045,12,listen,Listen. Choose the best reply.,"Den var fin, takk.","Den var fin, takk.|Toget er forsinket.|Jeg har feber.",,Hvordan var helgen?,,scenario;work;check,"Hvordan var helgen? = How was the weekend? → Den var fin, takk. = It was nice, thanks."
+u12-046,12,order,When does the train leave?,Når går toget?,,Når|går|toget,Når går toget?,,scenario;transport;check,When does the train leave?
+u12-047,12,order,I would like to speak to Anna.,Jeg vil gjerne snakke med Anna.,,Jeg|vil|gjerne|snakke|med|Anna,Jeg vil gjerne snakke med Anna.,,scenario;phone;check,I would like to speak to Anna.
+u12-048,12,order,I have been ill since yesterday.,Jeg har vært syk siden i går.,,Jeg|har|vært|syk|siden|i går,Jeg har vært syk siden i går.,,scenario;doctor;check,I have been ill since yesterday.
+u12-049,12,order,I would like a coffee and a bun.,Jeg vil gjerne ha en kaffe og en bolle.,,Jeg|vil|gjerne|ha|en kaffe|og|en bolle,Jeg vil gjerne ha en kaffe og en bolle.,,scenario;cafe;check,I would like a coffee and a bun.
+u12-050,12,choice,Which is correct? (I am calling to book an appointment.),Jeg ringer for å bestille time.,Jeg ringer å bestille time.|Jeg ringer for bestille time.|Jeg ringer for å bestille time.,,Jeg ringer for å bestille time.,,scenario;phone;check,I am calling to book an appointment.

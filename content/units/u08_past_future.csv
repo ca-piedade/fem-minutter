@@ -1,51 +1,51 @@
-id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
-u08-001,8,card,I worked.,Jeg jobbet.,,,Jeg jobbet.,Many verbs add -et in the past tense (preteritum). The ending is the same for every person.,preteritum;regular
-u08-002,8,card,She spoke.,Hun snakket.,,,Hun snakket.,,preteritum;regular
-u08-003,8,card,We lived in Bergen.,Vi bodde i Bergen.,,,Vi bodde i Bergen.,Short verbs add -dde: bo becomes bodde.,preteritum;regular
-u08-004,8,card,I bought bread.,Jeg kjøpte brød.,,,Jeg kjøpte brød.,Many verbs add -te: kjøpe becomes kjøpte.,preteritum;regular
-u08-005,8,card,He read a book.,Han leste ei bok.,,,Han leste ei bok.,'en bok' is also correct. lese becomes leste.,preteritum;regular
-u08-006,8,card,They waited.,De ventet.,,,De ventet.,,preteritum;regular
-u08-007,8,card,I washed the car.,Jeg vasket bilen.,,,Jeg vasket bilen.,,preteritum;regular
-u08-008,8,card,She paid.,Hun betalte.,,,Hun betalte.,,preteritum;regular
-u08-009,8,choice,Which is the past tense of 'å kjøre'?,kjørte,kjørde|kjørt|kjørte,,kjørte,,preteritum;regular
-u08-010,8,card,I was tired.,Jeg var trøtt.,,,Jeg var trøtt.,var means both 'was' and 'were'.,preteritum;irregular
-u08-011,8,card,We had time.,Vi hadde tid.,,,Vi hadde tid.,,preteritum;irregular
-u08-012,8,card,I went home.,Jeg gikk hjem.,,,Jeg gikk hjem.,Irregular: gå becomes gikk.,preteritum;irregular
-u08-013,8,card,She came late.,Hun kom sent.,,,Hun kom sent.,,preteritum;irregular
-u08-014,8,card,He took the bus.,Han tok bussen.,,,Han tok bussen.,,preteritum;irregular
-u08-015,8,card,I saw a film.,Jeg så en film.,,,Jeg så en film.,"'så' is the past of 'se', and it also means 'so' or 'then'.",preteritum;irregular
-u08-016,8,card,We drank coffee.,Vi drakk kaffe.,,,Vi drakk kaffe.,,preteritum;irregular
-u08-017,8,card,I did it.,Jeg gjorde det.,,,Jeg gjorde det.,,preteritum;irregular
-u08-018,8,card,He said no.,Han sa nei.,,,Han sa nei.,,preteritum;irregular
-u08-019,8,card,I slept well.,Jeg sov godt.,,,Jeg sov godt.,,preteritum;irregular
-u08-020,8,card,She wrote an email.,Hun skrev en e-post.,,,Hun skrev en e-post.,,preteritum;irregular
-u08-021,8,listen,Listen. What do you hear?,Jeg gikk hjem.,Jeg går hjem.|Jeg har gått hjem.|Jeg gikk hjem.,,Jeg gikk hjem.,,preteritum
-u08-022,8,choice,Which sentence is in the past?,Vi spiste middag.,Vi spiste middag.|Vi spiser middag.|Vi skal spise middag.,,Vi spiste middag.,,preteritum
-u08-023,8,card,I have eaten.,Jeg har spist.,,,Jeg har spist.,Present perfect (presens perfektum): har + past participle.,perfect
-u08-024,8,card,Have you seen the film?,Har du sett filmen?,,,Har du sett filmen?,"In questions, har comes first.",perfect
-u08-025,8,card,I have been in Norway.,Jeg har vært i Norge.,,,Jeg har vært i Norge.,Norwegian uses 'har' for være too: har vært.,perfect
-u08-026,8,card,We have had a nice day.,Vi har hatt en fin dag.,,,Vi har hatt en fin dag.,ha becomes har hatt.,perfect
-u08-027,8,card,He has gone home.,Han har gått hjem.,,,Han har gått hjem.,,perfect
-u08-028,8,card,They have come.,De har kommet.,,,De har kommet.,,perfect
-u08-029,8,card,I have not slept.,Jeg har ikke sovet.,,,Jeg har ikke sovet.,'ikke' comes after har.,perfect
-u08-030,8,card,She has lived here for five years.,Hun har bodd her i fem år.,,,Hun har bodd her i fem år.,Use the perfect when something started in the past and still goes on.,perfect
-u08-031,8,card,I have forgotten.,Jeg har glemt.,,,Jeg har glemt.,,perfect
-u08-032,8,choice,Which is correct? (Yesterday I saw a film.),I går så jeg en film.,I går har jeg sett en film.|I går så jeg en film.|I går jeg så en film.,,I går så jeg en film.,"With a clear past time like 'i går', use the past tense, and the verb stays second.",preteritum;v2
-u08-033,8,choice,Which is correct? (I have lived here since 2020.),Jeg har bodd her siden 2020.,Jeg har bor her siden 2020.|Jeg bor har siden 2020.|Jeg har bodd her siden 2020.,,Jeg har bodd her siden 2020.,,perfect
-u08-034,8,card,I am going to travel tomorrow.,Jeg skal reise i morgen.,,,Jeg skal reise i morgen.,skal + infinitive is a plan or a decision.,future;skal
-u08-035,8,card,We are going to eat at seven.,Vi skal spise klokka sju.,,,Vi skal spise klokka sju.,'klokken sju' is also correct.,future;skal
-u08-036,8,card,It is going to rain.,Det kommer til å regne.,,,Det kommer til å regne.,"kommer til å is for things you expect, not plans.",future;kommer-til-å
-u08-037,8,card,I am going to be late.,Jeg kommer til å komme for sent.,,,Jeg kommer til å komme for sent.,verify: also fine: Jeg kommer for sent.,future;kommer-til-å
-u08-038,8,card,Tomorrow I work.,I morgen jobber jeg.,,,I morgen jobber jeg.,The present tense plus a time word often means the future. The verb stays second.,future;present;v2
-u08-039,8,card,Next week she travels to Oslo.,Neste uke reiser hun til Oslo.,,,Neste uke reiser hun til Oslo.,,future;present;v2
-u08-040,8,card,What are you going to do?,Hva skal du gjøre?,,,Hva skal du gjøre?,,future;skal
-u08-041,8,listen,Listen. What do you hear?,Hva skal du gjøre i helgen?,Hva gjorde du i helgen?|Hva skal du gjøre i helgen?|Hva har du gjort i helgen?,,Hva skal du gjøre i helgen?,,future;skal
-u08-042,8,choice,Which is correct? (Tomorrow we are going to work.),I morgen skal vi jobbe.,I morgen vi skal jobbe.|Vi i morgen skal jobbe.|I morgen skal vi jobbe.,,I morgen skal vi jobbe.,,future;v2
-u08-043,8,choice,Which is the past tense of 'å komme'?,kom,kom|kommet|kommte,,kom,,preteritum;check
-u08-044,8,choice,Which is the past participle of 'å se'?,sett,så|sett|sedd,,sett,"se, så, har sett.",perfect;check
-u08-045,8,listen,Listen. What do you hear?,Hun har ikke spist.,Hun spiste ikke.|Hun skal ikke spise.|Hun har ikke spist.,,Hun har ikke spist.,,perfect;check
-u08-046,8,order,Yesterday we went to the cinema.,I går gikk vi på kino.,,I går|gikk|vi|på kino,I går gikk vi på kino.,,preteritum;v2;check
-u08-047,8,order,I have not seen the film.,Jeg har ikke sett filmen.,,Jeg|har|ikke|sett|filmen,Jeg har ikke sett filmen.,,perfect;check
-u08-048,8,order,Tomorrow I am going to travel to Bergen.,I morgen skal jeg reise til Bergen.,,I morgen|skal|jeg|reise|til Bergen,I morgen skal jeg reise til Bergen.,,future;v2;check
-u08-049,8,choice,Which is correct? (It is going to snow.),Det kommer til å snø.,Det kommer til å snø.|Det kommer å snø.|Det kommer til snø.,,Det kommer til å snø.,,future;check
-u08-050,8,order,We have lived in Oslo for two years.,Vi har bodd i Oslo i to år.,,Vi|har|bodd|i Oslo|i to år,Vi har bodd i Oslo i to år.,,perfect;check
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u08-001,8,card,I worked.,Jeg jobbet.,,,Jeg jobbet.,Many verbs add -et in the past tense (preteritum). The ending is the same for every person.,preteritum;regular,
+u08-002,8,card,She spoke.,Hun snakket.,,,Hun snakket.,,preteritum;regular,
+u08-003,8,card,We lived in Bergen.,Vi bodde i Bergen.,,,Vi bodde i Bergen.,Short verbs add -dde: bo becomes bodde.,preteritum;regular,
+u08-004,8,card,I bought bread.,Jeg kjøpte brød.,,,Jeg kjøpte brød.,Many verbs add -te: kjøpe becomes kjøpte.,preteritum;regular,
+u08-005,8,card,He read a book.,Han leste ei bok.,,,Han leste ei bok.,'en bok' is also correct. lese becomes leste.,preteritum;regular,
+u08-006,8,card,They waited.,De ventet.,,,De ventet.,,preteritum;regular,
+u08-007,8,card,I washed the car.,Jeg vasket bilen.,,,Jeg vasket bilen.,,preteritum;regular,
+u08-008,8,card,She paid.,Hun betalte.,,,Hun betalte.,,preteritum;regular,
+u08-009,8,choice,Which is the past tense of 'å kjøre'?,kjørte,kjørde|kjørt|kjørte,,kjørte,,preteritum;regular,drove
+u08-010,8,card,I was tired.,Jeg var trøtt.,,,Jeg var trøtt.,var means both 'was' and 'were'.,preteritum;irregular,
+u08-011,8,card,We had time.,Vi hadde tid.,,,Vi hadde tid.,,preteritum;irregular,
+u08-012,8,card,I went home.,Jeg gikk hjem.,,,Jeg gikk hjem.,Irregular: gå becomes gikk.,preteritum;irregular,
+u08-013,8,card,She came late.,Hun kom sent.,,,Hun kom sent.,,preteritum;irregular,
+u08-014,8,card,He took the bus.,Han tok bussen.,,,Han tok bussen.,,preteritum;irregular,
+u08-015,8,card,I saw a film.,Jeg så en film.,,,Jeg så en film.,"'så' is the past of 'se', and it also means 'so' or 'then'.",preteritum;irregular,
+u08-016,8,card,We drank coffee.,Vi drakk kaffe.,,,Vi drakk kaffe.,,preteritum;irregular,
+u08-017,8,card,I did it.,Jeg gjorde det.,,,Jeg gjorde det.,,preteritum;irregular,
+u08-018,8,card,He said no.,Han sa nei.,,,Han sa nei.,,preteritum;irregular,
+u08-019,8,card,I slept well.,Jeg sov godt.,,,Jeg sov godt.,,preteritum;irregular,
+u08-020,8,card,She wrote an email.,Hun skrev en e-post.,,,Hun skrev en e-post.,,preteritum;irregular,
+u08-021,8,listen,Listen. What do you hear?,Jeg gikk hjem.,Jeg går hjem.|Jeg har gått hjem.|Jeg gikk hjem.,,Jeg gikk hjem.,,preteritum,I went home.
+u08-022,8,choice,Which sentence is in the past?,Vi spiste middag.,Vi spiste middag.|Vi spiser middag.|Vi skal spise middag.,,Vi spiste middag.,,preteritum,We had dinner.
+u08-023,8,card,I have eaten.,Jeg har spist.,,,Jeg har spist.,Present perfect (presens perfektum): har + past participle.,perfect,
+u08-024,8,card,Have you seen the film?,Har du sett filmen?,,,Har du sett filmen?,"In questions, har comes first.",perfect,
+u08-025,8,card,I have been in Norway.,Jeg har vært i Norge.,,,Jeg har vært i Norge.,Norwegian uses 'har' for være too: har vært.,perfect,
+u08-026,8,card,We have had a nice day.,Vi har hatt en fin dag.,,,Vi har hatt en fin dag.,ha becomes har hatt.,perfect,
+u08-027,8,card,He has gone home.,Han har gått hjem.,,,Han har gått hjem.,,perfect,
+u08-028,8,card,They have come.,De har kommet.,,,De har kommet.,,perfect,
+u08-029,8,card,I have not slept.,Jeg har ikke sovet.,,,Jeg har ikke sovet.,'ikke' comes after har.,perfect,
+u08-030,8,card,She has lived here for five years.,Hun har bodd her i fem år.,,,Hun har bodd her i fem år.,Use the perfect when something started in the past and still goes on.,perfect,
+u08-031,8,card,I have forgotten.,Jeg har glemt.,,,Jeg har glemt.,,perfect,
+u08-032,8,choice,Which is correct? (Yesterday I saw a film.),I går så jeg en film.,I går har jeg sett en film.|I går så jeg en film.|I går jeg så en film.,,I går så jeg en film.,"With a clear past time like 'i går', use the past tense, and the verb stays second.",preteritum;v2,Yesterday I saw a film.
+u08-033,8,choice,Which is correct? (I have lived here since 2020.),Jeg har bodd her siden 2020.,Jeg har bor her siden 2020.|Jeg bor har siden 2020.|Jeg har bodd her siden 2020.,,Jeg har bodd her siden 2020.,,perfect,I have lived here since 2020.
+u08-034,8,card,I am going to travel tomorrow.,Jeg skal reise i morgen.,,,Jeg skal reise i morgen.,skal + infinitive is a plan or a decision.,future;skal,
+u08-035,8,card,We are going to eat at seven.,Vi skal spise klokka sju.,,,Vi skal spise klokka sju.,'klokken sju' is also correct.,future;skal,
+u08-036,8,card,It is going to rain.,Det kommer til å regne.,,,Det kommer til å regne.,"kommer til å is for things you expect, not plans.",future;kommer-til-å,
+u08-037,8,card,I am going to be late.,Jeg kommer til å komme for sent.,,,Jeg kommer til å komme for sent.,verify: also fine: Jeg kommer for sent.,future;kommer-til-å,
+u08-038,8,card,Tomorrow I work.,I morgen jobber jeg.,,,I morgen jobber jeg.,The present tense plus a time word often means the future. The verb stays second.,future;present;v2,
+u08-039,8,card,Next week she travels to Oslo.,Neste uke reiser hun til Oslo.,,,Neste uke reiser hun til Oslo.,,future;present;v2,
+u08-040,8,card,What are you going to do?,Hva skal du gjøre?,,,Hva skal du gjøre?,,future;skal,
+u08-041,8,listen,Listen. What do you hear?,Hva skal du gjøre i helgen?,Hva gjorde du i helgen?|Hva skal du gjøre i helgen?|Hva har du gjort i helgen?,,Hva skal du gjøre i helgen?,,future;skal,What are you going to do this weekend?
+u08-042,8,choice,Which is correct? (Tomorrow we are going to work.),I morgen skal vi jobbe.,I morgen vi skal jobbe.|Vi i morgen skal jobbe.|I morgen skal vi jobbe.,,I morgen skal vi jobbe.,,future;v2,Tomorrow we are going to work.
+u08-043,8,choice,Which is the past tense of 'å komme'?,kom,kom|kommet|kommte,,kom,,preteritum;check,came
+u08-044,8,choice,Which is the past participle of 'å se'?,sett,så|sett|sedd,,sett,"se, så, har sett.",perfect;check,seen
+u08-045,8,listen,Listen. What do you hear?,Hun har ikke spist.,Hun spiste ikke.|Hun skal ikke spise.|Hun har ikke spist.,,Hun har ikke spist.,,perfect;check,She has not eaten.
+u08-046,8,order,Yesterday we went to the cinema.,I går gikk vi på kino.,,I går|gikk|vi|på kino,I går gikk vi på kino.,,preteritum;v2;check,Yesterday we went to the cinema.
+u08-047,8,order,I have not seen the film.,Jeg har ikke sett filmen.,,Jeg|har|ikke|sett|filmen,Jeg har ikke sett filmen.,,perfect;check,I have not seen the film.
+u08-048,8,order,Tomorrow I am going to travel to Bergen.,I morgen skal jeg reise til Bergen.,,I morgen|skal|jeg|reise|til Bergen,I morgen skal jeg reise til Bergen.,,future;v2;check,Tomorrow I am going to travel to Bergen.
+u08-049,8,choice,Which is correct? (It is going to snow.),Det kommer til å snø.,Det kommer til å snø.|Det kommer å snø.|Det kommer til snø.,,Det kommer til å snø.,,future;check,It is going to snow.
+u08-050,8,order,We have lived in Oslo for two years.,Vi har bodd i Oslo i to år.,,Vi|har|bodd|i Oslo|i to år,Vi har bodd i Oslo i to år.,,perfect;check,We have lived in Oslo for two years.

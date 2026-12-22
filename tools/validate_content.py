@@ -5,6 +5,8 @@ Usage: python3 tools/validate_content.py [repo_root]
 
 Checks units.json, every unit CSV and placement.csv against the schema
 described in content/README.md. Exit code 1 if anything is wrong.
+Missing translation_en on a listen, choice or order item in units 1 to 6
+(where the answer is Norwegian) only prints a warning.
 """
 import csv
 import json
@@ -13,18 +15,27 @@ import sys
 from pathlib import Path
 
 UNIT_HEADER = ["id", "unit", "type", "prompt_en", "answer_nb", "options",
-               "chunks", "audio_nb", "note", "tags"]
+               "chunks", "audio_nb", "note", "tags", "translation_en"]
 PLACEMENT_HEADER = ["id", "unit", "skill", "question_en", "audio_nb", "options", "answer"]
 UNIT_KEYS = ["unit", "slug", "title_en", "title_nb", "file", "goal_en", "side_decks"]
 TYPES = {"card", "listen", "choice", "order"}
 MIN_ITEMS, MAX_ITEMS, CHECK_ITEMS = 40, 50, 8
 EXPECTED_UNITS = 12  # units 1-12: A1 core (1-6), A2 (7-11), everyday scenarios (12)
 MIN_PLACEMENT, MAX_PLACEMENT = 24, 36  # 2 to 3 per unit
+TRANSLATION_UNITS = 6  # units 1 to 6 should have translation_en on listen, choice and order items
 
 
 def norm(s):
     """Words only: drop , . ? ! and extra spaces."""
     return re.sub(r"\s+", " ", re.sub(r"[,.?!]", "", s)).strip()
+
+
+def answer_is_norwegian(answer):
+    """False for digits-only answers and lists of single letters (e.g. "8" or "æ, ø, å")."""
+    tokens = re.findall(r"\w+", answer)
+    if not tokens or all(t.isdigit() for t in tokens):
+        return False
+    return not all(len(t) == 1 for t in tokens)
 
 
 def read_csv(path, header, errors):
@@ -39,6 +50,7 @@ def read_csv(path, header, errors):
 def main():
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
     errors = []
+    warnings = []
     units_dir = root / "content" / "units"
     try:
         units = json.loads((units_dir / "units.json").read_text(encoding="utf-8"))
@@ -96,6 +108,9 @@ def main():
                     errors.append(f"{path.name}: {rid} order item needs 2 or more chunks")
                 elif norm(" ".join(chunks)) != norm(r["answer_nb"]):
                     errors.append(f"{path.name}: {rid} chunks do not rebuild the answer")
+            if (int(n) <= TRANSLATION_UNITS and t in ("listen", "choice", "order")
+                    and answer_is_norwegian(r["answer_nb"]) and not r["translation_en"].strip()):
+                warnings.append(f"{path.name}: {rid} ({t}) has no translation_en")
             if t in ("card", "order") and opts:
                 errors.append(f"{path.name}: {rid} {t} item should not have options")
         types = {}
@@ -139,6 +154,10 @@ def main():
                 errors.append(f"placement.csv: unit {n} has {per_unit.get(n, 0)} items, expected 2-3")
         print(f"placement.csv: {len(rows)} items {per_unit}")
     print(f"Total unit items: {total}")
+    if warnings:
+        print(f"\nWARNINGS ({len(warnings)}):")
+        for w in warnings:
+            print(" -", w)
     if errors:
         print("\nPROBLEMS:")
         for e in errors:

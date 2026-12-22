@@ -196,6 +196,7 @@ def load_units(content_dir: Path) -> list[dict[str, Any]]:
                     "chunks": split_pipe(r.get("chunks", "")),
                     "audio_nb": r.get("audio_nb", "") or r.get("answer_nb", ""),
                     "note": r.get("note", ""),
+                    "translation_en": r.get("translation_en", ""),
                     "tags": tags,
                     "is_check": is_check,
                 }

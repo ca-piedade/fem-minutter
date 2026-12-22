@@ -1,51 +1,51 @@
-id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags
-u02-001,2,card,0,null,,,null,,numbers
-u02-002,2,card,1,en,,,en,Counting: en. Before a neuter noun: ett (ett hus).,numbers
-u02-003,2,card,2,to,,,to,,numbers
-u02-004,2,card,3,tre,,,tre,,numbers
-u02-005,2,card,4,fire,,,fire,,numbers
-u02-006,2,card,5,fem,,,fem,,numbers
-u02-007,2,card,6,seks,,,seks,,numbers
-u02-008,2,card,7,sju,,,sju,Also written syv. Both are correct.,numbers
-u02-009,2,card,8,åtte,,,åtte,,numbers
-u02-010,2,card,9,ni,,,ni,,numbers
-u02-011,2,card,10,ti,,,ti,,numbers
-u02-012,2,card,11,elleve,,,elleve,,numbers
-u02-013,2,card,12,tolv,,,tolv,,numbers
-u02-014,2,card,13,tretten,,,tretten,,numbers
-u02-015,2,card,15,femten,,,femten,,numbers
-u02-016,2,card,20,tjue,,,tjue,Also written tyve.,numbers
-u02-017,2,card,30,tretti,,,tretti,,numbers
-u02-018,2,card,40,førti,,,førti,,numbers
-u02-019,2,card,50,femti,,,femti,,numbers
-u02-020,2,listen,Listen. What do you hear?,to,fire|to|tre,,to,,numbers
-u02-021,2,card,100,hundre,,,hundre,,numbers
-u02-022,2,card,and,og,,,og,Said 'o'; the g is silent.,basic-words
-u02-023,2,card,but,men,,,men,,basic-words
-u02-024,2,card,or,eller,,,eller,,basic-words
-u02-025,2,listen,Listen. What do you hear?,ni,ni|ti|null,,ni,,numbers
-u02-026,2,card,not,ikke,,,ikke,,basic-words
-u02-027,2,card,here,her,,,her,,basic-words
-u02-028,2,card,there,der,,,der,,basic-words
-u02-029,2,choice,Which word is 12?,tolv,tretten|tolv|elleve,,tolv,,numbers
-u02-030,2,card,today,i dag,,,i dag,,basic-words;time
-u02-031,2,card,tomorrow,i morgen,,,i morgen,,basic-words;time
-u02-032,2,card,yesterday,i går,,,i går,,basic-words;time
-u02-033,2,card,big,stor,,,stor,,basic-words
-u02-034,2,choice,Which word means 'and'?,og,og|men|eller,,og,,basic-words
-u02-035,2,card,small,liten,,,liten,Liten is used before an en-noun.,basic-words
-u02-036,2,card,a lot / much,mye,,,mye,,basic-words
-u02-037,2,card,Monday,mandag,,,mandag,,days
-u02-038,2,order,"Two coffees, please.","To kaffe, takk.",,To|kaffe|takk,"To kaffe, takk.",,numbers;café
-u02-039,2,card,Saturday,lørdag,,,lørdag,,days
-u02-040,2,card,Sunday,søndag,,,søndag,,days
-u02-041,2,card,"Two coffees, please.","To kaffe, takk.",,,"To kaffe, takk.",,numbers;café
-u02-042,2,card,It is three o'clock.,Klokka er tre.,,,Klokka er tre.,,numbers;time
-u02-043,2,listen,Listen. What do you hear?,sju,sju|ni|ti,,sju,,numbers;check
-u02-044,2,listen,Listen. What do you hear?,femten,fjorten|femten|femti,,femten,,numbers;check
-u02-045,2,listen,Listen. What do you hear?,tretti,tretten|tre|tretti,,tretti,,numbers;check
-u02-046,2,choice,Which number is 'åtte'?,8,8|7|9,,,,numbers;check
-u02-047,2,choice,Which word means 'but'?,men,eller|men|og,,men,,basic-words;check
-u02-048,2,choice,Which means 'tomorrow'?,i morgen,i går|i dag|i morgen,,i morgen,,time;check
-u02-049,2,order,It is three o'clock.,Klokka er tre.,,Klokka|er|tre,Klokka er tre.,,numbers;check
-u02-050,2,order,Today is Monday.,I dag er det mandag.,,I dag|er|det|mandag,I dag er det mandag.,,time;check
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u02-001,2,card,0,null,,,null,,numbers,
+u02-002,2,card,1,en,,,en,Counting: en. Before a neuter noun: ett (ett hus).,numbers,
+u02-003,2,card,2,to,,,to,,numbers,
+u02-004,2,card,3,tre,,,tre,,numbers,
+u02-005,2,card,4,fire,,,fire,,numbers,
+u02-006,2,card,5,fem,,,fem,,numbers,
+u02-007,2,card,6,seks,,,seks,,numbers,
+u02-008,2,card,7,sju,,,sju,Also written syv. Both are correct.,numbers,
+u02-009,2,card,8,åtte,,,åtte,,numbers,
+u02-010,2,card,9,ni,,,ni,,numbers,
+u02-011,2,card,10,ti,,,ti,,numbers,
+u02-012,2,card,11,elleve,,,elleve,,numbers,
+u02-013,2,card,12,tolv,,,tolv,,numbers,
+u02-014,2,card,13,tretten,,,tretten,,numbers,
+u02-015,2,card,15,femten,,,femten,,numbers,
+u02-016,2,card,20,tjue,,,tjue,Also written tyve.,numbers,
+u02-017,2,card,30,tretti,,,tretti,,numbers,
+u02-018,2,card,40,førti,,,førti,,numbers,
+u02-019,2,card,50,femti,,,femti,,numbers,
+u02-020,2,listen,Listen. What do you hear?,to,fire|to|tre,,to,,numbers,two
+u02-021,2,card,100,hundre,,,hundre,,numbers,
+u02-022,2,card,and,og,,,og,Said 'o'; the g is silent.,basic-words,
+u02-023,2,card,but,men,,,men,,basic-words,
+u02-024,2,card,or,eller,,,eller,,basic-words,
+u02-025,2,listen,Listen. What do you hear?,ni,ni|ti|null,,ni,,numbers,nine
+u02-026,2,card,not,ikke,,,ikke,,basic-words,
+u02-027,2,card,here,her,,,her,,basic-words,
+u02-028,2,card,there,der,,,der,,basic-words,
+u02-029,2,choice,Which word is 12?,tolv,tretten|tolv|elleve,,tolv,,numbers,twelve
+u02-030,2,card,today,i dag,,,i dag,,basic-words;time,
+u02-031,2,card,tomorrow,i morgen,,,i morgen,,basic-words;time,
+u02-032,2,card,yesterday,i går,,,i går,,basic-words;time,
+u02-033,2,card,big,stor,,,stor,,basic-words,
+u02-034,2,choice,Which word means 'and'?,og,og|men|eller,,og,,basic-words,and
+u02-035,2,card,small,liten,,,liten,Liten is used before an en-noun.,basic-words,
+u02-036,2,card,a lot / much,mye,,,mye,,basic-words,
+u02-037,2,card,Monday,mandag,,,mandag,,days,
+u02-038,2,order,"Two coffees, please.","To kaffe, takk.",,To|kaffe|takk,"To kaffe, takk.",,numbers;café,"Two coffees, please."
+u02-039,2,card,Saturday,lørdag,,,lørdag,,days,
+u02-040,2,card,Sunday,søndag,,,søndag,,days,
+u02-041,2,card,"Two coffees, please.","To kaffe, takk.",,,"To kaffe, takk.",,numbers;café,
+u02-042,2,card,It is three o'clock.,Klokka er tre.,,,Klokka er tre.,,numbers;time,
+u02-043,2,listen,Listen. What do you hear?,sju,sju|ni|ti,,sju,,numbers;check,seven
+u02-044,2,listen,Listen. What do you hear?,femten,fjorten|femten|femti,,femten,,numbers;check,fifteen
+u02-045,2,listen,Listen. What do you hear?,tretti,tretten|tre|tretti,,tretti,,numbers;check,thirty
+u02-046,2,choice,Which number is 'åtte'?,8,8|7|9,,,,numbers;check,
+u02-047,2,choice,Which word means 'but'?,men,eller|men|og,,men,,basic-words;check,but
+u02-048,2,choice,Which means 'tomorrow'?,i morgen,i går|i dag|i morgen,,i morgen,,time;check,tomorrow
+u02-049,2,order,It is three o'clock.,Klokka er tre.,,Klokka|er|tre,Klokka er tre.,,numbers;check,It is three o'clock.
+u02-050,2,order,Today is Monday.,I dag er det mandag.,,I dag|er|det|mandag,I dag er det mandag.,,time;check,Today is Monday.
