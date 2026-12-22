@@ -34,8 +34,8 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 ## App
 
-- [ ] App (React + Vite PWA): in progress by another worker, see `app/`
-- [ ] Hosting on GitHub Pages (needs Xana's approval before the repo goes public)
+- [x] App: single offline HTML file, `app/fem-minutter.html` (built with `tools/build_app.py`)
+- [x] Hosting on GitHub Pages (root `index.html` redirects to the app)
 
 ## Direction switch and translations (22 Dec 2026)
 
