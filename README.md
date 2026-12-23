@@ -8,6 +8,8 @@ A five-minute, audio-first Norwegian (Bokmål) trainer for English speakers.
 
 **Works on phone and computer — free, no install, no account.**
 
+**Status:** 12 units A1–A2, placement test, friend groups.
+
 Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click **Download raw file**) and open it in your browser.
 
 ## What's inside
