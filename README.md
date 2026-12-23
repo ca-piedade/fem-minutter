@@ -37,6 +37,17 @@ Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click
 - **Play with friends (optional):** join a private group with an invite code and see a weekly leaderboard. Only your display name and weekly points are shared.
 - **Save copy / Load copy** to back up your progress or move it to another device.
 
+## Play with friends
+
+Optional, and no account needed.
+
+1. Open **Play with friends** (on the Home or Stats screen).
+2. **Create a group:** enter a group name and your display name, then tap **Create group**. You get a 6-character invite code.
+3. Share the code with your friends.
+4. Friends choose **Join a group**, enter the code and their display name, then tap **Join group**.
+
+You earn 10 points for each correct answer and 20 for passing a unit check. The leaderboard resets every week, Monday to Sunday. Only your display name and weekly points are shared with the group.
+
 ## Tips
 
 - Your progress is saved **in this browser only**. Use **Save copy** to keep a backup, then **Load copy** on another phone, computer or browser.
