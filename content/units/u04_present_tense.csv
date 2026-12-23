@@ -40,11 +40,26 @@ u04-038,4,card,She does not work.,Hun jobber ikke.,,,Hun jobber ikke.,,verbs;neg
 u04-039,4,card,We are not at home.,Vi er ikke hjemme.,,,Vi er ikke hjemme.,,verbs;negation,
 u04-040,4,card,I have no car.,Jeg har ingen bil.,,,Jeg har ingen bil.,,verbs;negation,
 u04-041,4,card,He learns Norwegian.,Han lærer norsk.,,,Han lærer norsk.,,verbs,
-u04-042,4,choice,Complete: Jeg ___ fisk. (to eat),spiser,spise|spist|spiser,,,,verbs;check,I eat fish.
-u04-043,4,choice,Complete: Hun ___ lærer. (to be),er,er|har|bor,,,,verbs;check,She is a teacher.
-u04-044,4,choice,Complete: Vi ___ to barn. (to have),har,ha|har|er,,,,verbs;check,We have two children.
-u04-045,4,choice,Which is correct?,Jeg snakker ikke norsk.,Jeg ikke snakker norsk.|Jeg snakker norsk ikke.|Jeg snakker ikke norsk.,,Jeg snakker ikke norsk.,,verbs;negation;check,I do not speak Norwegian.
-u04-046,4,listen,Listen. What do you hear?,Han bor i Lisboa.,Han bor i Lisboa.|Han jobber i Lisboa.|Han kommer fra Lisboa.,,Han bor i Lisboa.,,verbs;check,He lives in Lisbon.
-u04-047,4,listen,Listen. What do you hear?,Hun drikker kaffe.,Hun kjøper kaffe.|Hun drikker kaffe.|Hun liker kaffe.,,Hun drikker kaffe.,,verbs;check,She drinks coffee.
-u04-048,4,order,We speak Norwegian.,Vi snakker norsk.,,Vi|snakker|norsk,Vi snakker norsk.,,verbs;check,We speak Norwegian.
-u04-049,4,order,She is not at home.,Hun er ikke hjemme.,,Hun|er|ikke|hjemme,Hun er ikke hjemme.,,verbs;negation;check,She is not at home.
+u04-042,4,card,I write a letter.,Jeg skriver et brev.,,,Jeg skriver et brev.,Infinitive: å skrive. Present: skriver.,verbs,
+u04-043,4,card,She makes dinner.,Hun lager middag.,,,Hun lager middag.,Infinitive: å lage (to make/cook). Present: lager.,verbs,
+u04-044,4,card,We wait for the bus.,Vi venter på bussen.,,,Vi venter på bussen.,å vente på = to wait for.,verbs,
+u04-045,4,card,I take the train.,Jeg tar toget.,,,Jeg tar toget.,Short verb: å ta → tar.,verbs,
+u04-046,4,card,I know it.,Jeg vet det.,,,Jeg vet det.,Irregular present: å vite → vet (not 'viter').,verbs;irregular,
+u04-047,4,card,He does the job.,Han gjør jobben.,,,Han gjør jobben.,Irregular present: å gjøre → gjør.,verbs;irregular,
+u04-048,4,listen,Listen. What do you hear?,Jeg forstår norsk.,Jeg snakker norsk.|Jeg forstår norsk.|Jeg lærer norsk.,,Jeg forstår norsk.,å forstå → forstår (to understand).,verbs,I understand Norwegian.
+u04-049,4,listen,Listen. What do you hear?,Vi venter på bussen.,Vi tar bussen.|Vi ser bussen.|Vi venter på bussen.,,Vi venter på bussen.,å vente på = to wait for.,verbs,We are waiting for the bus.
+u04-050,4,listen,Listen. What do you hear?,Hun sier hei.,Hun sier hei.|Hun sitter her.|Hun sover nå.,,Hun sier hei.,Irregular present: å si → sier (to say).,verbs;irregular,She says hi.
+u04-051,4,choice,Complete: Jeg ___ ikke. (to know),vet,viter|vet|vite,,Jeg vet ikke.,å vite has an irregular present tense: vet.,verbs;irregular;negation,I do not know.
+u04-052,4,choice,Complete: Hva ___ du? (to do),gjør,gjøre|gjører|gjør,,Hva gjør du?,å gjøre has an irregular present tense: gjør.,verbs;irregular,What are you doing?
+u04-053,4,choice,Complete: De ___ på treningssenteret. (to work out),trener,trener|trene|trent,,De trener på treningssenteret.,Regular verb: å trene → trener.,verbs,They work out at the gym.
+u04-054,4,order,I do not understand.,Jeg forstår ikke.,,Jeg|forstår|ikke,Jeg forstår ikke.,Ikke comes right after the verb.,verbs;negation,I do not understand.
+u04-055,4,order,She makes dinner at home.,Hun lager middag hjemme.,,Hun|lager|middag|hjemme,Hun lager middag hjemme.,,verbs,She makes dinner at home.
+u04-056,4,order,We do not take the bus.,Vi tar ikke bussen.,,Vi|tar|ikke|bussen,Vi tar ikke bussen.,Short verb å ta → tar; ikke goes after the verb.,verbs;negation,We do not take the bus.
+u04-057,4,choice,Complete: Jeg ___ fisk. (to eat),spiser,spise|spist|spiser,,,,verbs;check,I eat fish.
+u04-058,4,choice,Complete: Hun ___ lærer. (to be),er,er|har|bor,,,,verbs;check,She is a teacher.
+u04-059,4,choice,Complete: Vi ___ to barn. (to have),har,ha|har|er,,,,verbs;check,We have two children.
+u04-060,4,choice,Which is correct?,Jeg snakker ikke norsk.,Jeg ikke snakker norsk.|Jeg snakker norsk ikke.|Jeg snakker ikke norsk.,,Jeg snakker ikke norsk.,,verbs;negation;check,I do not speak Norwegian.
+u04-061,4,listen,Listen. What do you hear?,Han bor i Lisboa.,Han bor i Lisboa.|Han jobber i Lisboa.|Han kommer fra Lisboa.,,Han bor i Lisboa.,,verbs;check,He lives in Lisbon.
+u04-062,4,listen,Listen. What do you hear?,Hun drikker kaffe.,Hun kjøper kaffe.|Hun drikker kaffe.|Hun liker kaffe.,,Hun drikker kaffe.,,verbs;check,She drinks coffee.
+u04-063,4,order,We speak Norwegian.,Vi snakker norsk.,,Vi|snakker|norsk,Vi snakker norsk.,,verbs;check,We speak Norwegian.
+u04-064,4,order,She is not at home.,Hun er ikke hjemme.,,Hun|er|ikke|hjemme,Hun er ikke hjemme.,,verbs;negation;check,She is not at home.

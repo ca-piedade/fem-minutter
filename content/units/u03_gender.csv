@@ -40,11 +40,26 @@ u03-038,3,card,my car,bilen min,,,bilen min,"The possessive comes after the noun
 u03-039,3,card,my house,huset mitt,,,huset mitt,,gender;possessives,
 u03-040,3,card,two cars,to biler,,,to biler,,gender;plural,
 u03-041,3,card,two houses,to hus,,,to hus,Many et-nouns do not change in the plural.,gender;plural,
-u03-042,3,choice,Which article goes with 'hus'?,et,en|ei|et,,,,gender;check,a house (et hus)
-u03-043,3,choice,Which article goes with 'bil'?,en,en|ei|et,,,,gender;check,a car (en bil)
-u03-044,3,choice,Which article goes with 'barn'?,et,ei|et|en,,,,gender;check,a child (et barn)
-u03-045,3,choice,Which is correct: 'a big house'?,et stort hus,en stor hus|ei stort hus|et stort hus,,et stort hus,,gender;check,a big house
-u03-046,3,choice,Which is correct: 'my book'?,boka mi,boka mi|boka min|boka mitt,,boka mi,,gender;check,my book
-u03-047,3,listen,Listen. What do you hear?,huset,boka|huset|bilen,,huset,,gender;check,the house
-u03-048,3,order,My house is big.,Huset mitt er stort.,,Huset mitt|er|stort,Huset mitt er stort.,,gender;check,My house is big.
-u03-049,3,order,My book is new.,Boka mi er ny.,,Boka mi|er|ny,Boka mi er ny.,,gender;check,My book is new.
+u03-042,3,card,a chair,en stol,,,en stol,,gender;en,
+u03-043,3,card,a key,en nøkkel,,,en nøkkel,,gender;en,
+u03-044,3,card,a clock (or watch),ei klokke,,,ei klokke,'en klokke' is also correct in Bokmål.,gender;ei,
+u03-045,3,card,a jacket,ei jakke,,,ei jakke,'en jakke' is also correct.,gender;ei,
+u03-046,3,card,a room,et rom,,,et rom,Definite: rommet (double m).,gender;et,
+u03-047,3,card,a train,et tog,,,et tog,Plural is also 'tog': to tog.,gender;et,
+u03-048,3,listen,Listen. What do you hear?,toget,stolen|toget|klokka,,toget,et tog → toget (the train).,gender;definite,the train
+u03-049,3,listen,Listen. What do you hear?,klokka,jakka|rommet|klokka,,klokka,ei klokke → klokka ('klokken' is also correct).,gender;definite,the clock / the watch
+u03-050,3,listen,Listen. What do you hear?,rommet,rommet|bordet|vinduet,,rommet,et rom → rommet (the room).,gender;definite,the room
+u03-051,3,listen,Listen. What do you hear?,en varm kopp,en ny stol|en varm kopp|et nytt rom,,en varm kopp,"kopp is masculine (en), so varm has no -t.",gender;adjectives,a warm cup
+u03-052,3,choice,Which noun is neuter (et)?,tog,stol|tog|nøkkel,,,"et tog (a train), en stol (a chair), en nøkkel (a key).",gender;et,train
+u03-053,3,choice,Which is correct: 'a new room'?,et nytt rom,en ny rom|et nytt rom|ei ny rom,,et nytt rom,ny becomes nytt before neuter (et) nouns.,gender;adjectives,a new room
+u03-054,3,choice,Which is correct: 'the chair'?,stolen,stolet|stola|stolen,,stolen,"stol is masculine (en), so the definite form ends in -en.",gender;definite,the chair
+u03-055,3,order,The train is new.,Toget er nytt.,,Toget|er|nytt,Toget er nytt.,Neuter definite subject (toget) takes nytt.,gender;adjectives,The train is new.
+u03-056,3,order,My room is big.,Rommet mitt er stort.,,Rommet mitt|er|stort,Rommet mitt er stort.,et rom → rommet mitt (my room).,gender;possessives,My room is big.
+u03-057,3,choice,Which article goes with 'hus'?,et,en|ei|et,,,,gender;check,a house (et hus)
+u03-058,3,choice,Which article goes with 'bil'?,en,en|ei|et,,,,gender;check,a car (en bil)
+u03-059,3,choice,Which article goes with 'barn'?,et,ei|et|en,,,,gender;check,a child (et barn)
+u03-060,3,choice,Which is correct: 'a big house'?,et stort hus,en stor hus|ei stort hus|et stort hus,,et stort hus,,gender;check,a big house
+u03-061,3,choice,Which is correct: 'my book'?,boka mi,boka mi|boka min|boka mitt,,boka mi,,gender;check,my book
+u03-062,3,listen,Listen. What do you hear?,huset,boka|huset|bilen,,huset,,gender;check,the house
+u03-063,3,order,My house is big.,Huset mitt er stort.,,Huset mitt|er|stort,Huset mitt er stort.,,gender;check,My house is big.
+u03-064,3,order,My book is new.,Boka mi er ny.,,Boka mi|er|ny,Boka mi er ny.,,gender;check,My book is new.

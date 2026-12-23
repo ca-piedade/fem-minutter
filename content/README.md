@@ -51,7 +51,7 @@ Types:
 - `choice`: show `prompt_en`, pick from `options`.
 - `order`: put `chunks` in order. Joining the chunks with spaces gives `answer_nb`, apart from punctuation (commas and final punctuation are not in the chunks).
 
-Each unit has 40 to 50 items, from easier to harder. The **last 8 items** carry the tag `check`. They are the quick check: 6 of 8 correct unlocks the next unit.
+Each unit has 40 to 80 items, from easier to harder. The **last 8 items** carry the tag `check`. They are the quick check: 6 of 8 correct unlocks the next unit.
 
 ## placement.csv
 

@@ -35,11 +35,31 @@ u05-033,5,choice,Which is correct? (I do not eat fish.),Jeg spiser ikke fisk.,Je
 u05-034,5,choice,Which is correct? (Today I cannot come.),I dag kan jeg ikke komme.,I dag kan jeg ikke komme.|I dag jeg kan ikke komme.|I dag kan jeg komme ikke.,,I dag kan jeg ikke komme.,"With a modal verb (kan = can), the modal is second and the other verb goes to the end.",v2;modal,Today I cannot come.
 u05-035,5,choice,Which is correct? (Yesterday we were at home.),I går var vi hjemme.,Vi i går var hjemme.|I går var vi hjemme.|I går vi var hjemme.,,I går var vi hjemme.,var = was/were.,v2,Yesterday we were at home.
 u05-036,5,choice,Which is correct? (Afterwards we can eat dinner.),Etterpå kan vi spise middag.,Etterpå vi kan spise middag.|Vi etterpå kan spise middag.|Etterpå kan vi spise middag.,,Etterpå kan vi spise middag.,,v2;modal,Afterwards we can eat dinner.
-u05-037,5,listen,Listen. What do you hear?,Så går vi hjem.,Så går vi hjem.|Så vi går hjem.|Vi går så hjem.,,Så går vi hjem.,,v2;check,Then we go home.
-u05-038,5,listen,Listen. What do you hear?,I dag spiser jeg fisk.,Spiser jeg i dag fisk.|I dag spiser jeg fisk.|I dag jeg spiser fisk.,,I dag spiser jeg fisk.,,v2;check,Today I eat fish.
-u05-039,5,choice,"In 'I morgen jobber jeg', which word is the verb in second position?",jobber,jeg|morgen|jobber,,,,v2;check,Tomorrow I work. (jobber = work)
-u05-040,5,order,Tomorrow I work at home.,I morgen jobber jeg hjemme.,,I morgen|jobber|jeg|hjemme,I morgen jobber jeg hjemme.,,v2;check,Tomorrow I work at home.
-u05-041,5,order,Then I eat fish.,Så spiser jeg fisk.,,Så|spiser|jeg|fisk,Så spiser jeg fisk.,,v2;check,Then I eat fish.
-u05-042,5,order,Today we are not at home.,I dag er vi ikke hjemme.,,I dag|er|vi|ikke|hjemme,I dag er vi ikke hjemme.,,v2;negation;check,Today we are not at home.
-u05-043,5,order,Now I can sleep.,Nå kan jeg sove.,,Nå|kan|jeg|sove,Nå kan jeg sove.,,v2;modal;check,Now I can sleep.
-u05-044,5,choice,Which is correct? (Here I live.),Her bor jeg.,Bor her jeg.|Her bor jeg.|Her jeg bor.,,Her bor jeg.,,v2;check,I live here.
+u05-037,5,card,This evening I am reading a book.,I kveld leser jeg en bok.,,,I kveld leser jeg en bok.,"'I kveld' is first, so the verb 'leser' comes second.",v2;fronted-adverbial,
+u05-038,5,card,At work we speak English.,På jobben snakker vi engelsk.,,,På jobben snakker vi engelsk.,"Place phrase first → verb second, then subject.",v2;fronted-adverbial,
+u05-039,5,card,On Friday we eat tacos.,På fredag spiser vi taco.,,,På fredag spiser vi taco.,"In Norway, 'taco' is usually singular mass noun: fredagstaco!",v2;fronted-adverbial,
+u05-040,5,card,Sometimes I take the train.,Noen ganger tar jeg toget.,,,Noen ganger tar jeg toget.,'Noen ganger' counts as one element in position 1.,v2;fronted-adverbial,
+u05-041,5,card,Tea I drink in the evening.,Te drikker jeg om kvelden.,,,Te drikker jeg om kvelden.,Fronted object ('Te') still keeps the verb in position 2.,v2;fronted-object,
+u05-042,5,card,This evening I am not working.,I kveld jobber jeg ikke.,,,I kveld jobber jeg ikke.,"When the subject moves after the verb, 'ikke' comes after the subject.",v2;negation,
+u05-043,5,listen,Listen. What do you hear?,På jobben snakker vi norsk.,På jobben vi snakker norsk.|På jobben snakker vi norsk.|Snakker vi på jobben norsk.,,På jobben snakker vi norsk.,Place phrase first → verb second.,v2;fronted-adverbial,At work we speak Norwegian.
+u05-044,5,listen,Listen. What do you hear?,I kveld leser jeg ikke.,I kveld leser jeg ikke.|I kveld jeg leser ikke.|I kveld ikke leser jeg.,,I kveld leser jeg ikke.,"Verb second, then subject, then ikke.",v2;negation,This evening I am not reading.
+u05-045,5,listen,Listen. What do you hear?,I morgen må jeg jobbe.,I morgen jeg må jobbe.|Må jeg i morgen jobbe.|I morgen må jeg jobbe.,,I morgen må jeg jobbe.,Modal verb 'må' (must) sits in second position.,v2;modal,Tomorrow I have to work.
+u05-046,5,listen,Listen. What do you hear?,Om morgenen drikker hun kaffe.,Om morgenen hun drikker kaffe.|Om morgenen drikker hun kaffe.|Drikker hun om morgenen kaffe.,,Om morgenen drikker hun kaffe.,'Om morgenen' = in the morning.,v2;fronted-adverbial,In the morning she drinks coffee.
+u05-047,5,listen,Listen. What do you hear?,På søndag vil vi hvile.,På søndag vil vi hvile.|På søndag vi vil hvile.|Vi på søndag vil hvile.,,På søndag vil vi hvile.,"Modal 'vil' (want to) in position 2, infinitive 'hvile' at the end.",v2;modal,On Sunday we want to rest.
+u05-048,5,order,At work I drink coffee.,På jobben drikker jeg kaffe.,,På jobben|drikker|jeg|kaffe,På jobben drikker jeg kaffe.,,v2;fronted-adverbial,At work I drink coffee.
+u05-049,5,order,Sometimes we eat late.,Noen ganger spiser vi sent.,,Noen ganger|spiser|vi|sent,Noen ganger spiser vi sent.,,v2;fronted-adverbial,Sometimes we eat late.
+u05-050,5,order,This evening she is not working.,I kveld jobber hun ikke.,,I kveld|jobber|hun|ikke,I kveld jobber hun ikke.,"After inversion, 'ikke' follows the subject pronoun.",v2;negation,This evening she is not working.
+u05-051,5,order,Tomorrow I have to work.,I morgen må jeg jobbe.,,I morgen|må|jeg|jobbe,I morgen må jeg jobbe.,må = must / have to.,v2;modal,Tomorrow I have to work.
+u05-052,5,order,In the city there are many cafés.,I byen er det mange kafeer.,,I byen|er|det|mange kafeer,I byen er det mange kafeer.,'det er' (there is/are) inverts to 'er det' after a fronted phrase.,v2;fronted-adverbial,In the city there are many cafés.
+u05-053,5,choice,Which is correct? (In the morning I take the bus.),Om morgenen tar jeg bussen.,Om morgenen jeg tar bussen.|Om morgenen tar jeg bussen.|Jeg om morgenen tar bussen.,,Om morgenen tar jeg bussen.,"'Om morgenen' is position 1, so 'tar' must be position 2.",v2;fronted-adverbial,In the morning I take the bus.
+u05-054,5,choice,Which is correct? (Here he does not live.),Her bor han ikke.,Her han bor ikke.|Her ikke bor han.|Her bor han ikke.,,Her bor han ikke.,"Verb second ('bor'), then subject ('han'), then 'ikke'.",v2;negation,He does not live here.
+u05-055,5,choice,Which is correct? (After work we train.),Etter jobb trener vi.,Etter jobb trener vi.|Etter jobb vi trener.|Vi etter jobb trener.,,Etter jobb trener vi.,'Etter jobb' = after work.,v2;fronted-adverbial,After work we work out.
+u05-056,5,choice,Which is correct? (On weekends we sleep late.),I helgene sover vi lenge.,I helgene vi sover lenge.|Sover vi i helgene lenge.|I helgene sover vi lenge.,,I helgene sover vi lenge.,'I helgene' = on weekends; 'sove lenge' = sleep in / sleep late.,v2;fronted-adverbial,On weekends we sleep in.
+u05-057,5,listen,Listen. What do you hear?,Så går vi hjem.,Så går vi hjem.|Så vi går hjem.|Vi går så hjem.,,Så går vi hjem.,,v2;check,Then we go home.
+u05-058,5,listen,Listen. What do you hear?,I dag spiser jeg fisk.,Spiser jeg i dag fisk.|I dag spiser jeg fisk.|I dag jeg spiser fisk.,,I dag spiser jeg fisk.,,v2;check,Today I eat fish.
+u05-059,5,choice,"In 'I morgen jobber jeg', which word is the verb in second position?",jobber,jeg|morgen|jobber,,,,v2;check,Tomorrow I work. (jobber = work)
+u05-060,5,order,Tomorrow I work at home.,I morgen jobber jeg hjemme.,,I morgen|jobber|jeg|hjemme,I morgen jobber jeg hjemme.,,v2;check,Tomorrow I work at home.
+u05-061,5,order,Then I eat fish.,Så spiser jeg fisk.,,Så|spiser|jeg|fisk,Så spiser jeg fisk.,,v2;check,Then I eat fish.
+u05-062,5,order,Today we are not at home.,I dag er vi ikke hjemme.,,I dag|er|vi|ikke|hjemme,I dag er vi ikke hjemme.,,v2;negation;check,Today we are not at home.
+u05-063,5,order,Now I can sleep.,Nå kan jeg sove.,,Nå|kan|jeg|sove,Nå kan jeg sove.,,v2;modal;check,Now I can sleep.
+u05-064,5,choice,Which is correct? (Here I live.),Her bor jeg.,Bor her jeg.|Her bor jeg.|Her jeg bor.,,Her bor jeg.,,v2;check,I live here.
