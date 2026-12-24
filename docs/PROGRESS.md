@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 23 December 2026 (Lisbon time). Deepened A1 core units 3, 4 and 5 with 50 new practice items (total 815 items across units, placement and side decks).
+Last updated: 24 December 2026 (Lisbon time). Deepened Units 6, 9 and 11 with 50 new practice items (total 865 items across units, placement and side decks).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -13,12 +13,12 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] 3. Gender: en, ei, et (64 items)
 - [x] 4. Present tense (64 items)
 - [x] 5. Word order, V2 (64 items)
-- [x] 6. Questions (49 items)
+- [x] 6. Questions (66 items)
 - [x] 7. Nouns in full (50 items)
 - [x] 8. Past & future (50 items)
-- [x] 9. Modal verbs (49 items)
+- [x] 9. Modal verbs (66 items)
 - [x] 10. Adjective agreement (50 items)
-- [x] 11. Linked sentences (49 items)
+- [x] 11. Linked sentences (65 items)
 - [x] 12. Everyday scenarios: café, shop, transport, small talk at work, phone, doctor (50 items)
 - [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
 
@@ -36,6 +36,14 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 - [x] App: single offline HTML file, `app/fem-minutter.html` (built with `tools/build_app.py`)
 - [x] Hosting on GitHub Pages (root `index.html` redirects to the app)
+
+## Questions, modals & linked sentences deepening (24 Dec 2026)
+
+- [x] Added 50 new practice items across Units 6, 9 and 11 (inserted before each unit's 8-item `check` block, preserving existing practice IDs):
+  - Unit 6 (Questions): +17 items (6 cards, 4 listen incl. 2 reply drills, 4 choice, 3 order) covering `hvilken/hvilket/hvilke`, `hvor lenge`, `hvor ofte`, `hvor langt`, `hvor mye` vs `hvor mange`, and yes/no inversion (now 66 items).
+  - Unit 9 (Modal verbs): +17 items (6 cards, 4 listen incl. 1 reply drill, 4 choice, 3 order) covering bare infinitives, past modals (`kunne`, `måtte`), `skal` for plans, `bør` for advice, and `må ikke` vs `trenger ikke å` (now 66 items).
+  - Unit 11 (Linked sentences): +16 items (5 cards, 4 listen, 3 choice, 4 order) covering `selv om`, `før`, `da` vs `når`, `som` for things, subordinate negation before modals, and indirect question word order (now 65 items).
+- [x] Rebuilt `app/fem-minutter.html` and verified with both validators and headless Chrome (0 console errors).
 
 ## A1 core deepening (23 Dec 2026)
 
@@ -66,18 +74,18 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 ## Backlog / feedback
 
-- (No open user-reported issues as of 23 December 2026.)
-- Next candidates: deepen Units 6, 9, 11 (currently 49 items each) and add more everyday scenarios to Unit 12.
+- (No open user-reported issues as of 24 December 2026.)
+- Next candidates: add more everyday scenarios to Unit 12 (currently 50 items) and deepen Units 7, 8 and 10 (50 items each).
 
 ## Running card totals
 
 | Part | Items |
 |---|---|
-| Units 1 to 6 | 341 |
-| Units 7 to 12 | 298 |
+| Units 1 to 6 | 358 |
+| Units 7 to 12 | 331 |
 | Placement | 26 |
 | Side decks | 150 |
-| **Total** | **815** |
+| **Total** | **865** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 

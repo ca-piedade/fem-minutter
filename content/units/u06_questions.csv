@@ -40,11 +40,28 @@ u06-038,6,card,Where is the toilet?,Hvor er toalettet?,,,Hvor er toalettet?,,que
 u06-039,6,card,Can you help me?,Kan du hjelpe meg?,,,Kan du hjelpe meg?,,questions;yes-no,
 u06-040,6,card,"Excuse me, do you speak English?","Unnskyld, snakker du engelsk?",,,"Unnskyld, snakker du engelsk?",,questions;yes-no,
 u06-041,6,card,Do you understand?,Forstår du?,,,Forstår du?,,questions;yes-no,
-u06-042,6,choice,Which word means 'where'?,hvor,hvem|når|hvor,,hvor,,question-words;check,where
-u06-043,6,choice,Which word means 'why'?,hvorfor,hvorfor|hvordan|hvem,,hvorfor,,question-words;check,why
-u06-044,6,choice,Which is correct? (Do you speak Norwegian?),Snakker du norsk?,Gjør du snakker norsk?|Snakker du norsk?|Du snakker norsk?,,Snakker du norsk?,,questions;check,Do you speak Norwegian?
-u06-045,6,choice,Which is correct? (Where do you live?),Hvor bor du?,Hvor du bor?|Bor hvor du?|Hvor bor du?,,Hvor bor du?,,questions;check,Where do you live?
-u06-046,6,listen,Listen. What do you hear?,Hva heter du?,Hva heter du?|Hvor bor du?|Hvem er du?,,Hva heter du?,,questions;check,What is your name?
-u06-047,6,listen,Listen. What do you hear?,Hvor mange barn har du?,Hvor bor du?|Hvor mange barn har du?|Hvor mye koster det?,,Hvor mange barn har du?,,questions;check,How many children do you have?
-u06-048,6,order,Where do you work?,Hvor jobber du?,,Hvor|jobber|du,Hvor jobber du?,,questions;check,Where do you work?
-u06-049,6,order,Are you coming tomorrow?,Kommer du i morgen?,,Kommer|du|i morgen,Kommer du i morgen?,,questions;check,Are you coming tomorrow?
+u06-042,6,card,Which bus goes to the city centre?,Hvilken buss går til sentrum?,,,Hvilken buss går til sentrum?,hvilken = which (with en-words like buss).,question-words;questions,
+u06-043,6,card,Which house do you live in?,Hvilket hus bor du i?,,,Hvilket hus bor du i?,hvilket = which (with et-words like hus).,question-words;questions,
+u06-044,6,card,Which books are you reading?,Hvilke bøker leser du?,,,Hvilke bøker leser du?,"hvilke = which (plural, all genders).",question-words;questions,
+u06-045,6,card,How long have you lived here?,Hvor lenge har du bodd her?,,,Hvor lenge har du bodd her?,hvor lenge = how long (time).,question-words;questions,
+u06-046,6,card,How often do you work out?,Hvor ofte trener du?,,,Hvor ofte trener du?,hvor ofte = how often.,question-words;questions,
+u06-047,6,card,How far is it to the station?,Hvor langt er det til stasjonen?,,,Hvor langt er det til stasjonen?,hvor langt = how far (distance).,question-words;questions;travel,
+u06-048,6,listen,Listen. What do you hear?,Hvor lenge har du bodd her?,Hvor ofte trener du?|Hvor lenge har du bodd her?|Hvor langt er det til stasjonen?,,Hvor lenge har du bodd her?,'Hvor lenge' asks about duration.,question-words;questions,How long have you lived here?
+u06-049,6,listen,Listen. What do you hear?,Hvilken buss går til sentrum?,Hvilken buss går til sentrum?|Hvor er bussen?|Når går bussen til sentrum?,,Hvilken buss går til sentrum?,'Hvilken' is used before en-nouns like 'buss'.,question-words;questions;travel,Which bus goes to the city centre?
+u06-050,6,listen,Listen. Choose the best reply.,Jeg er fra Portugal.,Jeg heter Anna.|Jeg er fra Portugal.|Den koster femti kroner.,,Hvor er du fra?,Answer 'Hvor er du fra?' with 'Jeg er fra ...'.,questions,Hvor er du fra? = Where are you from? → Jeg er fra Portugal. = I am from Portugal.
+u06-051,6,listen,Listen. Choose the best reply.,Den er tre.,"Jeg bor i Oslo.|Ja, jeg snakker norsk.|Den er tre.",,Hva er klokka?,Use 'Den er ...' to tell the time.,questions;time,Hva er klokka? = What time is it? → Den er tre. = It is three o'clock.
+u06-052,6,choice,Which word fits? '___ bok leser du?' (Which book),Hvilken,Hvilket|Hvilken|Hvilke,,Hvilken bok leser du?,'en bok' (or 'ei bok') takes 'hvilken'.,question-words,Which book are you reading?
+u06-053,6,choice,Which word fits? '___ hus bor du i?' (Which house),Hvilket,Hvilken|Hvilke|Hvilket,,Hvilket hus bor du i?,"'et hus' is neuter, so it takes 'hvilket'.",question-words,Which house do you live in?
+u06-054,6,choice,Which phrase fits? '___ koster kaffen?' (How much),Hvor mye,Hvor mange|Hvor mye|Hvor langt,,Hvor mye koster kaffen?,Use 'hvor mye' for prices and uncountable amounts; 'hvor mange' for countable plural nouns.,question-words,How much does the coffee cost?
+u06-055,6,choice,Which is correct? (Does he live in Oslo?),Bor han i Oslo?,Bor han i Oslo?|Han bor i Oslo?|Gjør han bor i Oslo?,,Bor han i Oslo?,Norwegian has no 'do/does' helper — put the main verb first.,questions;yes-no,Does he live in Oslo?
+u06-056,6,order,When does the train leave?,Når går toget?,,Når|går|toget,Når går toget?,"Question word first, then verb, then subject.",questions;travel,When does the train leave?
+u06-057,6,order,Why are you learning Norwegian?,Hvorfor lærer du norsk?,,Hvorfor|lærer|du|norsk,Hvorfor lærer du norsk?,hvorfor = why.,questions,Why are you learning Norwegian?
+u06-058,6,order,How much does it cost?,Hvor mye koster det?,,Hvor mye|koster|det,Hvor mye koster det?,'Hvor mye' stays together in position 1.,questions,How much does it cost?
+u06-059,6,choice,Which word means 'where'?,hvor,hvem|når|hvor,,hvor,,question-words;check,where
+u06-060,6,choice,Which word means 'why'?,hvorfor,hvorfor|hvordan|hvem,,hvorfor,,question-words;check,why
+u06-061,6,choice,Which is correct? (Do you speak Norwegian?),Snakker du norsk?,Gjør du snakker norsk?|Snakker du norsk?|Du snakker norsk?,,Snakker du norsk?,,questions;check,Do you speak Norwegian?
+u06-062,6,choice,Which is correct? (Where do you live?),Hvor bor du?,Hvor du bor?|Bor hvor du?|Hvor bor du?,,Hvor bor du?,,questions;check,Where do you live?
+u06-063,6,listen,Listen. What do you hear?,Hva heter du?,Hva heter du?|Hvor bor du?|Hvem er du?,,Hva heter du?,,questions;check,What is your name?
+u06-064,6,listen,Listen. What do you hear?,Hvor mange barn har du?,Hvor bor du?|Hvor mange barn har du?|Hvor mye koster det?,,Hvor mange barn har du?,,questions;check,How many children do you have?
+u06-065,6,order,Where do you work?,Hvor jobber du?,,Hvor|jobber|du,Hvor jobber du?,,questions;check,Where do you work?
+u06-066,6,order,Are you coming tomorrow?,Kommer du i morgen?,,Kommer|du|i morgen,Kommer du i morgen?,,questions;check,Are you coming tomorrow?
