@@ -806,6 +806,11 @@ p {
   margin-top: 12px;
 }
 
+/* Keyboard shortcuts are useless on touch screens */
+@media (hover: none) and (pointer: coarse) {
+  .kbd-hint { display: none; }
+}
+
 @media (max-width: 540px) {
   .session-card { padding: 18px 14px; }
   .prompt-main { font-size: 1.25rem; }

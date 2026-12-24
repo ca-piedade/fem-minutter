@@ -1497,6 +1497,18 @@
     );
   }
 
+  function renderKbdHint(item) {
+    let numbers = '';
+    if (item.type === "card" || item.type === "listen") {
+      numbers = ' · <strong>1–3</strong> grade (Again / Good / Easy)';
+    }
+    if (item.type === "choice" || item.type === "listen" || item.type === "pitch") {
+      numbers = ' · <strong>1–4</strong> pick an answer';
+      if (item.type === "listen") numbers += ' or grade';
+    }
+    return '<div class="kbd-hint">Keyboard shortcuts: <strong>R</strong> replay audio' + numbers + ' · <strong>Enter</strong> reveal or next</div>';
+  }
+
   function renderSelfGradeRow() {
     return (
       '<div class="grade-row">' +
@@ -1744,7 +1756,7 @@
         (isDirectionItem(item) ? renderDirectionToggle() : '') +
         '<div class="card session-card">' +
           bodyHtml +
-          '<div class="kbd-hint">Shortcuts: <strong>R</strong> replay audio · <strong>1–4</strong> pick option / grade · <strong>Enter</strong> reveal or next</div>' +
+          renderKbdHint(item) +
         '</div>' +
       '</div>';
 
