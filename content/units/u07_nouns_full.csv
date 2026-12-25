@@ -41,11 +41,28 @@ u07-039,7,card,their car,bilen deres,,,bilen deres,'deres' never changes.,posses
 u07-040,7,card,his car,bilen hans,,,bilen hans,'hans' and 'hennes' never change.,possessive,
 u07-041,7,card,He washes his own car.,Han vasker bilen sin.,,,Han vasker bilen sin.,'sin' is used when it refers back to the subject. 'hans' would mean another man's car.,possessive;reflexive,
 u07-042,7,card,She reads her own book.,Hun leser boka si.,,,Hun leser boka si.,"sin, si, sitt, sine: ei-noun, so si.",possessive;reflexive,
-u07-043,7,choice,Which is correct? (my book),boka mi,boka min|boka mitt|boka mi,,boka mi,,possessive;check,my book
-u07-044,7,choice,Which is correct? (our house),huset vårt,huset vårt|huset vår|huset våre,,huset vårt,,possessive;check,our house
-u07-045,7,choice,Which is the plural of 'ei seng'?,senger,sengene|senger|seng,,senger,,plural;check,beds
-u07-046,7,listen,Listen. What do you hear?,Barna mine er hjemme.,Barnet mitt er hjemme.|Bøkene mine er hjemme.|Barna mine er hjemme.,,Barna mine er hjemme.,,possessive;plural;check,My children are at home.
-u07-047,7,order,Where are my keys?,Hvor er nøklene mine?,,Hvor|er|nøklene|mine,Hvor er nøklene mine?,nøkkel → nøkler → nøklene.,possessive;plural;check,Where are my keys?
-u07-048,7,order,She reads her own book.,Hun leser boka si.,,Hun|leser|boka|si,Hun leser boka si.,,possessive;reflexive;check,She reads her own book.
-u07-049,7,choice,Which is correct? (He loves his own wife.),Han elsker kona si.,Han elsker kona hans.|Han elsker kona sin.|Han elsker kona si.,,Han elsker kona si.,"kone is feminine, so si.",possessive;reflexive;check,He loves his own wife.
-u07-050,7,order,Our children live in Oslo.,Barna våre bor i Oslo.,,Barna|våre|bor|i Oslo,Barna våre bor i Oslo.,,possessive;plural;check,Our children live in Oslo.
+u07-043,7,card,teachers (plural of 'en lærer'),lærere,,,lærere,"Nouns ending in -er (often jobs) take -e in the plural, not -er.",plural;er-nouns,
+u07-044,7,card,the teachers,lærerne,,,lærerne,Nouns ending in -er take -ne in the definite plural.,plural;definite;er-nouns,
+u07-045,7,card,nights (plural of 'ei natt'),netter,,,netter,"Irregular: the vowel changes, natt becomes netter.",plural;irregular,
+u07-046,7,card,the rooms (definite plural of 'et rom'),rommene,,,rommene,"rom doubles the m before -et and -ene: rommet, rommene.",plural;definite;et,
+u07-047,7,card,your house (one person),huset ditt,,,huset ditt,"et-noun, so ditt.",possessive;et,
+u07-048,7,card,He sells his own house.,Han selger huset sitt.,,,Han selger huset sitt.,Reflexive 'sitt' agrees with the neuter noun 'huset'.,possessive;reflexive;et,
+u07-049,7,listen,Listen. What do you hear?,Hun henter barna sine.,Hun henter barna hennes.|Hun henter barna sine.|Hun henter barnet sitt.,,Hun henter barna sine.,'sine' is the plural reflexive possessive (her own children).,possessive;reflexive;plural,She picks up her own children.
+u07-050,7,listen,Listen. What do you hear?,Lærerne er på skolen.,Lærerne er på skolen.|Læreren er på skolen.|Lærere er på skolen.,,Lærerne er på skolen.,lærer → lærere → lærerne.,plural;definite;er-nouns,The teachers are at school.
+u07-051,7,listen,Listen. What do you hear?,Hvor er brillene dine?,Hvor er boka di?|Hvor er brillene mine?|Hvor er brillene dine?,,Hvor er brillene dine?,"briller (glasses) is always plural, so 'brillene dine'.",possessive;plural,Where are your glasses?
+u07-052,7,listen,Listen. Choose the best reply.,Det er bilen hennes.,Jeg har to brødre.|Det er bilen hennes.|Hun bor i huset.,,Hvem sin bil er det?,'Hvem sin ...?' is a common everyday way to ask 'Whose ...?'.,possessive,Hvem sin bil er det? = Whose car is that? → Det er bilen hennes. = That is her car.
+u07-053,7,choice,Which is the definite plural of 'en lærer'?,lærerne,lærerene|lærerne|lærere,,lærerne,Nouns ending in -er take -ne in the definite plural.,plural;definite;er-nouns,the teachers
+u07-054,7,choice,Which is the plural of 'ei søster'?,søstre,søsterer|søstre|søstene,,søstre,Irregular: søster → søstre (like bror → brødre and datter → døtre).,plural;irregular,sisters
+u07-055,7,choice,Which is correct? (She washes her own car.),Hun vasker bilen sin.,Hun vasker bilen hennes.|Hun vasker bilen sitt.|Hun vasker bilen sin.,,Hun vasker bilen sin.,Use 'sin' when it is her own car; 'hennes' means another woman's car.,possessive;reflexive,She washes her own car.
+u07-056,7,choice,Which is correct? (Anna's car),Annas bil,Anna's bil|Annas bilen|Annas bil,,Annas bil,"Norwegian adds -s without an apostrophe, and the following noun is indefinite.",possessive;genitive,Anna's car
+u07-057,7,order,He picks up his own children.,Han henter barna sine.,,Han|henter|barna|sine,Han henter barna sine.,"barna is plural, so the reflexive possessive is sine.",possessive;reflexive;plural,He picks up his own children.
+u07-058,7,order,Where is your phone?,Hvor er telefonen din?,,Hvor|er|telefonen|din,Hvor er telefonen din?,telefon is an en-noun: telefonen din.,possessive;en,Where is your phone?
+u07-059,7,order,The children's room is big.,Barnas rom er stort.,,Barnas|rom|er|stort,Barnas rom er stort.,Add -s to the definite form 'barna' to mean 'the children's'.,possessive;genitive,The children's room is big.
+u07-060,7,choice,Which is correct? (my book),boka mi,boka min|boka mitt|boka mi,,boka mi,,possessive;check,my book
+u07-061,7,choice,Which is correct? (our house),huset vårt,huset vårt|huset vår|huset våre,,huset vårt,,possessive;check,our house
+u07-062,7,choice,Which is the plural of 'ei seng'?,senger,sengene|senger|seng,,senger,,plural;check,beds
+u07-063,7,listen,Listen. What do you hear?,Barna mine er hjemme.,Barnet mitt er hjemme.|Bøkene mine er hjemme.|Barna mine er hjemme.,,Barna mine er hjemme.,,possessive;plural;check,My children are at home.
+u07-064,7,order,Where are my keys?,Hvor er nøklene mine?,,Hvor|er|nøklene|mine,Hvor er nøklene mine?,nøkkel → nøkler → nøklene.,possessive;plural;check,Where are my keys?
+u07-065,7,order,She reads her own book.,Hun leser boka si.,,Hun|leser|boka|si,Hun leser boka si.,,possessive;reflexive;check,She reads her own book.
+u07-066,7,choice,Which is correct? (He loves his own wife.),Han elsker kona si.,Han elsker kona hans.|Han elsker kona sin.|Han elsker kona si.,,Han elsker kona si.,"kone is feminine, so si.",possessive;reflexive;check,He loves his own wife.
+u07-067,7,order,Our children live in Oslo.,Barna våre bor i Oslo.,,Barna|våre|bor|i Oslo,Barna våre bor i Oslo.,,possessive;plural;check,Our children live in Oslo.

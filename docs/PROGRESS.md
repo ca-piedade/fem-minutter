@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 24 December 2026 (Lisbon time). Deepened Units 6, 9 and 11 with 50 new practice items (total 865 items across units, placement and side decks).
+Last updated: 25 December 2026 (Lisbon time). Deepened Units 7, 8 and 10 with 50 new practice items (total 915 items across units, placement and side decks).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -14,10 +14,10 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] 4. Present tense (64 items)
 - [x] 5. Word order, V2 (64 items)
 - [x] 6. Questions (66 items)
-- [x] 7. Nouns in full (50 items)
-- [x] 8. Past & future (50 items)
+- [x] 7. Nouns in full (67 items)
+- [x] 8. Past & future (67 items)
 - [x] 9. Modal verbs (66 items)
-- [x] 10. Adjective agreement (50 items)
+- [x] 10. Adjective agreement (66 items)
 - [x] 11. Linked sentences (65 items)
 - [x] 12. Everyday scenarios: café, shop, transport, small talk at work, phone, doctor (50 items)
 - [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
@@ -36,6 +36,14 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 - [x] App: single offline HTML file, `app/fem-minutter.html` (built with `tools/build_app.py`)
 - [x] Hosting on GitHub Pages (root `index.html` redirects to the app)
+
+## Nouns, past & future, and adjectives deepening (25 Dec 2026)
+
+- [x] Added 50 new practice items across Units 7, 8 and 10 (inserted before each unit's 8-item `check` block, preserving existing practice IDs):
+  - Unit 7 (Nouns in full): +17 items (6 cards, 4 listen incl. 1 reply drill, 4 choice, 3 order) covering `-er` job nouns (`lærere/lærerne`), irregular plurals (`netter`, `søstre`), `rommene`, reflexive `sitt/sine`, `ditt/dine`, `hennes`, and `-s` genitives (`Annas bil`, `Barnas rom`) (now 67 items).
+  - Unit 8 (Past & future): +17 items (6 cards, 4 listen incl. 1 reply drill, 4 choice, 3 order) covering Group 3 `-de` past (`prøvde`), high-frequency irregulars (`fikk/fått`, `fant`, `ble`, `skrevet`), `aldri/allerede/noen gang` with present perfect, finished past time (`i fjor`, `forrige uke`) + V2, and `skal` vs `kommer til å` (now 67 items).
+  - Unit 10 (Adjective agreement): +16 items (5 cards, 4 listen incl. 1 reply drill, 4 choice, 3 order) covering indeclinable `-e/-ende` adjectives (`moderne`, `spennende`), regular and irregular comparatives/superlatives (`billigere/billigst`, `varmere`, `større`, `bedre`, `eldre`, `mindre`, `mer spennende`), `enn` comparisons, and definite agreement (`det gamle huset`, `De nye skoene`) (now 66 items).
+- [x] Rebuilt `app/fem-minutter.html` and verified with both validators and headless Chrome (0 console errors).
 
 ## Questions, modals & linked sentences deepening (24 Dec 2026)
 
@@ -74,18 +82,18 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 ## Backlog / feedback
 
-- (No open user-reported issues as of 24 December 2026.)
-- Next candidates: add more everyday scenarios to Unit 12 (currently 50 items) and deepen Units 7, 8 and 10 (50 items each).
+- (No open user-reported issues as of 25 December 2026.)
+- Next candidates: add more everyday scenarios to Unit 12 (currently 50 items) and deepen Units 1 and 2 (50 items each).
 
 ## Running card totals
 
 | Part | Items |
 |---|---|
 | Units 1 to 6 | 358 |
-| Units 7 to 12 | 331 |
+| Units 7 to 12 | 381 |
 | Placement | 26 |
 | Side decks | 150 |
-| **Total** | **865** |
+| **Total** | **915** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 

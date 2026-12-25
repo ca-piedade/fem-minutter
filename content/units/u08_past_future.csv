@@ -41,11 +41,28 @@ u08-039,8,card,Next week she travels to Oslo.,Neste uke reiser hun til Oslo.,,,N
 u08-040,8,card,What are you going to do?,Hva skal du gjøre?,,,Hva skal du gjøre?,,future;skal,
 u08-041,8,listen,Listen. What do you hear?,Hva skal du gjøre i helgen?,Hva gjorde du i helgen?|Hva skal du gjøre i helgen?|Hva har du gjort i helgen?,,Hva skal du gjøre i helgen?,,future;skal,What are you going to do this weekend?
 u08-042,8,choice,Which is correct? (Tomorrow we are going to work.),I morgen skal vi jobbe.,I morgen vi skal jobbe.|Vi i morgen skal jobbe.|I morgen skal vi jobbe.,,I morgen skal vi jobbe.,,future;v2,Tomorrow we are going to work.
-u08-043,8,choice,Which is the past tense of 'å komme'?,kom,kom|kommet|kommte,,kom,,preteritum;check,came
-u08-044,8,choice,Which is the past participle of 'å se'?,sett,så|sett|sedd,,sett,"se, så, har sett.",perfect;check,seen
-u08-045,8,listen,Listen. What do you hear?,Hun har ikke spist.,Hun spiste ikke.|Hun skal ikke spise.|Hun har ikke spist.,,Hun har ikke spist.,,perfect;check,She has not eaten.
-u08-046,8,order,Yesterday we went to the cinema.,I går gikk vi på kino.,,I går|gikk|vi|på kino,I går gikk vi på kino.,,preteritum;v2;check,Yesterday we went to the cinema.
-u08-047,8,order,I have not seen the film.,Jeg har ikke sett filmen.,,Jeg|har|ikke|sett|filmen,Jeg har ikke sett filmen.,,perfect;check,I have not seen the film.
-u08-048,8,order,Tomorrow I am going to travel to Bergen.,I morgen skal jeg reise til Bergen.,,I morgen|skal|jeg|reise|til Bergen,I morgen skal jeg reise til Bergen.,,future;v2;check,Tomorrow I am going to travel to Bergen.
-u08-049,8,choice,Which is correct? (It is going to snow.),Det kommer til å snø.,Det kommer til å snø.|Det kommer å snø.|Det kommer til snø.,,Det kommer til å snø.,,future;check,It is going to snow.
-u08-050,8,order,We have lived in Oslo for two years.,Vi har bodd i Oslo i to år.,,Vi|har|bodd|i Oslo|i to år,Vi har bodd i Oslo i to år.,,perfect;check,We have lived in Oslo for two years.
+u08-043,8,card,I tried it.,Jeg prøvde det.,,,Jeg prøvde det.,"Verbs whose stem ends in v, g or a diphthong often add -de: prøve becomes prøvde.",preteritum;regular,
+u08-044,8,card,I got a message.,Jeg fikk en melding.,,,Jeg fikk en melding.,Irregular: å få → fikk → har fått.,preteritum;irregular,
+u08-045,8,card,She found the keys.,Hun fant nøklene.,,,Hun fant nøklene.,Irregular: å finne → fant → har funnet.,preteritum;irregular,
+u08-046,8,card,He became happy.,Han ble glad.,,,Han ble glad.,Irregular: å bli → ble → har blitt.,preteritum;irregular,
+u08-047,8,card,I have never been in Bergen.,Jeg har aldri vært i Bergen.,,,Jeg har aldri vært i Bergen.,"'aldri' goes between 'har' and the participle, just like 'ikke'.",perfect,
+u08-048,8,card,We have already eaten.,Vi har allerede spist.,,,Vi har allerede spist.,'allerede' (already) sits between 'har' and the participle.,perfect,
+u08-049,8,listen,Listen. What do you hear?,Jeg fant ikke nøklene mine.,Jeg finner ikke nøklene mine.|Jeg fant ikke nøklene mine.|Jeg har funnet nøklene mine.,,Jeg fant ikke nøklene mine.,fant is the past tense of å finne.,preteritum;irregular,I did not find my keys.
+u08-050,8,listen,Listen. What do you hear?,Har du fått e-posten min?,Har du fått e-posten min?|Fikk du e-posten min?|Skal du få e-posten min?,,Har du fått e-posten min?,få → fikk → har fått.,perfect;irregular,Have you received my email?
+u08-051,8,listen,Listen. What do you hear?,Det blir fint vær i morgen.,Det var fint vær i går.|Det blir fint vær i morgen.|Det har vært fint vær.,,Det blir fint vær i morgen.,Present tense 'blir' + 'i morgen' expresses the future.,future;present,The weather will be nice tomorrow.
+u08-052,8,listen,Listen. Choose the best reply.,Jeg var hjemme og leste.,Jeg skal reise til Oslo.|Jeg var hjemme og leste.|Jeg jobber hver dag.,,Hva gjorde du i går kveld?,"Answer a past-tense question ('gjorde') in the past tense ('var', 'leste').",preteritum,Hva gjorde du i går kveld? = What did you do last night? → Jeg var hjemme og leste. = I was at home and read.
+u08-053,8,choice,Which is the past tense of 'å få'?,fikk,fådde|fikk|fått,,fikk,å få → fikk → har fått.,preteritum;irregular,got
+u08-054,8,choice,Which is the past participle of 'å skrive'?,skrevet,skrev|skrivet|skrevet,,skrevet,å skrive → skrev → har skrevet.,perfect;irregular,written
+u08-055,8,choice,Which is correct? (Last year we travelled to Norway.),I fjor reiste vi til Norge.,I fjor har vi reist til Norge.|I fjor reiste vi til Norge.|I fjor vi reiste til Norge.,,I fjor reiste vi til Norge.,"Finished past time ('i fjor') takes the past tense, and V2 puts the verb second.",preteritum;v2,Last year we travelled to Norway.
+u08-056,8,choice,Which fits best for a weather prediction? (It is going to be cold.),Det kommer til å bli kaldt.,Det skal bli kaldt.|Det kommer til å bli kaldt.|Det ble kaldt.,,Det kommer til å bli kaldt.,Use 'kommer til å' for predictions and things outside your control.,future;kommer-til-å,It is going to be cold.
+u08-057,8,order,Last week I bought a new jacket.,Forrige uke kjøpte jeg en ny jakke.,,Forrige uke|kjøpte|jeg|en ny jakke,Forrige uke kjøpte jeg en ny jakke.,Fronted time phrase ('Forrige uke') puts the verb 'kjøpte' in second position.,preteritum;v2,Last week I bought a new jacket.
+u08-058,8,order,Have you ever been in Tromsø?,Har du noen gang vært i Tromsø?,,Har|du|noen gang|vært|i Tromsø,Har du noen gang vært i Tromsø?,'noen gang' (ever) goes with the present perfect for life experience.,perfect,Have you ever been in Tromsø?
+u08-059,8,order,Next summer we are going to visit Bergen.,Neste sommer skal vi besøke Bergen.,,Neste sommer|skal|vi|besøke|Bergen,Neste sommer skal vi besøke Bergen.,"Use 'skal' + infinitive for a plan, with V2 after 'Neste sommer'.",future;skal;v2,Next summer we are going to visit Bergen.
+u08-060,8,choice,Which is the past tense of 'å komme'?,kom,kom|kommet|kommte,,kom,,preteritum;check,came
+u08-061,8,choice,Which is the past participle of 'å se'?,sett,så|sett|sedd,,sett,"se, så, har sett.",perfect;check,seen
+u08-062,8,listen,Listen. What do you hear?,Hun har ikke spist.,Hun spiste ikke.|Hun skal ikke spise.|Hun har ikke spist.,,Hun har ikke spist.,,perfect;check,She has not eaten.
+u08-063,8,order,Yesterday we went to the cinema.,I går gikk vi på kino.,,I går|gikk|vi|på kino,I går gikk vi på kino.,,preteritum;v2;check,Yesterday we went to the cinema.
+u08-064,8,order,I have not seen the film.,Jeg har ikke sett filmen.,,Jeg|har|ikke|sett|filmen,Jeg har ikke sett filmen.,,perfect;check,I have not seen the film.
+u08-065,8,order,Tomorrow I am going to travel to Bergen.,I morgen skal jeg reise til Bergen.,,I morgen|skal|jeg|reise|til Bergen,I morgen skal jeg reise til Bergen.,,future;v2;check,Tomorrow I am going to travel to Bergen.
+u08-066,8,choice,Which is correct? (It is going to snow.),Det kommer til å snø.,Det kommer til å snø.|Det kommer å snø.|Det kommer til snø.,,Det kommer til å snø.,,future;check,It is going to snow.
+u08-067,8,order,We have lived in Oslo for two years.,Vi har bodd i Oslo i to år.,,Vi|har|bodd|i Oslo|i to år,Vi har bodd i Oslo i to år.,,perfect;check,We have lived in Oslo for two years.

@@ -41,11 +41,27 @@ u10-039,10,card,the big car,den store bilen,,,den store bilen,Definite: den/det/
 u10-040,10,card,the big house,det store huset,,,det store huset,,adjectives;definite,
 u10-041,10,card,the big cars,de store bilene,,,de store bilene,,adjectives;definite;plural,
 u10-042,10,card,the new book,den nye boka,,,den nye boka,,adjectives;definite,
-u10-043,10,choice,Which is correct? (the small house),det lille huset,det lite huset|det små huset|det lille huset,,det lille huset,"In the definite, liten becomes lille.",adjectives;definite;liten;check,the small house
-u10-044,10,choice,Which is correct? (a cheap house),et billig hus,et billig hus|et billigt hus|et billige hus,,et billig hus,,adjectives;ig;check,a cheap house
-u10-045,10,listen,Listen. What do you hear?,Jeg har en ny bil.,Jeg har et nytt hus.|Jeg har en ny bil.|Jeg har nye biler.,,Jeg har en ny bil.,,adjectives;check,I have a new car.
-u10-046,10,order,The big house is old.,Det store huset er gammelt.,,Det|store|huset|er|gammelt,Det store huset er gammelt.,,adjectives;definite;check,The big house is old.
-u10-047,10,order,My new car is red.,Min nye bil er rød.,,Min|nye|bil|er|rød,Min nye bil er rød.,"After a possessive before the noun, the adjective ends in -e and the noun is indefinite.",adjectives;possessive;check,My new car is red.
-u10-048,10,order,She has a small house.,Hun har et lite hus.,,Hun|har|et|lite|hus,Hun har et lite hus.,,adjectives;liten;check,She has a small house.
-u10-049,10,choice,Which is correct? (the small children),de små barna,de lille barna|de små barn|de små barna,,de små barna,,adjectives;definite;liten;check,the small children
-u10-050,10,order,The other cars are expensive.,De andre bilene er dyre.,,De|andre|bilene|er|dyre,De andre bilene er dyre.,,adjectives;annen;check,The other cars are expensive.
+u10-043,10,card,a modern house,et moderne hus,,,et moderne hus,"Adjectives ending in -e (like moderne, spennende, stille) never change.",adjectives;indeclinable,
+u10-044,10,card,cheaper (comparative of 'billig'),billigere,,,billigere,Most adjectives add -ere for the comparative and -est (or -st after -ig) for the superlative.,adjectives;comparison,
+u10-045,10,card,bigger (comparative of 'stor'),større,,,større,Irregular: stor → større → størst.,adjectives;comparison;irregular,
+u10-046,10,card,better (comparative of 'god'),bedre,,,bedre,Irregular: god → bedre → best.,adjectives;comparison;irregular,
+u10-047,10,card,older (comparative of 'gammel'),eldre,,,eldre,Irregular: gammel → eldre → eldst.,adjectives;comparison;irregular,
+u10-048,10,listen,Listen. What do you hear?,Oslo er større enn Bergen.,Oslo er stor som Bergen.|Oslo er større enn Bergen.|Oslo er eldre enn Bergen.,,Oslo er større enn Bergen.,Use 'enn' for 'than' after a comparative.,adjectives;comparison,Oslo is bigger than Bergen.
+u10-049,10,listen,Listen. What do you hear?,Kaffen her er bedre.,Kaffen her er god.|Kaffen her er billigere.|Kaffen her er bedre.,,Kaffen her er bedre.,god → bedre → best.,adjectives;comparison;irregular,The coffee here is better.
+u10-050,10,listen,Listen. What do you hear?,Det er et spennende språk.,Det er et spennende språk.|Det er et vanskelig språk.|Det er et norsk språk.,,Det er et spennende språk.,Adjectives ending in -ende never add -t.,adjectives;indeclinable,It is an exciting language.
+u10-051,10,listen,Listen. Choose the best reply.,Den blå jakka er billigst.,Jeg bor i et gammelt hus.|Den blå jakka er billigst.|Vi har tre små barn.,,Hvilken jakke er billigst?,"'billig' ends in -ig, so its superlative is 'billigst'.",adjectives;comparison,Hvilken jakke er billigst? = Which jacket is cheapest? → Den blå jakka er billigst. = The blue jacket is cheapest.
+u10-052,10,choice,Which is correct? (a modern apartment),ei moderne leilighet,ei modern leilighet|ei moderne leilighet|ei modernt leilighet,,ei moderne leilighet,Adjectives ending in -e never change. 'en moderne leilighet' is also correct.,adjectives;indeclinable,a modern apartment
+u10-053,10,choice,Which is the comparative of 'liten'?,mindre,litenere|småere|mindre,,mindre,Irregular: liten → mindre → minst.,adjectives;comparison;irregular,smaller
+u10-054,10,choice,Which is correct? (This book is more exciting.),Denne boka er mer spennende.,Denne boka er spennendere.|Denne boka er mer spennende.|Denne boka er mest spennende.,,Denne boka er mer spennende.,Long adjectives and those ending in -ende use 'mer' and 'mest'.,adjectives;comparison,This book is more exciting.
+u10-055,10,choice,Which is correct? (the old house),det gamle huset,det gammel huset|det gammelt huset|det gamle huset,,det gamle huset,Definite singular takes -e: gammel → gamle.,adjectives;definite,the old house
+u10-056,10,order,This coffee is warmer than the tea.,Denne kaffen er varmere enn teen.,,Denne kaffen|er|varmere|enn|teen,Denne kaffen er varmere enn teen.,varm → varmere → varmest; use 'enn' for 'than'.,adjectives;comparison,This coffee is warmer than the tea.
+u10-057,10,order,She is older than her brother.,Hun er eldre enn broren sin.,,Hun|er|eldre|enn|broren sin,Hun er eldre enn broren sin.,"gammel → eldre, plus reflexive 'broren sin'.",adjectives;comparison;irregular,She is older than her brother.
+u10-058,10,order,The new shoes are expensive.,De nye skoene er dyre.,,De|nye|skoene|er|dyre,De nye skoene er dyre.,Both the definite adjective ('nye') and the predicative plural ('dyre') end in -e.,adjectives;definite;plural,The new shoes are expensive.
+u10-059,10,choice,Which is correct? (the small house),det lille huset,det lite huset|det små huset|det lille huset,,det lille huset,"In the definite, liten becomes lille.",adjectives;definite;liten;check,the small house
+u10-060,10,choice,Which is correct? (a cheap house),et billig hus,et billig hus|et billigt hus|et billige hus,,et billig hus,,adjectives;ig;check,a cheap house
+u10-061,10,listen,Listen. What do you hear?,Jeg har en ny bil.,Jeg har et nytt hus.|Jeg har en ny bil.|Jeg har nye biler.,,Jeg har en ny bil.,,adjectives;check,I have a new car.
+u10-062,10,order,The big house is old.,Det store huset er gammelt.,,Det|store|huset|er|gammelt,Det store huset er gammelt.,,adjectives;definite;check,The big house is old.
+u10-063,10,order,My new car is red.,Min nye bil er rød.,,Min|nye|bil|er|rød,Min nye bil er rød.,"After a possessive before the noun, the adjective ends in -e and the noun is indefinite.",adjectives;possessive;check,My new car is red.
+u10-064,10,order,She has a small house.,Hun har et lite hus.,,Hun|har|et|lite|hus,Hun har et lite hus.,,adjectives;liten;check,She has a small house.
+u10-065,10,choice,Which is correct? (the small children),de små barna,de lille barna|de små barn|de små barna,,de små barna,,adjectives;definite;liten;check,the small children
+u10-066,10,order,The other cars are expensive.,De andre bilene er dyre.,,De|andre|bilene|er|dyre,De andre bilene er dyre.,,adjectives;annen;check,The other cars are expensive.
