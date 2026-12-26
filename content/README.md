@@ -42,7 +42,7 @@ UTF-8, header row, comma separated, fields with commas or quotes are quoted.
 | `audio_nb` | Norwegian text for text-to-speech. Usually equal to `answer_nb`. Empty when there is nothing to say aloud. Required for `listen`. |
 | `note` | short teaching note, shown after the answer |
 | `tags` | topics separated by `;` |
-| `translation_en` | optional, always the last column. English meaning of the Norwegian answer, shown after the learner answers as "= ...". Filled for `listen`, `choice` and `order` items (units 1 to 12 so far). Leave it empty for `card` items (`prompt_en` is already the English) and for `choice` items whose options are not Norwegian words (numbers, letter lists). For a "choose the best reply" `listen` item write both sides, for example `Hva vil du ha? = What would you like? → Jeg vil gjerne ha en kaffe, takk. = I'd like a coffee, please.` The app shows text that contains `→` as it is, and puts "= " in front of anything else. `tools/validate_content.py` prints a warning, not an error, when a listen, choice or order item in units 1 to 6 with a Norwegian answer has no `translation_en`. |
+| `translation_en` | optional, always the last column. English meaning of the Norwegian answer, shown after the learner answers as "= ...". Filled for `listen`, `choice` and `order` items (units 1 to 13 so far). Leave it empty for `card` items (`prompt_en` is already the English) and for `choice` items whose options are not Norwegian words (numbers, letter lists). For a "choose the best reply" `listen` item write both sides, for example `Hva vil du ha? = What would you like? → Jeg vil gjerne ha en kaffe, takk. = I'd like a coffee, please.` The app shows text that contains `→` as it is, and puts "= " in front of anything else. `tools/validate_content.py` prints a warning, not an error, when a listen, choice or order item in units 1 to 6 with a Norwegian answer has no `translation_en`. |
 
 Types:
 
@@ -57,7 +57,7 @@ Each unit has 40 to 80 items, from easier to harder. The **last 8 items** carry 
 
 `id,unit,skill,question_en,audio_nb,options,answer`
 
-26 items, 2 to 3 per unit for units 1 to 12, easiest first. `options` are separated by `|`, `answer` equals one option exactly, `audio_nb` is empty when there is nothing to play. Unit means the unit the question belongs to: the first unit where a learner gets one wrong is a good place to start.
+26 items, 2 to 3 per unit for units 1 to 12, easiest first. Later units, such as the scenario units after Unit 12, have no placement items. `options` are separated by `|`, `answer` equals one option exactly, `audio_nb` is empty when there is nothing to play. Unit means the unit the question belongs to: the first unit where a learner gets one wrong is a good place to start.
 
 ## Credits
 

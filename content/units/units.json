@@ -122,5 +122,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 13,
+    "slug": "meeting_people",
+    "title_en": "Meeting people",
+    "title_nb": "Å bli kjent",
+    "file": "u13_meeting_people.csv",
+    "goal_en": "Greet someone new and introduce yourself, say where you are from and where you live, ask about the other person, and talk about your family.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]

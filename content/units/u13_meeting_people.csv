@@ -1,0 +1,51 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u13-001,13,card,Nice to meet you.,Hyggelig å treffe deg.,,,Hyggelig å treffe deg.,Also common: Hyggelig å møte deg.,scenario;hilse,
+u13-002,13,card,"Hello, my name is Kari.","Hei, jeg heter Kari.",,,"Hei, jeg heter Kari.",,scenario;hilse,
+u13-003,13,card,What is your name?,Hva heter du?,,,Hva heter du?,Hv is said like v: 'va'.,scenario;hilse,
+u13-004,13,listen,Listen. What do you hear?,Hyggelig å treffe deg.,Hyggelig å treffe deg.|Ha det bra.|God morgen.,,Hyggelig å treffe deg.,,scenario;hilse,Nice to meet you.
+u13-005,13,card,I am new here.,Jeg er ny her.,,,Jeg er ny her.,,scenario;hilse,
+u13-006,13,card,"This is my colleague, Ola.","Dette er kollegaen min, Ola.",,,"Dette er kollegaen min, Ola.",'en kollega' becomes 'kollegaen min': my colleague.,scenario;hilse,
+u13-007,13,listen,Listen. Choose the best reply.,Hyggelig å treffe deg.,Hyggelig å treffe deg.|Jeg bor i Oslo.|Ha det bra.,,"Hei, jeg heter Kari.",The usual answer when someone tells you their name.,scenario;hilse,"Hei, jeg heter Kari. = Hello, my name is Kari. → Hyggelig å treffe deg. = Nice to meet you."
+u13-008,13,card,How are you?,Hvordan går det?,,,Hvordan går det?,Literally 'how goes it'.,scenario;hilse,
+u13-009,13,order,Nice to meet you.,Hyggelig å treffe deg.,,Hyggelig|å|treffe|deg,Hyggelig å treffe deg.,,scenario;hilse,Nice to meet you.
+u13-010,13,card,"Fine, thanks. And you?","Bra, takk. Og du?",,,"Bra, takk. Og du?",'og' is said 'o'; the g is silent.,scenario;hilse,
+u13-011,13,choice,Which is correct? (What is your name?),Hva heter du?,Hva du heter?|Hva heter du?|Hvem heter du?,,Hva heter du?,In a question the verb comes before 'du'. 'Hvem' means 'who'.,scenario;hilse,What is your name?
+u13-012,13,card,Where are you from?,Hvor kommer du fra?,,,Hvor kommer du fra?,Literally 'where come you from'.,scenario;bakgrunn,
+u13-013,13,card,I come from Portugal.,Jeg kommer fra Portugal.,,,Jeg kommer fra Portugal.,,scenario;bakgrunn,
+u13-014,13,card,Where do you live?,Hvor bor du?,,,Hvor bor du?,,scenario;bakgrunn,
+u13-015,13,card,I live in Lisbon.,Jeg bor i Lisboa.,,,Jeg bor i Lisboa.,"Use 'i' before a city or country: i Lisboa, i Norge.",scenario;bakgrunn,
+u13-016,13,listen,Listen. What do you hear?,Jeg bor i Oslo.,Jeg bor i Oslo.|Jeg bor i Bergen.|Jeg kommer fra Oslo.,,Jeg bor i Oslo.,,scenario;bakgrunn,I live in Oslo.
+u13-017,13,card,I am from Brazil.,Jeg er fra Brasil.,,,Jeg er fra Brasil.,,scenario;bakgrunn,
+u13-018,13,order,Where are you from?,Hvor kommer du fra?,,Hvor|kommer|du|fra,Hvor kommer du fra?,,scenario;bakgrunn,Where are you from?
+u13-019,13,listen,Listen. Choose the best reply.,Jeg kommer fra Portugal.,Jeg kommer fra Portugal.|Jeg heter Anna.|Jeg har fire barn.,,Hvor kommer du fra?,,scenario;bakgrunn,Hvor kommer du fra? = Where are you from? → Jeg kommer fra Portugal. = I come from Portugal.
+u13-020,13,card,Are you from Norway?,Er du fra Norge?,,,Er du fra Norge?,A yes/no question starts with the verb.,scenario;bakgrunn,
+u13-021,13,card,I have lived in Norway for two years.,Jeg har bodd i Norge i to år.,,,Jeg har bodd i Norge i to år.,For how long: 'i to år' (for two years).,scenario;bakgrunn,
+u13-022,13,card,I live in Norway now.,Jeg bor i Norge nå.,,,Jeg bor i Norge nå.,,scenario;bakgrunn,
+u13-023,13,card,What do you do for work?,Hva jobber du med?,,,Hva jobber du med?,Literally 'what work you with'.,scenario;sporre,
+u13-024,13,card,I am a teacher.,Jeg er lærer.,,,Jeg er lærer.,"No 'en' before a job: Jeg er lærer, Jeg er lege.",scenario;sporre,
+u13-025,13,card,Do you speak English?,Snakker du engelsk?,,,Snakker du engelsk?,,scenario;sporre,
+u13-026,13,card,I speak a little Norwegian.,Jeg snakker litt norsk.,,,Jeg snakker litt norsk.,,scenario;sporre,
+u13-027,13,listen,Listen. What do you hear?,Snakker du norsk?,Snakker du norsk?|Snakker du engelsk?|Bor du i Norge?,,Snakker du norsk?,,scenario;sporre,Do you speak Norwegian?
+u13-028,13,order,Do you speak Norwegian?,Snakker du norsk?,,Snakker|du|norsk,Snakker du norsk?,,scenario;sporre,Do you speak Norwegian?
+u13-029,13,card,How old are you?,Hvor gammel er du?,,,Hvor gammel er du?,"In Norway this is a normal, friendly question.",scenario;sporre,
+u13-030,13,card,I am thirty years old.,Jeg er tretti år.,,,Jeg er tretti år.,'tredve' is also common.,scenario;sporre,
+u13-031,13,card,What languages do you speak?,Hvilke språk snakker du?,,,Hvilke språk snakker du?,"'språk' is plural here, so 'hvilke'.",scenario;sporre,
+u13-032,13,listen,Listen. Choose the best reply.,Jeg snakker litt norsk.,Jeg snakker litt norsk.|Jeg bor i Bergen.|Jeg har to sønner.,,Snakker du norsk?,,scenario;sporre,Snakker du norsk? = Do you speak Norwegian? → Jeg snakker litt norsk. = I speak a little Norwegian.
+u13-033,13,card,Do you have children?,Har du barn?,,,Har du barn?,'barn' is the same in singular and plural.,scenario;familie,
+u13-034,13,card,I have four children.,Jeg har fire barn.,,,Jeg har fire barn.,,scenario;familie,
+u13-035,13,card,Do you have siblings?,Har du søsken?,,,Har du søsken?,'søsken' means brothers and sisters.,scenario;familie,
+u13-036,13,card,I have a brother and a sister.,Jeg har en bror og en søster.,,,Jeg har en bror og en søster.,,scenario;familie,
+u13-037,13,card,This is my family.,Dette er familien min.,,,Dette er familien min.,'en familie' becomes 'familien min': my family.,scenario;familie,
+u13-038,13,listen,Listen. What do you hear?,Jeg har fire barn.,Jeg har fire barn.|Jeg har to barn.|Jeg har fire søsken.,,Jeg har fire barn.,,scenario;familie,I have four children.
+u13-039,13,card,Are you married?,Er du gift?,,,Er du gift?,'gift' means married. A false friend: it is not a present.,scenario;familie,
+u13-040,13,card,I have two sons.,Jeg har to sønner.,,,Jeg har to sønner.,"en sønn, sønnen, sønner, sønnene.",scenario;familie,
+u13-041,13,order,I have four children.,Jeg har fire barn.,,Jeg|har|fire|barn,Jeg har fire barn.,,scenario;familie,I have four children.
+u13-042,13,card,My daughter lives in Oslo.,Datteren min bor i Oslo.,,,Datteren min bor i Oslo.,"ei datter, datteren: the daughter.",scenario;familie,
+u13-043,13,choice,Which is correct? (Nice to meet you.),Hyggelig å treffe deg.,Hyggelig treffe deg.|Hyggelig å treffe deg.|Hyggelig å treffer deg.,,Hyggelig å treffe deg.,After 'å' use the infinitive: treffe.,scenario;hilse;check,Nice to meet you.
+u13-044,13,listen,Listen. Choose the best reply.,Hyggelig å treffe deg.,Hyggelig å treffe deg.|Jeg har feber.|Toget er forsinket.,,"Hei, jeg heter Ola.",,scenario;hilse;check,"Hei, jeg heter Ola. = Hello, my name is Ola. → Hyggelig å treffe deg. = Nice to meet you."
+u13-045,13,listen,Listen. Choose the best reply.,Jeg bor i Lisboa.,Jeg er lærer.|Jeg bor i Lisboa.|Jeg har en bror.,,Hvor bor du?,,scenario;bakgrunn;check,Hvor bor du? = Where do you live? → Jeg bor i Lisboa. = I live in Lisbon.
+u13-046,13,order,Where do you live?,Hvor bor du?,,Hvor|bor|du,Hvor bor du?,,scenario;bakgrunn;check,Where do you live?
+u13-047,13,order,I come from Portugal.,Jeg kommer fra Portugal.,,Jeg|kommer|fra|Portugal,Jeg kommer fra Portugal.,,scenario;bakgrunn;check,I come from Portugal.
+u13-048,13,order,Do you have siblings?,Har du søsken?,,Har|du|søsken,Har du søsken?,,scenario;familie;check,Do you have siblings?
+u13-049,13,choice,Which is correct? (Do you speak English?),Snakker du engelsk?,Du snakker engelsk?|Snakker engelsk du?|Snakker du engelsk?,,Snakker du engelsk?,A yes/no question starts with the verb.,scenario;sporre;check,Do you speak English?
+u13-050,13,order,I have a brother and a sister.,Jeg har en bror og en søster.,,Jeg|har|en bror|og|en søster,Jeg har en bror og en søster.,,scenario;familie;check,I have a brother and a sister.

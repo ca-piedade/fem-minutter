@@ -152,6 +152,7 @@
   }
 
   let state = loadState();
+  if (unlockUnitsAfterPassedChecks()) saveState();
   if (["en-no", "no-en", "mixed"].indexOf(state.settings.direction) === -1) {
     state.settings.direction = "en-no";
   }
@@ -283,6 +284,25 @@
       state.unlockedUnits.push(unitNum);
       state.unlockedUnits.sort((a, b) => a - b);
     }
+  }
+
+  // A unit whose check was passed unlocks the next unit. Doing this on load (and
+  // after loading a copy) also opens a unit that was added to the app after the
+  // learner had already passed the check before it.
+  function unlockUnitsAfterPassedChecks() {
+    const units = DATA.units || [];
+    let changed = false;
+    for (const u of units) {
+      const best = state.bestChecks ? state.bestChecks[u.unit] : null;
+      if (best && best.passed) {
+        const next = units.find((x) => x.unit === u.unit + 1);
+        if (next && !state.unlockedUnits.includes(next.unit)) {
+          unlockUnit(next.unit);
+          changed = true;
+        }
+      }
+    }
+    return changed;
   }
 
   function isUnitUnlocked(unitNum) {
@@ -644,7 +664,7 @@
                   '<td>' + escapeHtml(p.display_name) + (p.is_me ? ' (you)' : '') + '</td>' +
                   '<td>' + Number(p.weekly_xp || 0) + ' XP</td>' +
                   '<td>' + Number(p.streak || 0) + 'd</td>' +
-                  '<td>' + Number(p.units_completed || 0) + '/12</td>' +
+                  '<td>' + Number(p.units_completed || 0) + '/' + ((DATA.units && DATA.units.length) || 0) + '</td>' +
                 '</tr>'
               ).join('') +
             '</tbody>' +
@@ -1210,6 +1230,7 @@
           group: parsed.group && typeof parsed.group === "object" && parsed.group.playerId && parsed.group.secret && parsed.group.inviteCode ? parsed.group : null,
           pendingSyncDays: Array.isArray(parsed.pendingSyncDays) ? parsed.pendingSyncDays.filter(isDateKey) : []
         };
+        unlockUnitsAfterPassedChecks();
         saveState();
         input.value = "";
         showToast("Copy loaded!");

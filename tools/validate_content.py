@@ -20,7 +20,7 @@ PLACEMENT_HEADER = ["id", "unit", "skill", "question_en", "audio_nb", "options",
 UNIT_KEYS = ["unit", "slug", "title_en", "title_nb", "file", "goal_en", "side_decks"]
 TYPES = {"card", "listen", "choice", "order"}
 MIN_ITEMS, MAX_ITEMS, CHECK_ITEMS = 40, 80, 8
-EXPECTED_UNITS = 12  # units 1-12: A1 core (1-6), A2 (7-11), everyday scenarios (12)
+MIN_UNITS = 1  # any number of units is allowed; they must be numbered 1, 2, 3 ... without gaps
 MIN_PLACEMENT, MAX_PLACEMENT = 24, 36  # 2 to 3 per unit
 TRANSLATION_UNITS = 6  # units 1 to 6 should have translation_en on listen, choice and order items
 
@@ -121,8 +121,8 @@ def main():
         errors.append("units.json: unit numbers must be unique and ascending")
     if unit_numbers != list(range(1, len(unit_numbers) + 1)):
         errors.append("units.json: units must be numbered 1, 2, 3 ... without gaps")
-    if len(unit_numbers) != EXPECTED_UNITS:
-        errors.append(f"units.json: {len(unit_numbers)} units, expected {EXPECTED_UNITS}")
+    if len(unit_numbers) < MIN_UNITS:
+        errors.append(f"units.json: {len(unit_numbers)} units, expected at least {MIN_UNITS}")
 
     pp = root / "content" / "placement.csv"
     if not pp.exists():
@@ -149,9 +149,17 @@ def main():
                 errors.append(f"placement.csv: {r['id']} unit {u} breaks the ascending order")
             last_unit = u
             per_unit[u] = per_unit.get(u, 0) + 1
+        # Placement covers the units from Unit 1 up to the highest unit it asks about
+        # (2-3 items each). Later units, such as the scenario units after Unit 12,
+        # need no placement items.
+        for u in per_unit:
+            if u not in unit_numbers:
+                errors.append(f"placement.csv: unit {u} is not in units.json")
+        last_placed = max(per_unit) if per_unit else 0
         for n in unit_numbers:
-            if not (2 <= per_unit.get(n, 0) <= 3):
-                errors.append(f"placement.csv: unit {n} has {per_unit.get(n, 0)} items, expected 2-3")
+            c = per_unit.get(n, 0)
+            if n <= last_placed and not (2 <= c <= 3):
+                errors.append(f"placement.csv: unit {n} has {c} items, expected 2-3")
         print(f"placement.csv: {len(rows)} items {per_unit}")
     print(f"Total unit items: {total}")
     if warnings:

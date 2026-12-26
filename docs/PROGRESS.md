@@ -1,12 +1,12 @@
 # Progress
 
-Last updated: 25 December 2026 (Lisbon time). Deepened Units 7, 8 and 10 with 50 new practice items (total 915 items across units, placement and side decks).
+Last updated: 26 December 2026 (Lisbon time). Added Unit 13, Meeting people (50 items; total 965 items across units, placement and side decks).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
 ## Path: "Start from zero"
 
-Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises everything in everyday situations.
+Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises everything in everyday situations. From Unit 13 on, each unit focuses on one everyday scenario.
 
 - [x] 1. Sounds & greetings (50 items)
 - [x] 2. Numbers & basic words (50 items)
@@ -20,7 +20,15 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] 10. Adjective agreement (66 items)
 - [x] 11. Linked sentences (65 items)
 - [x] 12. Everyday scenarios: café, shop, transport, small talk at work, phone, doctor (50 items)
+- [x] 13. Meeting people: greeting someone new, where you are from and live, asking about the other person, family (50 items)
 - [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
+
+## Scenario units (26 Dec 2026)
+
+- [x] Added Unit 13, Meeting people (50 items: 42 practice + 8 check; 30 cards, 9 listen incl. 4 reply drills, 3 choice, 8 order). Sub-scenarios: greeting someone new and introducing yourself (13), where you are from and where you live (14), asking about the other person (11), family (12). Passing the Unit 12 check (6/8) unlocks it.
+- [x] Made the app and validators work for any number of units: the friends leaderboard shows units completed out of the real unit count (was /12), and `tools/validate_content.py` no longer expects exactly 12 units and no longer requires placement items for units after the last one the placement test covers.
+- [x] Learners who had already passed the Unit 12 check before Unit 13 was added get Unit 13 unlocked when the app loads (also after loading a saved copy).
+- [x] Rebuilt `app/fem-minutter.html` and `app/version.json`; both validators pass and headless Chrome shows 0 console errors.
 
 ## Side decks
 
@@ -83,7 +91,7 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 ## Backlog / feedback
 
 - (No open user-reported issues as of 25 December 2026.)
-- Next candidates: add more everyday scenarios to Unit 12 (currently 50 items) and deepen Units 1 and 2 (50 items each).
+- Next candidates: more scenario units after Unit 13 (restaurant and food; work, hobbies, routine and plans) and deepen Units 1 and 2 (50 items each).
 
 ## Running card totals
 
@@ -91,9 +99,10 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 |---|---|
 | Units 1 to 6 | 358 |
 | Units 7 to 12 | 381 |
+| Unit 13 | 50 |
 | Placement | 26 |
 | Side decks | 150 |
-| **Total** | **915** |
+| **Total** | **965** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 
