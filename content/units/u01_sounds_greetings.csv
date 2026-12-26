@@ -41,11 +41,36 @@ u01-039,1,card,what (hv is just v),hva,,,hva,The h is silent: 'va'.,sounds;silen
 u01-040,1,card,home (hj is just j),hjem,,,hjem,The h is silent: 'yem'.,sounds;silent-letters,
 u01-041,1,card,roof (long vowel: one k),tak,,,tak,One consonant after the vowel means the vowel is long.,sounds;long-short,
 u01-042,1,card,thanks (short vowel: two k's),takk,,,takk,Two consonants after the vowel mean the vowel is short.,sounds;long-short,
-u01-043,1,choice,Which three letters come after Z in the Norwegian alphabet?,"æ, ø, å","æ, ø, å|ä, ö, å|é, è, ç",,,The Norwegian alphabet has 29 letters.,sounds;alphabet;check,
-u01-044,1,listen,Listen. What do you hear?,God kveld,God natt|God kveld|God morgen,,God kveld,,greetings;check,Good evening
-u01-045,1,listen,Listen. Choose the best reply.,Jeg heter Anna.,"Jeg kommer fra Portugal.|Bra, takk.|Jeg heter Anna.",,Hva heter du?,,greetings;check,Hva heter du? = What is your name? → Jeg heter Anna. = My name is Anna.
-u01-046,1,listen,Listen. Choose the best reply.,"Bra, takk.","Bra, takk.|Ha det bra.|Vi ses.",,Hvordan går det?,,greetings;check,"Hvordan går det? = How are you? → Bra, takk. = Fine, thanks."
-u01-047,1,choice,Which word starts with the 'sh' sound?,ski,kjole|ski|kino,,,Sk before i is said 'sh'. Kino and kjole start with the kj sound.,sounds;sj;check,ski
-u01-048,1,choice,Which word means 'what' and is said 'va'?,hva,hvem|hvor|hva,,hva,,silent-letters;check,what
-u01-049,1,order,My name is Anna.,Jeg heter Anna.,,Jeg|heter|Anna,Jeg heter Anna.,,greetings;check,My name is Anna.
-u01-050,1,order,Nice to meet you.,Hyggelig å møte deg.,,Hyggelig|å|møte|deg,Hyggelig å møte deg.,,greetings;check,Nice to meet you.
+u01-043,1,card,Good day / Hello (polite),God dag,,,God dag,Final d in 'god' and final g in 'dag' are often soft or silent in speech.,greetings;silent-letters,
+u01-044,1,card,Good afternoon,God ettermiddag,,,God ettermiddag,Ettermiddag = after midday (afternoon).,greetings,
+u01-045,1,card,Thanks anyway,Takk likevel,,,Takk likevel,Likevel = anyway / all the same.,greetings,
+u01-046,1,card,No problem / Don't mention it,Ingen årsak,,,Ingen årsak,Literally 'no cause'. A polite reply to 'Takk'.,greetings;å,
+u01-047,1,card,See you tomorrow!,Vi ses i morgen!,,,Vi ses i morgen!,Literally 'we see each other tomorrow'.,greetings,
+u01-048,1,card,I am sorry.,Beklager.,,,Beklager.,Used for apologies. 'Unnskyld' is also used to get someone's attention.,greetings,
+u01-049,1,card,Have a nice day!,Ha en fin dag!,,,Ha en fin dag!,Very common parting phrase in shops and with friends.,greetings,
+u01-050,1,card,chicken (k before y = kj),kylling,,,kylling,K before y sounds like kj (like 'ch' in German 'ich').,sounds;kj,
+u01-051,1,card,shirt (skj = 'sh'),skjorte,,,skjorte,"Skj is pronounced like English 'sh', just like sj and sk before i/y.",sounds;sj,
+u01-052,1,card,sea (sj + ø sound),sjø,,,sjø,"Sj is 'sh', and ø is rounded: 'shø'.",sounds;sj;ø,
+u01-053,1,listen,Listen. What do you hear?,Tusen takk,Vær så god|Tusen takk|God kveld,,Tusen takk,Literally 'a thousand thanks'.,greetings,Thank you very much
+u01-054,1,listen,Listen. What do you hear?,Unnskyld,Velkommen|Beklager|Unnskyld,,Unnskyld,Used for 'excuse me' or 'sorry'.,greetings,Sorry / Excuse me
+u01-055,1,listen,Listen. What do you hear?,bær,bær|år|øl,,bær,"Æ is an open 'a' sound, å is like 'o' in 'more', and ø is rounded.",sounds;æ,berry
+u01-056,1,listen,Listen. What do you hear?,tak,takk|tak|takk likevel,,tak,Single k = long vowel (tak = roof); double k = short vowel (takk = thanks).,sounds;long-short,roof
+u01-057,1,listen,Listen. Choose the best reply.,Tusen takk!,God natt!|Tusen takk!|Unnskyld.,,Vær så god!,"When someone hands you something and says 'Vær så god!', reply with 'Takk!' or 'Tusen takk!'.",greetings,Vær så god! = Here you are! → Tusen takk! = Thank you very much!
+u01-058,1,listen,Listen. Choose the best reply.,Ha en fin dag!,Ha en fin dag!|Velkommen!|Jeg heter Anna.,,Ha det bra!,A friendly farewell reply to 'Ha det bra!'.,greetings,Ha det bra! = Goodbye! → Ha en fin dag! = Have a nice day!
+u01-059,1,choice,Someone says 'Tusen takk!'. What is a natural reply?,Vær så god,Unnskyld|Vær så god|God natt,,Vær så god,'Vær så god' means both 'here you are' and 'you're welcome'.,greetings,You're welcome
+u01-060,1,choice,Which word has a silent h at the start?,hjem,hei|hjem|heter,,hjem,"In Norwegian, h is silent before j (hjem) and v (hva).",sounds;silent-letters,home
+u01-061,1,choice,Which word has a LONG vowel?,tak,takk|natt|tak,,tak,"One consonant after the vowel (tak) = long vowel; two consonants (takk, natt) = short vowel.",sounds;long-short,roof
+u01-062,1,choice,Which word starts with the 'sh' sound?,skjorte,kjole|skjorte|kylling,,skjorte,"Skj, sj, and sk before i/y are pronounced 'sh'. Kj and k before y are the kj sound.",sounds;sj,shirt
+u01-063,1,choice,How do you say 'Good morning' when greeting someone early in the day?,God morgen,God kveld|God natt|God morgen,,God morgen,"God morgen (morning), God dag (day), God kveld (evening), God natt (night).",greetings,Good morning
+u01-064,1,order,What is your name?,Hva heter du?,,Hva|heter|du,Hva heter du?,"Question word (Hva) comes first, then the verb (heter), then the subject (du).",greetings,What is your name?
+u01-065,1,order,How are you?,Hvordan går det?,,Hvordan|går|det,Hvordan går det?,Literally 'how goes it?'.,greetings,How are you?
+u01-066,1,order,Have a nice day!,Ha en fin dag!,,Ha|en|fin|dag,Ha en fin dag!,Imperative 'Ha' (have) + en fin dag (a nice day).,greetings,Have a nice day!
+u01-067,1,order,See you tomorrow!,Vi ses i morgen!,,Vi|ses|i morgen,Vi ses i morgen!,Keep 'i morgen' (tomorrow) together at the end.,greetings,See you tomorrow!
+u01-068,1,choice,Which three letters come after Z in the Norwegian alphabet?,"æ, ø, å","æ, ø, å|ä, ö, å|é, è, ç",,,The Norwegian alphabet has 29 letters.,sounds;alphabet;check,
+u01-069,1,listen,Listen. What do you hear?,God kveld,God natt|God kveld|God morgen,,God kveld,,greetings;check,Good evening
+u01-070,1,listen,Listen. Choose the best reply.,Jeg heter Anna.,"Jeg kommer fra Portugal.|Bra, takk.|Jeg heter Anna.",,Hva heter du?,,greetings;check,Hva heter du? = What is your name? → Jeg heter Anna. = My name is Anna.
+u01-071,1,listen,Listen. Choose the best reply.,"Bra, takk.","Bra, takk.|Ha det bra.|Vi ses.",,Hvordan går det?,,greetings;check,"Hvordan går det? = How are you? → Bra, takk. = Fine, thanks."
+u01-072,1,choice,Which word starts with the 'sh' sound?,ski,kjole|ski|kino,,,Sk before i is said 'sh'. Kino and kjole start with the kj sound.,sounds;sj;check,ski
+u01-073,1,choice,Which word means 'what' and is said 'va'?,hva,hvem|hvor|hva,,hva,,silent-letters;check,what
+u01-074,1,order,My name is Anna.,Jeg heter Anna.,,Jeg|heter|Anna,Jeg heter Anna.,,greetings;check,My name is Anna.
+u01-075,1,order,Nice to meet you.,Hyggelig å møte deg.,,Hyggelig|å|møte|deg,Hyggelig å møte deg.,,greetings;check,Nice to meet you.

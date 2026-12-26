@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 26 December 2026 (Lisbon time). Added a Vocabulary button to each unlocked unit on the Path.
+Last updated: 26 December 2026 (Lisbon time). Deepened Units 1 and 2 (+25 items each, 50 new items total).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -8,8 +8,8 @@ App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
 Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises everything in everyday situations. From Unit 13 on, each unit focuses on one everyday scenario.
 
-- [x] 1. Sounds & greetings (50 items)
-- [x] 2. Numbers & basic words (50 items)
+- [x] 1. Sounds & greetings (75 items)
+- [x] 2. Numbers & basic words (75 items)
 - [x] 3. Gender: en, ei, et (64 items)
 - [x] 4. Present tense (64 items)
 - [x] 5. Word order, V2 (64 items)
@@ -126,13 +126,13 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 ## Backlog / feedback
 
 - (No open user-reported issues as of 25 December 2026.)
-- Next candidates: deepen Units 1 and 2 (50 items each).
+- Next candidates: deepen Unit 12 (50 items) or Units 13–21 (50 items each).
 
 ## Running card totals
 
 | Part | Items |
 |---|---|
-| Units 1 to 6 | 358 |
+| Units 1 to 6 | 408 |
 | Units 7 to 12 | 381 |
 | Unit 13 | 50 |
 | Unit 14 | 50 |
@@ -144,8 +144,8 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 | Unit 20 | 50 |
 | Unit 21 | 50 |
 | Placement | 26 |
-| Side decks | 256 |
-| **Total** | **1471** |
+| Side decks | 326 |
+| **Total** | **1591** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 

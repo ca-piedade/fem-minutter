@@ -41,11 +41,36 @@ u02-039,2,card,Saturday,lørdag,,,lørdag,,days,
 u02-040,2,card,Sunday,søndag,,,søndag,,days,
 u02-041,2,card,"Two coffees, please.","To kaffe, takk.",,,"To kaffe, takk.",,numbers;café,
 u02-042,2,card,It is three o'clock.,Klokka er tre.,,,Klokka er tre.,,numbers;time,
-u02-043,2,listen,Listen. What do you hear?,sju,sju|ni|ti,,sju,,numbers;check,seven
-u02-044,2,listen,Listen. What do you hear?,femten,fjorten|femten|femti,,femten,,numbers;check,fifteen
-u02-045,2,listen,Listen. What do you hear?,tretti,tretten|tre|tretti,,tretti,,numbers;check,thirty
-u02-046,2,choice,Which number is 'åtte'?,8,8|7|9,,,,numbers;check,
-u02-047,2,choice,Which word means 'but'?,men,eller|men|og,,men,,basic-words;check,but
-u02-048,2,choice,Which means 'tomorrow'?,i morgen,i går|i dag|i morgen,,i morgen,,time;check,tomorrow
-u02-049,2,order,It is three o'clock.,Klokka er tre.,,Klokka|er|tre,Klokka er tre.,,numbers;check,It is three o'clock.
-u02-050,2,order,Today is Monday.,I dag er det mandag.,,I dag|er|det|mandag,I dag er det mandag.,,time;check,Today is Monday.
+u02-043,2,card,14,fjorten,,,fjorten,Notice the r blends with t in Eastern Norwegian.,numbers,
+u02-044,2,card,16,seksten,,,seksten,Pronounced 'sei-sten' in everyday speech.,numbers,
+u02-045,2,card,18,atten,,,atten,"Short a, double t. Compare with åtte (8).",numbers,
+u02-046,2,card,1000,tusen,,,tusen,You already know this from 'Tusen takk' (a thousand thanks).,numbers,
+u02-047,2,card,Tuesday,tirsdag,,,tirsdag,Days of the week are not capitalised in Norwegian.,days,
+u02-048,2,card,Wednesday,onsdag,,,onsdag,"Named after Odin, just like English Wednesday.",days,
+u02-049,2,card,Thursday,torsdag,,,torsdag,Named after Thor (Tor).,days,
+u02-050,2,card,Friday,fredag,,,fredag,Days are lowercase unless they start a sentence.,days,
+u02-051,2,card,now,nå,,,nå,"Å sound, like the 'o' in 'more'.",basic-words;time,
+u02-052,2,card,also / too,også,,,også,Very frequent word; the g is soft or silent in fast speech.,basic-words,
+u02-053,2,listen,Listen. What do you hear?,fjorten,fire|fjorten|førti,,fjorten,"fire (4), fjorten (14), førti (40).",numbers,fourteen
+u02-054,2,listen,Listen. What do you hear?,elleve,elleve|tolv|tretten,,elleve,elleve = 11.,numbers,eleven
+u02-055,2,listen,Listen. What do you hear?,tjue,ti|tolv|tjue,,tjue,tjue = 20 (starts with the kj sound).,numbers,twenty
+u02-056,2,listen,Listen. What do you hear?,onsdag,mandag|onsdag|torsdag,,onsdag,"mandag (Monday), onsdag (Wednesday), torsdag (Thursday).",days,Wednesday
+u02-057,2,listen,Listen. What do you hear?,i går,i dag|i morgen|i går,,i går,"i går (yesterday), i dag (today), i morgen (tomorrow).",basic-words;time,yesterday
+u02-058,2,listen,Listen. What do you hear?,Klokka er fem.,Klokka er tre.|Klokka er fem.|Klokka er ti.,,Klokka er fem.,Klokka er + number = It is [number] o'clock.,numbers;time,It is five o'clock.
+u02-059,2,choice,Which number is 'seksten'?,16,6|16|60,,seksten,"seks (6), seksten (16), seksti (60).",numbers,
+u02-060,2,choice,Which day comes right after 'onsdag'?,torsdag,tirsdag|torsdag|fredag,,torsdag,"mandag, tirsdag, onsdag, torsdag, fredag, lørdag, søndag.",days,Thursday
+u02-061,2,choice,Which word means 'or'?,eller,og|men|eller,,eller,"og = and, men = but, eller = or.",basic-words,or
+u02-062,2,choice,Which word is the opposite of 'stor' (big)?,liten,mye|liten|ikke,,liten,"stor = big, liten = small.",basic-words,small
+u02-063,2,choice,Which word means 'here'?,her,der|nå|her,,her,"her = here, der = there, nå = now.",basic-words,here
+u02-064,2,order,It is ten o'clock.,Klokka er ti.,,Klokka|er|ti,Klokka er ti.,Klokka er + number = It is [number] o'clock.,numbers;time,It is ten o'clock.
+u02-065,2,order,Tomorrow is Friday.,I morgen er det fredag.,,I morgen|er|det|fredag,I morgen er det fredag.,"Because 'I morgen' is first, the verb 'er' stays in second position (V2).",days;time,Tomorrow is Friday.
+u02-066,2,order,Coffee or tea?,Kaffe eller te?,,Kaffe|eller|te,Kaffe eller te?,eller = or.,basic-words;café,Coffee or tea?
+u02-067,2,order,"Three teas, please.","Tre te, takk.",,Tre|te|takk,"Tre te, takk.","A polite, natural way to order in a café.",numbers;café,"Three teas, please."
+u02-068,2,listen,Listen. What do you hear?,sju,sju|ni|ti,,sju,,numbers;check,seven
+u02-069,2,listen,Listen. What do you hear?,femten,fjorten|femten|femti,,femten,,numbers;check,fifteen
+u02-070,2,listen,Listen. What do you hear?,tretti,tretten|tre|tretti,,tretti,,numbers;check,thirty
+u02-071,2,choice,Which number is 'åtte'?,8,8|7|9,,,,numbers;check,
+u02-072,2,choice,Which word means 'but'?,men,eller|men|og,,men,,basic-words;check,but
+u02-073,2,choice,Which means 'tomorrow'?,i morgen,i går|i dag|i morgen,,i morgen,,time;check,tomorrow
+u02-074,2,order,It is three o'clock.,Klokka er tre.,,Klokka|er|tre,Klokka er tre.,,numbers;check,It is three o'clock.
+u02-075,2,order,Today is Monday.,I dag er det mandag.,,I dag|er|det|mandag,I dag er det mandag.,,time;check,Today is Monday.
