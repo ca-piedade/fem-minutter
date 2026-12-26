@@ -590,7 +590,7 @@
       '<div class="card friends-home" id="home-friends-card">' +
         '<div>' +
           '<h3 style="margin:0;">Play with friends</h3>' +
-          '<p>Join or create a private group for a weekly leaderboard. Optional — works 100% offline without one.</p>' +
+          '<p>Join or create a private group to compare weekly scores with friends. This is optional: the app works fine without a group, even offline.</p>' +
         '</div>' +
         '<button type="button" class="btn btn-secondary btn-sm" id="btn-home-friends">Join or create group</button>' +
       '</div>'
