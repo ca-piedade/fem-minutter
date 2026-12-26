@@ -1503,7 +1503,8 @@
       numbers = ' · <strong>1–3</strong> grade (Again / Good / Easy)';
     }
     if (item.type === "choice" || item.type === "listen" || item.type === "pitch") {
-      numbers = ' · <strong>1–4</strong> pick an answer';
+      const nOpts = (item.options && item.options.length) ? Math.min(item.options.length, 4) : 4;
+      numbers = ' · <strong>1–' + nOpts + '</strong> pick an answer';
       if (item.type === "listen") numbers += ' or grade';
     }
     return '<div class="kbd-hint">Keyboard shortcuts: <strong>R</strong> replay audio' + numbers + ' · <strong>Enter</strong> ' + ((item.type === "card" || item.type === "listen") ? 'reveal, then Good' : 'reveal or next') + '</div>';
