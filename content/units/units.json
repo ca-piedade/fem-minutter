@@ -166,5 +166,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 17,
+    "slug": "pets",
+    "title_en": "Pets",
+    "title_nb": "Kjæledyr",
+    "file": "u17_pets.csv",
+    "goal_en": "Say whether you have a pet and describe it, talk about food and care, walks and leashes, visits to the vet, and talk about your pet with others, including pet-sitting.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]
