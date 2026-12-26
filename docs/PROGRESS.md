@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 26 December 2026 (Lisbon time). Added Unit 21, Emergencies & pharmacy (50 items; total 1471 items across units, placement and side decks).
+Last updated: 26 December 2026 (Lisbon time). Added a Vocabulary button to each unlocked unit on the Path.
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -78,6 +78,7 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 - [x] App: single offline HTML file, `app/fem-minutter.html` (built with `tools/build_app.py`)
 - [x] Hosting on GitHub Pages (root `index.html` redirects to the app)
+- [x] Vocabulary button on each unlocked unit (Path), next to Practice: lists the unit's new Norwegian words and phrases with English and notes, each with a ▶ audio button. Built from the unit's own items, duplicates removed; opening it does not change progress. Closes with ✕, Esc or a click outside.
 
 ## Nouns, past & future, and adjectives deepening (25 Dec 2026)
 

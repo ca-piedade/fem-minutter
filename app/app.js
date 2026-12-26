@@ -422,6 +422,7 @@
   }
 
   function setView(view) {
+    closeVocabModal();
     stopTimer();
     if ("speechSynthesis" in window) {
       try { window.speechSynthesis.cancel(); } catch (e) {}
@@ -1048,6 +1049,7 @@
             '<div class="btn-row">' +
               (unlocked
                 ? '<button type="button" class="btn btn-primary btn-sm" data-practice-unit="' + u.unit + '">Practice (5 min)</button>' +
+                  '<button type="button" class="btn btn-secondary btn-sm" data-vocab-unit="' + u.unit + '">Vocabulary</button>' +
                   (checkItems.length ? '<button type="button" class="btn btn-secondary btn-sm" data-check-unit="' + u.unit + '">Quick check</button>' : '')
                 : '<button type="button" class="btn btn-secondary btn-sm" disabled>Pass Unit ' + (u.unit - 1) + ' check to unlock</button>') +
             '</div>' +
@@ -1065,6 +1067,9 @@
     });
     root.querySelectorAll("[data-check-unit]").forEach((btn) => {
       btn.addEventListener("click", () => startUnitSession(Number(btn.getAttribute("data-check-unit")), "check"));
+    });
+    root.querySelectorAll("[data-vocab-unit]").forEach((btn) => {
+      btn.addEventListener("click", () => openVocabModal(Number(btn.getAttribute("data-vocab-unit")), btn));
     });
   }
 
@@ -2342,8 +2347,243 @@
     document.getElementById("btn-pl-path").addEventListener("click", () => setView("path"));
   }
 
+  // ---------- Unit vocabulary ----------
+  // Builds a read-only word/phrase list for a unit from its own items. Never touches progress.
+  let vocabModalEl = null;
+  let vocabReturnFocus = null;
+
+  function vocabKey(text) {
+    return normalizeText(text).replace(/[…]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  function vocabCleanEnglish(en) {
+    return String(en || "")
+      .replace(/\s*\((?:[^)]*=[^)]*)\)\s*$/, "")
+      // Drop pronunciation hints such as "year (practise the å sound)" or "ski (sk before i is also 'sj')".
+      .replace(/\s*\([^)]*(?:sound|practise|practice|before i|vowel|hv is|hj is)[^)]*\)/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function vocabParseDialogue(translation) {
+    const t = String(translation || "");
+    if (t.indexOf("→") < 0) return null;
+    const out = [];
+    for (const part of t.split("→")) {
+      const i = part.indexOf(" = ");
+      if (i < 0) return null;
+      const nb = part.slice(0, i).trim();
+      const en = part.slice(i + 3).trim();
+      if (!nb || !en) return null;
+      out.push({ nb: nb, en: en });
+    }
+    return out.length ? out : null;
+  }
+
+  function vocabClozeSentence(prompt, answer) {
+    const p = String(prompt || "");
+    if (p.indexOf("___") < 0 || !answer) return "";
+    let sent = "";
+    const quoted = p.match(/'([^']*___[^']*)'/);
+    if (quoted) {
+      sent = quoted[1];
+    } else {
+      const complete = p.match(/Complete:\s*(.+?)\s*$/i);
+      if (complete) sent = complete[1].replace(/\s*\([^)]*\)\s*$/, "");
+    }
+    if (!sent || sent.indexOf("___") < 0) return "";
+    return sent.replace(/_{2,}/g, answer).replace(/\s+/g, " ").trim();
+  }
+
+  function vocabQuotedSentence(prompt, answer) {
+    const ans = vocabKey(answer);
+    if (!ans) return "";
+    // "Which is the plural of 'et språk'?" quotes the base form, not a sentence to reuse.
+    if (/\b(plural|definite|past tense|past participle|comparative|superlative)\b/i.test(String(prompt || ""))) return "";
+    const re = /'([^']+)'/g;
+    let m;
+    while ((m = re.exec(String(prompt || "")))) {
+      const q = m[1];
+      if (q.indexOf("___") >= 0) continue;
+      const qk = vocabKey(q);
+      if (qk !== ans && qk.split(" ").length > 1 && (" " + qk + " ").indexOf(" " + ans + " ") >= 0) return q.trim();
+    }
+    return "";
+  }
+
+  function getUnitVocabulary(unitObj) {
+    const items = (unitObj && unitObj.items) || [];
+    const byKey = new Map();
+    const order = [];
+
+    function add(nb, en, note, fromCard) {
+      nb = String(nb || "").trim();
+      en = vocabCleanEnglish(en);
+      if (!nb || !en) return;
+      if (/^[\d\s.,]+$/.test(nb)) return;
+      const key = vocabKey(nb);
+      if (!key) return;
+      const existing = byKey.get(key);
+      if (!existing) {
+        byKey.set(key, { nb: nb, en: en, note: String(note || "").trim(), fromCard: !!fromCard });
+        order.push(key);
+        return;
+      }
+      // Prefer the card's wording when the same Norwegian appears as a card too.
+      if (fromCard && !existing.fromCard) {
+        existing.nb = nb;
+        existing.en = en;
+        existing.note = String(note || "").trim() || existing.note;
+        existing.fromCard = true;
+      } else if (!existing.note && note) {
+        existing.note = String(note).trim();
+      }
+    }
+
+    for (const item of items) {
+      const isCard = item.type === "card";
+      const answer = String(item.answer_nb || "").trim();
+      const translation = String(item.translation_en || "").trim();
+      const note = String(item.note || "").trim();
+
+      if (isCard) {
+        add(answer, translation || item.prompt_en, note, true);
+        continue;
+      }
+
+      const dialogue = vocabParseDialogue(translation);
+      if (dialogue) {
+        for (const pair of dialogue) {
+          const isAnswer = vocabKey(pair.nb) === vocabKey(answer);
+          add(pair.nb, pair.en, isAnswer ? note : "", false);
+        }
+        continue;
+      }
+
+      // Answer given in English digits, e.g. "Which number is 'åtte'?" -> 8.
+      if (/^[\d\s.,]+$/.test(answer)) {
+        const q = String(item.prompt_en || "").match(/'([^']+)'/);
+        if (q) add(q[1], answer, note, false);
+        continue;
+      }
+
+      // "Which article goes with 'hus'?" -> answer "et", translation "a house (et hus)".
+      if (/which article goes with/i.test(item.prompt_en || "")) {
+        const m = translation.match(/^(.+?)\s*\(([^)]+)\)\s*$/);
+        if (m) {
+          add(m[2], m[1], note, false);
+          continue;
+        }
+      }
+
+      const filled = vocabClozeSentence(item.prompt_en, answer) || vocabQuotedSentence(item.prompt_en, answer);
+      if (filled) {
+        add(filled, translation, note, false);
+        continue;
+      }
+
+      let en = translation;
+      if (!en) {
+        const p = String(item.prompt_en || "").trim();
+        if (p && !/^(listen\b|which\b|how do you say|complete:|what\b)/i.test(p)) en = p;
+      }
+      // A "translation" identical to the Norwegian word (e.g. "ski") is not English.
+      if (en && vocabKey(en) === vocabKey(answer) && !translation.match(/\s/)) {
+        const cardSame = items.find((c) => c.type === "card" && vocabKey(c.answer_nb) === vocabKey(answer));
+        en = cardSame ? cardSame.prompt_en : "";
+      }
+      add(answer, en, note, false);
+    }
+
+    return order.map((k) => byKey.get(k));
+  }
+
+  function ensureVocabModal() {
+    if (vocabModalEl) return vocabModalEl;
+    const el = document.createElement("div");
+    el.id = "vocab-modal";
+    el.className = "vocab-overlay hidden";
+    el.innerHTML =
+      '<div class="vocab-dialog" role="dialog" aria-modal="true" aria-labelledby="vocab-title">' +
+        '<div class="vocab-head">' +
+          '<div>' +
+            '<h2 id="vocab-title" class="vocab-title"></h2>' +
+            '<p id="vocab-subtitle" class="vocab-subtitle"></p>' +
+          '</div>' +
+          '<button type="button" class="btn-icon vocab-close" id="vocab-close" aria-label="Close vocabulary">✕</button>' +
+        '</div>' +
+        '<div class="vocab-list" id="vocab-list"></div>' +
+      '</div>';
+    document.body.appendChild(el);
+    el.addEventListener("click", (e) => {
+      if (e.target === el) closeVocabModal();
+      const play = e.target.closest && e.target.closest("[data-vocab-speak]");
+      if (play) speak(play.getAttribute("data-vocab-speak"));
+    });
+    el.querySelector("#vocab-close").addEventListener("click", closeVocabModal);
+    vocabModalEl = el;
+    return el;
+  }
+
+  function isVocabModalOpen() {
+    return !!vocabModalEl && !vocabModalEl.classList.contains("hidden");
+  }
+
+  function openVocabModal(unitNum, trigger) {
+    const unitObj = (DATA.units || []).find((u) => u.unit === unitNum);
+    if (!unitObj) return;
+    const el = ensureVocabModal();
+    const rows = getUnitVocabulary(unitObj);
+    el.querySelector("#vocab-title").textContent = "Unit " + unitObj.unit + " vocabulary — " + (unitObj.title_en || "");
+    el.querySelector("#vocab-subtitle").textContent =
+      rows.length + (rows.length === 1 ? " word or phrase" : " words and phrases") +
+      (unitObj.title_nb ? " · " + unitObj.title_nb : "") + " · tap ▶ to listen";
+    let html = "";
+    if (!rows.length) {
+      html = '<p class="vocab-empty">No vocabulary found for this unit.</p>';
+    }
+    rows.forEach((r, idx) => {
+      html +=
+        '<div class="vocab-row">' +
+          '<button type="button" class="vocab-play" data-vocab-speak="' + escapeHtml(r.nb) + '" aria-label="Listen: ' + escapeHtml(r.nb) + '" title="Listen">▶</button>' +
+          '<div class="vocab-text">' +
+            '<div class="vocab-nb" lang="nb">' + escapeHtml(r.nb) + '</div>' +
+            '<div class="vocab-en">' + escapeHtml(r.en) + '</div>' +
+            (r.note ? '<div class="vocab-note">' + escapeHtml(r.note) + '</div>' : '') +
+          '</div>' +
+        '</div>';
+    });
+    el.querySelector("#vocab-list").innerHTML = html;
+    el.querySelector("#vocab-list").scrollTop = 0;
+    vocabReturnFocus = trigger || document.activeElement;
+    el.classList.remove("hidden");
+    document.body.classList.add("vocab-open");
+    el.querySelector("#vocab-close").focus();
+  }
+
+  function closeVocabModal() {
+    if (!isVocabModalOpen()) return;
+    vocabModalEl.classList.add("hidden");
+    document.body.classList.remove("vocab-open");
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
+    if (vocabReturnFocus && document.contains(vocabReturnFocus) && vocabReturnFocus.focus) {
+      try { vocabReturnFocus.focus(); } catch (e) {}
+    }
+    vocabReturnFocus = null;
+  }
+
   // ---------- Keyboard Shortcuts ----------
   document.addEventListener("keydown", (e) => {
+    // While the vocabulary list is open, only Esc is handled (it closes the list).
+    if (isVocabModalOpen()) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeVocabModal();
+      }
+      return;
+    }
     if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
     // Keys pressed on the update banner's own buttons must not drive the exercise.
     if (e.target && e.target.closest && e.target.closest("#update-banner")) return;
