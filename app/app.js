@@ -1539,7 +1539,8 @@
       numbers = ' · <strong>1–3</strong> grade (Again / Good / Easy)';
     }
     if (item.type === "choice" || item.type === "listen" || item.type === "pitch") {
-      const nOpts = (item.options && item.options.length) ? Math.min(item.options.length, 4) : 4;
+      const opts = (session && session.shuffledOptions && session.shuffledOptions.length) ? session.shuffledOptions : item.options;
+      const nOpts = (opts && opts.length) ? Math.min(opts.length, 4) : 4;
       numbers = ' · <strong>1–' + nOpts + '</strong> pick an answer';
       if (item.type === "listen") numbers += ' or grade';
     }

@@ -177,5 +177,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 18,
+    "slug": "city_directions",
+    "title_en": "City & directions",
+    "title_nb": "I byen",
+    "file": "u18_city_directions.csv",
+    "goal_en": "Ask the way, understand and give directions, ask about distances and walking time, talk about places in town, and use a map when you have got lost.",
+    "side_decks": [
+      "directions.csv"
+    ]
   }
 ]
