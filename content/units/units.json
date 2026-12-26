@@ -210,5 +210,16 @@
     "side_decks": [
       "numbers.csv"
     ]
+  },
+  {
+    "unit": 21,
+    "slug": "emergencies_pharmacy",
+    "title_en": "Emergencies & pharmacy",
+    "title_nb": "Nødsituasjoner og apotek",
+    "file": "u21_emergencies_pharmacy.csv",
+    "goal_en": "Call for help in an emergency and know the Norwegian emergency numbers, describe symptoms and injuries, buy medicine at the pharmacy, report lost or stolen things to the police, and know when to contact the emergency clinic (legevakt) or your regular GP (fastlege).",
+    "side_decks": [
+      "numbers.csv"
+    ]
   }
 ]
