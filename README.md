@@ -8,13 +8,13 @@ A five-minute, audio-first Norwegian (Bokmål) trainer for English speakers.
 
 **Works on phone and computer — free, no install, no account.**
 
-**Status:** 18 units A1–A2, placement test, friend groups.
+**Status:** 19 units A1–A2, placement test, friend groups.
 
 Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click **Download raw file**) and open it in your browser.
 
 ## What's inside
 
-- **18 units, A1–A2:**
+- **19 units, A1–A2:**
   1. Sounds & greetings
   2. Numbers & basic words
   3. Gender: en, ei, et
@@ -33,6 +33,7 @@ Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click
   16. Me & my life
   17. Pets
   18. City & directions
+  19. Home & accommodation
 - Each unit ends with a short quick check; pass it to unlock the next unit.
 - **Placement test** with an "I don't know" button, or start from scratch as a complete beginner.
 - **Side practice decks:** false friends (*gift*, *fart*, *rar*, *eventuelt*, *aktuell*…), pitch accent, V2 word order, numbers, and basic directions.

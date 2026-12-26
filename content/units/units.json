@@ -188,5 +188,16 @@
     "side_decks": [
       "directions.csv"
     ]
+  },
+  {
+    "unit": 19,
+    "slug": "home_accommodation",
+    "title_en": "Home & accommodation",
+    "title_nb": "Hjem og bolig",
+    "file": "u19_home_accommodation.csv",
+    "goal_en": "Describe your home, rent and view a flat, contact the landlord about problems, check in and out of a hotel or Airbnb, and talk about neighbours and house rules.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]

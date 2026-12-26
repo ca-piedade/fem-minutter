@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 26 December 2026 (Lisbon time). Added Unit 18, City & directions (50 items; total 1321 items across units, placement and side decks).
+Last updated: 26 December 2026 (Lisbon time). Added Unit 19, Home & accommodation (50 items; total 1371 items across units, placement and side decks).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -26,9 +26,13 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] 16. Me & my life: job and work life, hobbies and free time, daily routine, making plans and invitations, weather and seasons (50 items)
 - [x] 17. Pets: having and describing a pet, food and care, walks and leashes, the vet, talking about the pet with others (50 items)
 - [x] 18. City & directions: asking the way, giving and understanding directions, distances and walking time, places in town, maps and getting lost (50 items)
+- [x] 19. Home & accommodation: describing your home, renting and viewing a flat, contacting the landlord about problems, hotel and Airbnb check-in and check-out, neighbours and house rules (50 items)
 - [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
 
 ## Scenario units (26 Dec 2026)
+
+- [x] Added Unit 19, Home & accommodation (50 items: 42 practice + 8 check; 30 cards, 8 listen incl. 5 reply drills, 4 choice, 8 order). Sub-scenarios: describing your home (11), renting and viewing a flat (11), contacting the landlord and problems (11), hotel and Airbnb check-in and check-out (9), neighbours and house rules (8). Passing the Unit 18 check (6/8) unlocks it.
+- [x] Rebuilt `app/fem-minutter.html` and `app/version.json`; both validators pass and headless Chrome shows 0 console errors.
 
 - [x] Added Unit 18, City & directions (50 items: 42 practice + 8 check; 30 cards, 8 listen incl. 5 reply drills, 4 choice, 8 order). Sub-scenarios: asking the way (10), giving and understanding directions (13), distances and walking time (10), places in town (8), maps and getting lost (9). Passing the Unit 17 check (6/8) unlocks it.
 - [x] Rebuilt `app/fem-minutter.html` and `app/version.json`; both validators pass and headless Chrome shows 0 console errors.
@@ -113,7 +117,7 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 ## Backlog / feedback
 
 - (No open user-reported issues as of 25 December 2026.)
-- Next candidates: more scenario units after Unit 18 (home; services; emergencies and pharmacy) and deepen Units 1 and 2 (50 items each).
+- Next candidates: more scenario units after Unit 19 (services; emergencies and pharmacy) and deepen Units 1 and 2 (50 items each).
 
 ## Running card totals
 
@@ -127,9 +131,10 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 | Unit 16 | 50 |
 | Unit 17 | 50 |
 | Unit 18 | 50 |
+| Unit 19 | 50 |
 | Placement | 26 |
 | Side decks | 256 |
-| **Total** | **1321** |
+| **Total** | **1371** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 
