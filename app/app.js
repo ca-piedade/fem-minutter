@@ -411,6 +411,7 @@
     updateNavHighlight();
     render();
     window.scrollTo(0, 0);
+    updateUpdateBanner();
   }
 
   function updateNavHighlight() {
@@ -1370,6 +1371,7 @@
 
     prepareCurrentItem();
     updateNavHighlight();
+    updateUpdateBanner();
 
     timerInterval = setInterval(() => {
       if (!session || session.paused || session.finished) return;
@@ -1965,6 +1967,7 @@
 
   function finishSession() {
     session.finished = true;
+    updateUpdateBanner();
     stopTimer();
 
     const total = session.results.length;
@@ -2110,6 +2113,7 @@
       finished: false
     };
     updateNavHighlight();
+    updateUpdateBanner();
     render();
     window.scrollTo(0, 0);
   }
@@ -2229,6 +2233,7 @@
 
   function finishPlacement() {
     session.finished = true;
+    updateUpdateBanner();
     const byUnit = {};
     for (const a of session.answers) {
       const u = a.q.unit || 1;
@@ -2303,6 +2308,8 @@
   // ---------- Keyboard Shortcuts ----------
   document.addEventListener("keydown", (e) => {
     if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+    // Keys pressed on the update banner's own buttons must not drive the exercise.
+    if (e.target && e.target.closest && e.target.closest("#update-banner")) return;
     if (currentView !== "session" && currentView !== "placement") return;
     if (!session || session.finished) return;
 
@@ -2350,4 +2357,89 @@
 
   updateNavHighlight();
   render();
+
+  // ---------- Update-available banner ----------
+  // The build id is embedded at build time; app/version.json carries the id of the latest build.
+  const BUILD_VERSION = (DATA.meta && DATA.meta.buildVersion) || "";
+  const LIVE_APP_BASE = "https://ca-piedade.github.io/fem-minutter/app/";
+  const UPDATE_CHECK_INTERVAL_MS = 15 * 60 * 1000;
+  const UPDATE_FIRST_CHECK_DELAY_MS = 10 * 1000;
+  const IS_FILE_PROTOCOL = window.location.protocol === "file:";
+  let availableUpdateVersion = null;
+  let dismissedUpdateVersion = null;
+
+  function exerciseInProgress() {
+    return (currentView === "session" || currentView === "placement") && !!session && !session.finished;
+  }
+
+  function updateUpdateBanner() {
+    const banner = document.getElementById("update-banner");
+    if (!banner) return;
+    const show = !!availableUpdateVersion &&
+      availableUpdateVersion !== dismissedUpdateVersion &&
+      !exerciseInProgress();
+    if (show) {
+      const refreshBtn = document.getElementById("update-banner-refresh");
+      const downloadLink = document.getElementById("update-banner-download");
+      if (refreshBtn) refreshBtn.classList.toggle("hidden", IS_FILE_PROTOCOL);
+      if (downloadLink) downloadLink.classList.toggle("hidden", !IS_FILE_PROTOCOL);
+    }
+    banner.classList.toggle("hidden", !show);
+  }
+
+  function versionJsonUrl() {
+    if (IS_FILE_PROTOCOL) return LIVE_APP_BASE + "version.json";
+    if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+      return new URL("version.json", window.location.href).href;
+    }
+    return null;
+  }
+
+  async function checkForUpdate() {
+    if (!BUILD_VERSION || typeof fetch !== "function") return;
+    if (window.navigator && window.navigator.onLine === false) return;
+    const base = versionJsonUrl();
+    if (!base) return;
+    try {
+      const res = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
+      if (!res || !res.ok) return;
+      const info = await res.json();
+      const latest = info && typeof info.version === "string" ? info.version.trim() : "";
+      if (!latest) return;
+      availableUpdateVersion = latest !== BUILD_VERSION ? latest : null;
+      updateUpdateBanner();
+    } catch (e) {
+      // Offline, blocked or opened without network access: stay silent.
+    }
+  }
+
+  function refreshToLatestVersion() {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("v", availableUpdateVersion || String(Date.now()));
+      window.location.replace(url.href);
+    } catch (e) {
+      window.location.reload();
+    }
+  }
+
+  function initUpdateChecker() {
+    const refreshBtn = document.getElementById("update-banner-refresh");
+    if (refreshBtn) refreshBtn.addEventListener("click", refreshToLatestVersion);
+    const dismissBtn = document.getElementById("update-banner-dismiss");
+    if (dismissBtn) {
+      dismissBtn.addEventListener("click", () => {
+        dismissedUpdateVersion = availableUpdateVersion;
+        updateUpdateBanner();
+      });
+    }
+    if (!BUILD_VERSION) return;
+    setTimeout(checkForUpdate, UPDATE_FIRST_CHECK_DELAY_MS);
+    setInterval(checkForUpdate, UPDATE_CHECK_INTERVAL_MS);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") checkForUpdate();
+    });
+  }
+
+  initUpdateChecker();
 })();

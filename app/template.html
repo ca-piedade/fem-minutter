@@ -3,12 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="fem-minutter-build" content="__BUILD_VERSION__">
   <title>Fem minutter — Norwegian Bokmål</title>
   <style>
 /*__INLINE_STYLE__*/
   </style>
 </head>
 <body>
+  <div id="update-banner" class="update-banner hidden" role="status" aria-live="polite">
+    <div class="update-banner-inner">
+      <span class="update-banner-text">A new version is available. Refresh to update.</span>
+      <span class="update-banner-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="update-banner-refresh">Refresh</button>
+        <a class="btn btn-primary btn-sm hidden" id="update-banner-download" href="https://ca-piedade.github.io/fem-minutter/app/fem-minutter.html" target="_blank" rel="noopener">Download the new version</a>
+        <button type="button" class="btn-icon" id="update-banner-dismiss" aria-label="Dismiss update notice">✕</button>
+      </span>
+    </div>
+  </div>
+
   <div id="app" class="app-shell">
     <header class="topbar">
       <div class="topbar-inner">

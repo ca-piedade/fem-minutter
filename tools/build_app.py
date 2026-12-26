@@ -10,6 +10,7 @@ Reads:
 
 Writes:
   - app/fem-minutter.html (single standalone HTML file, works offline by double-clicking)
+  - app/version.json (build version id, also embedded in the HTML; publish it with the HTML)
 
 Requires Python 3.9+ (standard library only).
 """
@@ -18,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -294,18 +296,35 @@ def build(
         "decks": decks,
     }
 
+    # Build version id: a hash of the template, styles, script and content.
+    # The build timestamp is left out, so rebuilding unchanged sources keeps the same id.
+    version_payload = dict(payload)
+    version_payload["meta"] = {k: v for k, v in payload["meta"].items() if k != "builtAt"}
+    hasher = hashlib.sha256()
+    for part in (template, style, script, safe_inline_json(version_payload)):
+        hasher.update(part.encode("utf-8"))
+        hasher.update(b"\0")
+    build_version = hasher.hexdigest()[:12]
+    payload["meta"]["buildVersion"] = build_version
     data_script = f"window.FEM_MINUTTER_DATA = {safe_inline_json(payload)};"
 
     html = template
     html = html.replace("/*__INLINE_STYLE__*/", style)
     html = html.replace("/*__INLINE_DATA__*/", data_script)
     html = html.replace("/*__INLINE_SCRIPT__*/", script)
+    html = html.replace("__BUILD_VERSION__", build_version)
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(html, encoding="utf-8")
 
+    # version.json sits next to the built HTML; the app polls it to detect new builds.
+    # It must be published together with the HTML file.
+    version_path = output_path.parent / "version.json"
+    version_path.write_text(json.dumps({"version": build_version}) + "\n", encoding="utf-8")
+
     size_kb = output_path.stat().st_size / 1024
     print(f"Built {output_path} ({size_kb:.1f} KB)")
+    print(f"  Build version: {build_version} (written to {version_path})")
     print(
         f"  Units: {len(units)} ({unit_item_count} items) | "
         f"Placement: {len(placement)} Qs | "
