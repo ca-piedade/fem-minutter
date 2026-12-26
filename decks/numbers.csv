@@ -1,0 +1,61 @@
+id,norwegian,english,note,example_nb,example_en,tags
+nu01,null,0 (zero),Also used when reading phone numbers digit by digit.,Nummeret mitt begynner med null.,My number starts with zero.,cardinal;0-20
+nu02,en,1 (one),Counting form. Before a neuter noun you say ett: ett hus.,Jeg har en bror.,I have one brother.,cardinal;0-20
+nu03,to,2 (two),,Jeg har to søstre.,I have two sisters.,cardinal;0-20
+nu04,tre,3 (three),,Klokka er tre.,It is three o'clock.,cardinal;0-20
+nu05,fire,4 (four),,Vi er fire personer.,We are four people.,cardinal;0-20
+nu06,fem,5 (five),,Bussen går om fem minutter.,The bus leaves in five minutes.,cardinal;0-20
+nu07,seks,6 (six),,Butikken åpner klokka seks.,The shop opens at six.,cardinal;0-20
+nu08,sju,7 (seven),"Syv is also correct in Bokmål, but sju is the most common form today.",Det er sju dager i en uke.,There are seven days in a week.,cardinal;0-20
+nu09,åtte,8 (eight),,Toget går klokka åtte.,The train leaves at eight.,cardinal;0-20
+nu10,ni,9 (nine),,Jeg jobber fra ni til fem.,I work from nine to five.,cardinal;0-20
+nu11,ti,10 (ten),,"Ti kroner, takk.",Ten kroner please.,cardinal;0-20
+nu12,elleve,11 (eleven),,Hun er elleve år.,She is eleven years old.,cardinal;0-20
+nu13,tolv,12 (twelve),,Det er tolv måneder i et år.,There are twelve months in a year.,cardinal;0-20
+nu14,tretten,13 (thirteen),Numbers 13 to 19 end in -ten.,Vi møtes klokka tretten.,We meet at thirteen hundred.,cardinal;0-20
+nu15,fjorten,14 (fourteen),,Han er fjorten år.,He is fourteen years old.,cardinal;0-20
+nu16,femten,15 (fifteen),,Kvart over tre er femten minutter over tre.,Quarter past three is fifteen minutes past three.,cardinal;0-20
+nu17,seksten,16 (sixteen),,Bussen nummer seksten går til sentrum.,Bus number sixteen goes to the centre.,cardinal;0-20
+nu18,sytten,17 (seventeen),"Spelled sytten, with a y.",Jeg er sytten år.,I am seventeen.,cardinal;0-20
+nu19,atten,18 (eighteen),,Du må være atten år.,You must be eighteen.,cardinal;0-20
+nu20,nitten,19 (nineteen),,Det koster nitten kroner.,It costs nineteen kroner.,cardinal;0-20
+nu21,tjue,20 (twenty),Tyve is an older alternative. Tjue is the usual form today.,Det er tjue grader ute.,It is twenty degrees outside.,cardinal;tens
+nu22,tretti,30 (thirty),,Det er tretti elever i klassen.,There are thirty pupils in the class.,cardinal;tens
+nu23,førti,40 (forty),Spelled with ø: førti.,Han fyller førti i år.,He turns forty this year.,cardinal;tens
+nu24,femti,50 (fifty),,Det er femti stoler i salen.,There are fifty chairs in the hall.,cardinal;tens
+nu25,seksti,60 (sixty),,Bestemor er seksti år.,Grandma is sixty.,cardinal;tens
+nu26,sytti,70 (seventy),Spelled sytti not sjuti.,Fartsgrensen er sytti.,The speed limit is seventy.,cardinal;tens
+nu27,åtti,80 (eighty),,Oldefar er åtti år.,Great-grandfather is eighty.,cardinal;tens
+nu28,nitti,90 (ninety),,Det er nitti prosent riktig.,It is ninety percent correct.,cardinal;tens
+nu29,hundre,100 (a hundred),You can say hundre or ett hundre.,Det er hundre år siden.,It is a hundred years ago.,cardinal;hundreds
+nu30,tjueen,21 (twenty-one),"Modern Bokmål puts the tens first: tjueen. The older form en og tjue is still heard, especially from older speakers.",Jeg er tjueen år.,I am twenty-one.,cardinal;compound
+nu31,trettifem,35 (thirty-five),Tens + unit written as one word.,Hun er trettifem år.,She is thirty-five.,cardinal;compound
+nu32,førtito,42 (forty-two),,Svaret er førtito.,The answer is forty-two.,cardinal;compound
+nu33,nittini,99 (ninety-nine),,Det koster nittini kroner.,It costs ninety-nine kroner.,cardinal;compound
+nu34,to hundre,200 (two hundred),Hundreds are written as two words.,Det er to hundre kilometer til Bergen.,It is two hundred kilometres to Bergen.,cardinal;hundreds
+nu35,tusen,1000 (a thousand),You can say tusen or ett tusen.,Tusen takk!,Thanks a lot! (literally: a thousand thanks),cardinal;thousands
+nu36,to tusen,2000 (two thousand),,Billetten koster to tusen kroner.,The ticket costs two thousand kroner.,cardinal;thousands
+nu37,en million,one million,Million is a common-gender noun: en million.,Byen har en million innbyggere.,The city has one million inhabitants.,cardinal;thousands
+nu38,første,first,Ordinals are used in dates: den første mai.,Jeg bor i første etasje.,I live on the first floor.,ordinal
+nu39,andre,second,Andre also means other. In dates: den andre mai.,Det er andre gang jeg er her.,It is the second time I am here.,ordinal
+nu40,tredje,third,,Han kom på tredje plass.,He came in third place.,ordinal
+nu41,fjerde,fourth,,Vi bor i fjerde etasje.,We live on the fourth floor.,ordinal
+nu42,femte,fifth,,Dette er femte gang.,This is the fifth time.,ordinal
+nu43,sjette,sixth,,Hun er i sjette klasse.,She is in the sixth grade.,ordinal
+nu44,sjuende,seventh,Also syvende.,I dag er det den sjuende mai.,Today is the seventh of May.,ordinal
+nu45,åttende,eighth,,Vi bor i åttende etasje.,We live on the eighth floor.,ordinal
+nu46,niende,ninth,,Det er den niende april.,It is the ninth of April.,ordinal
+nu47,tiende,tenth,,Tiende kapittel er kort.,The tenth chapter is short.,ordinal
+nu48,tjuende,twentieth,,Den tjuende desember reiser vi.,We leave on the twentieth of December.,ordinal
+nu49,den sjuende mai,the seventh of May,Dates use den + ordinal + month. Months are written with a small letter.,Jeg er født den sjuende mai.,I was born on the seventh of May.,date
+nu50,den første januar,the first of January,New Year's Day is første nyttårsdag.,Året begynner den første januar.,The year begins on the first of January.,date
+nu51,den tjuefemte desember,the twenty-fifth of December,Christmas Day.,Julen er den tjuefemte desember.,Christmas is on the twenty-fifth of December.,date
+nu52,halv tre,half past two (2:30),"Halv tre means half an hour BEFORE three, so 2:30. This surprises many learners.",Vi møtes halv tre.,We meet at half past two.,clock
+nu53,kvart over tre,quarter past three (3:15),Over = past.,Toget går kvart over tre.,The train leaves at quarter past three.,clock
+nu54,kvart på tre,quarter to three (2:45),På = to (before the hour).,Filmen begynner kvart på tre.,The film starts at quarter to three.,clock
+nu55,fem over fire,five past four (4:05),,Jeg kommer fem over fire.,I arrive at five past four.,clock
+nu56,ti på fem,ten to five (4:50),,Butikken stenger ti på fem.,The shop closes at ten to five.,clock
+nu57,Det koster nittini kroner.,It costs ninety-nine kroner.,Prices: Det koster + number + kroner.,Det koster nittini kroner.,It costs ninety-nine kroner.,price
+nu58,Hvor mye koster det?,How much does it cost?,Useful when shopping.,Hvor mye koster det? Det koster femti kroner.,How much does it cost? It costs fifty kroner.,price
+nu59,Hva er telefonnummeret ditt?,What is your phone number?,Phone numbers are often read in pairs: 91 23 45 67 = nittien tjuetre førtifem sekstisju.,Hva er telefonnummeret ditt?,What is your phone number?,phone
+nu60,Nummeret mitt er nittien tjuetre førtifem sekstisju.,My number is 91 23 45 67.,Each pair is said as a two-digit number. You can also say the digits one by one.,Nummeret mitt er nittien tjuetre førtifem sekstisju.,My number is 91 23 45 67.,phone

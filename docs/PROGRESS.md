@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 26 December 2026 (Lisbon time). Added Unit 15, Supermarket & market (50 items; total 1065 items across units, placement and side decks).
+Last updated: 26 December 2026 (Lisbon time). Added two side decks, Numbers (60 cards) and Basic directions (46 cards); total 1171 items across units, placement and side decks.
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -43,6 +43,8 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] False friends (50 cards)
 - [x] Pitch accent (50 cards)
 - [x] V2 word order (50 cards)
+- [x] Numbers (60 cards): 0 to 20, tens, compound numbers, hundreds and thousands, ordinals, dates, clock times, prices, phone numbers
+- [x] Basic directions (46 cards): left and right, straight ahead, motion versus location (opp/oppe, inn/inne, ut/ute), positions, distances, compass points
 
 ## Data
 
@@ -80,7 +82,7 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 
 ## Direction switch and translations (22 Dec 2026)
 
-- [x] Card direction switch on the session screen: EN → NO, NO → EN or Mixed. Saved in the browser (`settings.direction`). Works on unit cards and on the false-friends deck. Spaced repetition stays per item, not per direction.
+- [x] Card direction switch on the session screen: EN → NO, NO → EN or Mixed. Saved in the browser (`settings.direction`). Works on unit cards, on the false-friends deck and on the numbers and directions decks. Spaced repetition stays per item, not per direction.
 - [x] New last column `translation_en` in every unit CSV. Filled for listen, choice and order items with a Norwegian answer (now 213 items across units 1 to 12). Shown after answering as "= ...". Reply-type listen items show both lines (question and reply).
 - [x] `tools/validate_content.py` accepts the column and warns (does not fail) when a listen, choice or order item in units 1 to 6 has no translation.
 - [x] Placement test: every question now has an "I don't know" button (added by the app, not in `placement.csv`). It counts as unanswered for that unit, shows "No problem, we'll cover this" instead of a wrong-answer message, and moves on. Answering "I don't know" to everything suggests Unit 1.
@@ -111,8 +113,8 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 | Unit 14 | 50 |
 | Unit 15 | 50 |
 | Placement | 26 |
-| Side decks | 150 |
-| **Total** | **1065** |
+| Side decks | 256 |
+| **Total** | **1171** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 

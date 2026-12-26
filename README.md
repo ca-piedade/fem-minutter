@@ -32,7 +32,7 @@ Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click
   15. Supermarket & market
 - Each unit ends with a short quick check; pass it to unlock the next unit.
 - **Placement test** with an "I don't know" button, or start from scratch as a complete beginner.
-- **Side practice decks:** false friends (*gift*, *fart*, *rar*, *eventuelt*, *aktuell*…), pitch accent, and V2 word order.
+- **Side practice decks:** false friends (*gift*, *fart*, *rar*, *eventuelt*, *aktuell*…), pitch accent, V2 word order, numbers, and basic directions.
 - **5-minute sessions** with spaced repetition (a simple SM-2-style scheduler: items you miss come back sooner).
 - Exercise types: flashcards (Again / Good / Easy), listening, multiple choice, and word ordering.
 - **Audio** through your browser's Norwegian voice, at 3 speeds.

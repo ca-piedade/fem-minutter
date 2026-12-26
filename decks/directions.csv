@@ -1,0 +1,47 @@
+id,norwegian,english,note,example_nb,example_en,tags
+di01,venstre,left,,Sving til venstre ved lyskrysset.,Turn left at the traffic lights.,left-right
+di02,høyre,right,Høyre also means the right-hand side.,Hold til høyre.,Keep to the right.,left-right
+di03,til venstre,to the left,Til venstre is used when you say where something is or which way to go.,Banken ligger til venstre.,The bank is on the left.,left-right
+di04,til høyre,to the right,,Apoteket ligger til høyre.,The pharmacy is on the right.,left-right
+di05,til venstre for,to the left of,,Kiosken ligger til venstre for stasjonen.,The kiosk is to the left of the station.,left-right
+di06,til høyre for,to the right of,,Skolen ligger til høyre for kirka.,The school is to the right of the church.,left-right
+di07,rett fram,straight ahead,"Fram is the usual Bokmål spelling; frem is also accepted.",Gå rett fram til krysset.,Go straight ahead to the junction.,straight
+di08,opp,up (movement),Opp is used for movement upwards.,Vi går opp trappa.,We go up the stairs.,motion
+di09,ned,down (movement),Ned is used for movement downwards.,Han løper ned bakken.,He runs down the hill.,motion
+di10,oppe,up / upstairs (location),Oppe describes where something is not movement. Compare opp.,Hun er oppe på loftet.,She is up in the attic.,location
+di11,nede,down / downstairs (location),Nede describes a position. Compare ned.,Jeg er nede i kjelleren.,I am down in the basement.,location
+di12,inn,in / into (movement),Inn is movement into a place.,Kom inn!,Come in!,motion
+di13,ut,out (movement),Ut is movement out of a place.,Vi går ut nå.,We are going out now.,motion
+di14,inne,inside (location),Inne is a position inside. Compare inn.,Katten er inne.,The cat is inside.,location
+di15,ute,outside (location),Ute is a position outside. Compare ut.,Barna leker ute.,The children are playing outside.,location
+di16,foran,in front of,,Bilen står foran huset.,The car is in front of the house.,position
+di17,bak,behind,,Hagen er bak huset.,The garden is behind the house.,position
+di18,over,over / above,,Lampa henger over bordet.,The lamp hangs over the table.,position
+di19,under,under / below,,Skoene står under senga.,The shoes are under the bed.,position
+di20,ved siden av,next to / beside,,Apoteket ligger ved siden av banken.,The pharmacy is next to the bank.,position
+di21,mellom,between,,Parken ligger mellom skolen og kirka.,The park is between the school and the church.,position
+di22,på hjørnet,on the corner,,Kafeen ligger på hjørnet.,The café is on the corner.,position
+di23,rundt hjørnet,around the corner,,Butikken er rett rundt hjørnet.,The shop is just around the corner.,position
+di24,midt i,in the middle of,,Fontenen står midt i parken.,The fountain is in the middle of the park.,position
+di25,nær,near / close to,,Vi bor nær stasjonen.,We live near the station.,distance
+di26,langt unna,far away,,Hytta ligger langt unna.,The cabin is far away.,distance
+di27,nord,north,Compass points are not capitalised in Norwegian.,Tromsø ligger i nord.,Tromsø is in the north.,compass
+di28,sør,south,,Kristiansand ligger i sør.,Kristiansand is in the south.,compass
+di29,øst,east,,Sola står opp i øst.,The sun rises in the east.,compass
+di30,vest,west,,Bergen ligger på vestkysten.,Bergen is on the west coast.,compass
+di31,nordover,northwards,-over means in that direction.,Toget kjører nordover.,The train is going northwards.,compass
+di32,sørover,southwards,,Vi kjører sørover i sommer.,We are driving south this summer.,compass
+di33,Ta til venstre.,Turn left.,Ta til ... is the usual way to say turn.,Ta til venstre etter brua.,Turn left after the bridge.,sentence
+di34,Ta til høyre.,Turn right.,,Ta til høyre ved neste kryss.,Turn right at the next junction.,sentence
+di35,Gå rett fram.,Go straight ahead.,,Gå rett fram og så til høyre.,Go straight ahead and then to the right.,sentence
+di36,Jeg går opp.,I am going up.,Movement: opp.,Jeg går opp til tredje etasje.,I am going up to the third floor.,sentence;motion
+di37,Han er oppe.,He is upstairs.,Location: oppe.,Han er oppe og sover.,He is upstairs sleeping.,sentence;location
+di38,Jeg går inn.,I am going in.,Movement into: inn.,Jeg går inn fordi det regner.,I am going in because it is raining.,sentence;motion
+di39,Katten er inne.,The cat is inside.,Position inside: inne.,Katten er inne i stua.,The cat is inside in the living room.,sentence;location
+di40,Vi går ut.,We are going out.,Movement out: ut.,Vi går ut og spiser.,We are going out to eat.,sentence;motion
+di41,Barna er ute.,The children are outside.,Position outside: ute.,Barna er ute i hagen.,The children are outside in the garden.,sentence;location
+di42,Hvor er stasjonen?,Where is the station?,Useful when asking for directions.,Unnskyld hvor er stasjonen?,Excuse me where is the station?,sentence;asking
+di43,Er det langt?,Is it far?,,Er det langt til sentrum?,Is it far to the centre?,sentence;asking
+di44,Det er rett fram.,It is straight ahead.,A common answer when someone asks the way.,Det er rett fram og til venstre.,It is straight ahead and to the left.,sentence
+di45,over gata,across the street,Over can also mean across.,Postkontoret ligger over gata.,The post office is across the street.,position
+di46,gjennom,through,,Vi går gjennom parken.,We walk through the park.,position

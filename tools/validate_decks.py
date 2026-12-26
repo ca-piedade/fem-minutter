@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the starter decks. Standard library only.
+"""Validate the starter decks and the vocabulary decks (numbers, directions). Standard library only.
 
 Usage: python3 tools/validate_decks.py [decks_dir]
 Checks: header columns, 50 rows, unique ids, no empty required fields,
@@ -30,6 +30,14 @@ DECKS = {
     ),
 }
 EXPECTED_ROWS = 50
+
+# Simple vocabulary decks (numbers, directions): same columns, flexible size.
+VOCAB_HEADER = ["id", "norwegian", "english", "note", "example_nb", "example_en", "tags"]
+VOCAB_REQUIRED = ["id", "norwegian", "english", "example_nb", "example_en", "tags"]
+VOCAB_DECKS = {
+    "numbers.csv": (50, 60),
+    "directions.csv": (40, 50),
+}
 
 
 def norm(s):
@@ -72,6 +80,30 @@ def main():
                     errors.append(f"{name}: {r['id']} wrong sentence equals the correct one")
         verify = sum(1 for r in rows if "verify" in " ".join(r.values()).lower())
         print(f"{name}: {len(rows)} rows, {verify} flagged verify")
+    for name, (lo, hi) in VOCAB_DECKS.items():
+        path = base / name
+        if not path.exists():
+            errors.append(f"{name}: file missing")
+            continue
+        with path.open(encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            if reader.fieldnames != VOCAB_HEADER:
+                errors.append(f"{name}: header is {reader.fieldnames}, expected {VOCAB_HEADER}")
+                continue
+            rows = list(reader)
+        if not lo <= len(rows) <= hi:
+            errors.append(f"{name}: {len(rows)} rows, expected {lo} to {hi}")
+        ids = [r["id"] for r in rows]
+        if len(set(ids)) != len(ids):
+            errors.append(f"{name}: duplicate ids")
+        fronts = [norm(r["norwegian"] or "") for r in rows]
+        if len(set(fronts)) != len(fronts):
+            errors.append(f"{name}: duplicate norwegian entries")
+        for r in rows:
+            for col in VOCAB_REQUIRED:
+                if not (r.get(col) or "").strip():
+                    errors.append(f"{name}: {r.get('id')} has empty {col}")
+        print(f"{name}: {len(rows)} rows")
     if errors:
         print("\nPROBLEMS:")
         for e in errors:

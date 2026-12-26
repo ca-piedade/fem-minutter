@@ -1,6 +1,6 @@
-# Starter decks
+# Side practice decks
 
-Three starter decks for **Fem minutter**, English to Norwegian Bokmål. Each deck has 50 cards.
+Five side practice decks for **Fem minutter**, English to Norwegian Bokmål. The three starter decks have 50 cards each; the numbers deck has 60 and the directions deck has 46.
 Plain CSV files, UTF-8, with a header row. Commas inside a field are quoted. Several values in one field (tags) are separated by `;`.
 
 | File | What it trains |
@@ -8,6 +8,8 @@ Plain CSV files, UTF-8, with a header row. Commas inside a field are quoted. Sev
 | `false_friends.csv` | Norwegian words that mislead English, German and Portuguese speakers |
 | `pitch_accent.csv` | Tonal accent 1 versus accent 2 (Urban East Norwegian) |
 | `v2_word_order.csv` | Verb-second word order, subordinate clauses and questions (A1 to A2) |
+| `numbers.csv` | Numbers 0 to 20, tens, compound numbers, hundreds and thousands, ordinals, dates, clock times, prices and phone numbers |
+| `directions.csv` | Left and right, straight ahead, up and down, in and out, positions, distances and compass points |
 
 ## Columns
 
@@ -41,6 +43,16 @@ True minimal pairs are rare. The other 44 cards are honest contrast cards: one-s
 - `rule_note`: the rule in one or two short sentences
 - `tags`: `fronted-adverbial`, `fronted-object`, `fronted-clause`, `subordinate`, `negation`, `question`, `modal`, `DE`
 
+### numbers.csv and directions.csv
+- `id`: card id (nu01 to nu60 for numbers, di01 to di46 for directions)
+- `norwegian`: the Norwegian word or phrase (the answer when the card is shown EN → NO)
+- `english`: the English meaning or prompt
+- `note`: a short note, for example a spelling, an older form or the difference between movement and location. May be blank.
+- `example_nb`, `example_en`: a short example sentence and its translation
+- `tags`: topic
+
+In the app these two decks are ordinary flashcards, and the card direction switch (EN → NO, NO → EN or Mixed) works on them.
+
 ## How to test the cards
 
 **In Excel or Google Sheets**
@@ -55,6 +67,7 @@ True minimal pairs are rare. The other 44 cards are honest contrast cards: one-s
    - false_friends: front `norwegian`, back `english_meaning`
    - pitch_accent: front `word` plus `meaning_en`, back `accent`
    - v2_word_order: front `english`, back `norwegian_correct`
+   - numbers and directions: front `english`, back `norwegian`
 5. Click Import.
 
 **Validate the files** (optional): `python3 tools/validate_decks.py` from the repo root. It needs only Python 3.

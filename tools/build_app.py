@@ -4,7 +4,8 @@ Build the self-contained offline Fem minutter HTML app.
 
 Reads:
   - app/template.html, app/style.css, app/app.js
-  - decks/false_friends.csv, decks/pitch_accent.csv, decks/v2_word_order.csv (if present)
+  - decks/false_friends.csv, decks/pitch_accent.csv, decks/v2_word_order.csv,
+    decks/numbers.csv, decks/directions.csv (if present)
   - content/units/units.json and referenced unit CSVs (if present)
   - content/placement.csv (if present)
 
@@ -148,6 +149,52 @@ def load_decks(decks_dir: Path) -> dict[str, dict[str, Any]]:
             "title_en": "V2 Word Order",
             "title_nb": "V2-ordstilling",
             "description_en": "Build Norwegian sentences with the verb in second position by tapping chunks in order.",
+            "items": items,
+        }
+
+    # Simple vocabulary flashcards: Norwegian, English, optional note and example.
+    vocab_decks = [
+        (
+            "numbers",
+            "numbers.csv",
+            "Numbers",
+            "Tall",
+            "Numbers from 0 to a million, ordinals, dates, clock times, prices and phone numbers.",
+        ),
+        (
+            "directions",
+            "directions.csv",
+            "Basic Directions",
+            "Retninger",
+            "Left and right, up and down, in and out, positions, places and compass points.",
+        ),
+    ]
+    for deck_id, file_name, title_en, title_nb, description_en in vocab_decks:
+        path = decks_dir / file_name
+        if not path.is_file():
+            continue
+        items = []
+        for r in read_csv_rows(path):
+            items.append(
+                {
+                    "id": r.get("id", ""),
+                    "type": "card",
+                    "deck": deck_id,
+                    "prompt_en": r.get("english", ""),
+                    "answer_nb": r.get("norwegian", ""),
+                    "note": r.get("note", ""),
+                    "example_nb": r.get("example_nb", ""),
+                    "example_en": r.get("example_en", ""),
+                    "audio_nb": r.get("norwegian", ""),
+                    "tags": split_tags(r.get("tags", "")),
+                }
+            )
+        decks[deck_id] = {
+            "id": deck_id,
+            "file": file_name,
+            "title_en": title_en,
+            "title_nb": title_nb,
+            "description_en": description_en,
             "items": items,
         }
 

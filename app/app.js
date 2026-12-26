@@ -398,7 +398,7 @@
   }
 
   function getDeckList() {
-    const order = ["false_friends", "pitch_accent", "v2_word_order"];
+    const order = ["false_friends", "pitch_accent", "v2_word_order", "numbers", "directions"];
     const out = [];
     for (const key of order) {
       if (DATA.decks && DATA.decks[key]) out.push(DATA.decks[key]);
@@ -1468,8 +1468,12 @@
   }
 
   // ---------- Card direction (EN -> NO, NO -> EN, Mixed) ----------
+  function isVocabDeckItem(item) {
+    return !!item && (item.deck === "numbers" || item.deck === "directions");
+  }
+
   function isDirectionItem(item) {
-    return !!item && item.type === "card" && (item.deck === "false_friends" || !item.deck);
+    return !!item && item.type === "card" && (item.deck === "false_friends" || isVocabDeckItem(item) || !item.deck);
   }
 
   function pickDirection() {
@@ -1495,6 +1499,15 @@
         '</div>' +
         (session && session.revealed ? '<span class="dir-hint">applies from the next card</span>' : '') +
       '</div>'
+    );
+  }
+
+  function renderDeckExample(item) {
+    if (!isVocabDeckItem(item) || !item.example_nb) return "";
+    return (
+      '<div class="example-box"><div><strong>' + escapeHtml(item.example_nb) + '</strong>' +
+      ' <button type="button" class="btn btn-secondary btn-sm" style="margin-left:8px;padding:3px 8px;" data-speak-inline="' + escapeHtml(item.example_nb) + '">▶</button></div>' +
+      '<div style="color:var(--ink-muted);">' + escapeHtml(item.example_en || "") + '</div></div>'
     );
   }
 
@@ -1732,6 +1745,7 @@
             '<div class="feedback-box">' +
               '<div class="feedback-title" style="font-size:1.2rem;">' + escapeHtml(item.prompt_en) + '</div>' +
               (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
+              renderDeckExample(item) +
             '</div>' +
             renderSelfGradeRow();
         }
@@ -1748,6 +1762,7 @@
               '<div class="feedback-title" style="font-size:1.2rem;">' + escapeHtml(item.answer_nb) + '</div>' +
               renderTranslation(item) +
               (item.note ? '<div class="feedback-note">' + escapeHtml(item.note) + '</div>' : '') +
+              renderDeckExample(item) +
             '</div>' +
             renderSelfGradeRow();
         }
