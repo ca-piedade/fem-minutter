@@ -1,0 +1,51 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u14-001,14,card,I would like to book a table for four.,Jeg vil gjerne bestille et bord til fire.,,,Jeg vil gjerne bestille et bord til fire.,"To book: å bestille, bestiller, bestilte, har bestilt.",scenario;bestille,
+u14-002,14,card,We have a reservation at seven.,Vi har bestilt bord klokka sju.,,,Vi har bestilt bord klokka sju.,'bestilt bord' means a table has been booked.,scenario;bestille,
+u14-003,14,listen,Listen. Choose the best reply.,Vi har bestilt bord.,Vi har bestilt bord.|Jeg har feber.|Toget er forsinket.,,Har dere bestilt bord?,The usual answer when the host asks if you have booked.,scenario;bestille,Har dere bestilt bord? = Have you booked a table? → Vi har bestilt bord. = We have a reservation.
+u14-004,14,card,Can we have the menu?,Kan vi få menyen?,,,Kan vi få menyen?,en meny becomes menyen: the menu.,scenario;bestille,
+u14-005,14,card,What do you recommend today?,Hva anbefaler du i dag?,,,Hva anbefaler du i dag?,,scenario;bestille,
+u14-006,14,card,I'll have the fish soup.,Jeg tar fiskesuppen.,,,Jeg tar fiskesuppen.,Ordering from the menu: Jeg tar ... (I'll have ...). en fiskesuppe becomes fiskesuppen.,scenario;bestille,
+u14-007,14,card,I'll have the salmon.,Jeg tar laksen.,,,Jeg tar laksen.,en laks becomes laksen: the salmon.,scenario;bestille,
+u14-008,14,order,Can we have the menu?,Kan vi få menyen?,,Kan|vi|få|menyen,Kan vi få menyen?,,scenario;bestille,Can we have the menu?
+u14-009,14,listen,Listen. What do you hear?,Jeg tar fiskesuppen.,Jeg tar fiskesuppen.|Jeg tar laksen.|Jeg tar regningen.,,Jeg tar fiskesuppen.,,scenario;bestille,I'll have the fish soup.
+u14-010,14,card,What is today's dish?,Hva er dagens rett?,,,Hva er dagens rett?,dagens rett: the dish of the day.,scenario;bestille,
+u14-011,14,choice,Which is correct? (I'll have the salmon.),Jeg tar laksen.,Jeg tar laksen.|Jeg laksen tar.|Tar jeg laksen?,,Jeg tar laksen.,The verb is in second position: Jeg tar ...,scenario;bestille,I'll have the salmon.
+u14-012,14,card,"A cup of tea, please.","En kopp te, takk.",,,"En kopp te, takk.",en kopp te: a cup of tea.,scenario;drikke,
+u14-013,14,card,What is in this dish?,Hva er i denne retten?,,,Hva er i denne retten?,en rett becomes retten: the dish.,scenario;rett,
+u14-014,14,listen,Listen. What do you hear?,Hva er i denne retten?,Hva er i denne retten?|Hva koster denne retten?|Hva er i denne suppen?,,Hva er i denne retten?,,scenario;rett,What is in this dish?
+u14-015,14,card,I am allergic to nuts.,Jeg er allergisk mot nøtter.,,,Jeg er allergisk mot nøtter.,"ei nøtt, nøtter: nuts. Allergic to: allergisk mot.",scenario;rett,
+u14-016,14,card,Does this dish contain gluten?,Inneholder denne retten gluten?,,,Inneholder denne retten gluten?,A yes/no question starts with the verb.,scenario;rett,
+u14-017,14,card,I can't eat gluten.,Jeg tåler ikke gluten.,,,Jeg tåler ikke gluten.,'tåle' means to tolerate. Also: Jeg spiser ikke gluten.,scenario;rett,
+u14-018,14,card,I am a vegetarian.,Jeg er vegetarianer.,,,Jeg er vegetarianer.,No 'en' before a role: Jeg er vegetarianer.,scenario;rett,
+u14-019,14,card,Do you have vegetarian dishes?,Har dere vegetariske retter?,,,Har dere vegetariske retter?,Plural: vegetariske retter.,scenario;rett,
+u14-020,14,order,What is in this dish?,Hva er i denne retten?,,Hva|er|i|denne retten,Hva er i denne retten?,,scenario;rett,What is in this dish?
+u14-021,14,listen,Listen. Choose the best reply.,"Nei, den er uten nøtter.","Ja, den har nøtter.|Nei, den er uten nøtter.|Jeg tar laksen.",,Inneholder denne retten nøtter?,A reassuring answer for someone with an allergy.,scenario;rett,"Inneholder denne retten nøtter? = Does this dish contain nuts? → Nei, den er uten nøtter. = No, it has no nuts."
+u14-022,14,card,Can we have coffee after the meal?,Kan vi få kaffe etter maten?,,,Kan vi få kaffe etter maten?,,scenario;drikke,
+u14-023,14,card,Can I have a glass of water?,Kan jeg få et glass vann?,,,Kan jeg få et glass vann?,et glass vann: a glass of water. No 'of' in Norwegian.,scenario;drikke,
+u14-024,14,card,Still or sparkling water?,Vann med eller uten kullsyre?,,,Vann med eller uten kullsyre?,Literally 'water with or without carbonation'.,scenario;drikke,
+u14-025,14,card,I would like still water.,Jeg vil gjerne ha vann uten kullsyre.,,,Jeg vil gjerne ha vann uten kullsyre.,Sparkling water is 'vann med kullsyre'.,scenario;drikke,
+u14-026,14,card,"A glass of orange juice, please.","Et glass appelsinjuice, takk.",,,"Et glass appelsinjuice, takk.",en appelsin: an orange.,scenario;drikke,
+u14-027,14,listen,Listen. What do you hear?,"Et glass appelsinjuice, takk.","Et glass eplejuice, takk.|Et glass appelsinjuice, takk.|Et glass melk, takk.",,"Et glass appelsinjuice, takk.",,scenario;drikke,"A glass of orange juice, please."
+u14-028,14,card,"A beer, please.","En øl, takk.",,,"En øl, takk.","When ordering, people say 'en øl'. 'et øl' is also correct.",scenario;drikke,
+u14-029,14,card,"A glass of red wine, please.","Et glass rødvin, takk.",,,"Et glass rødvin, takk.",White wine is hvitvin.,scenario;drikke,
+u14-030,14,card,Red wine or white wine?,Rødvin eller hvitvin?,,,Rødvin eller hvitvin?,,scenario;drikke,
+u14-031,14,card,I prefer white wine.,Jeg foretrekker hvitvin.,,,Jeg foretrekker hvitvin.,å foretrekke: to prefer.,scenario;drikke,
+u14-032,14,order,I prefer white wine.,Jeg foretrekker hvitvin.,,Jeg|foretrekker|hvitvin,Jeg foretrekker hvitvin.,,scenario;drikke,I prefer white wine.
+u14-033,14,card,With or without ice?,Med eller uten is?,,,Med eller uten is?,'is' means ice here. It can also mean ice cream.,scenario;drikke,
+u14-034,14,card,"Without ice, please.","Uten is, takk.",,,"Uten is, takk.",,scenario;drikke,
+u14-035,14,card,Can I have a soft drink?,Kan jeg få en brus?,,,Kan jeg få en brus?,en brus: a fizzy soft drink.,scenario;drikke,
+u14-036,14,listen,Listen. Choose the best reply.,Jeg vil gjerne ha vann uten kullsyre.,Jeg vil gjerne ha vann uten kullsyre.|Jeg tar laksen.|Vi betaler hver for oss.,,Vil du ha vann med eller uten kullsyre?,,scenario;drikke,Vil du ha vann med eller uten kullsyre? = Would you like still or sparkling water? → Jeg vil gjerne ha vann uten kullsyre. = I would like still water.
+u14-037,14,card,"A glass of milk, please.","Et glass melk, takk.",,,"Et glass melk, takk.",,scenario;drikke,
+u14-038,14,card,Can we pay together?,Kan vi betale sammen?,,,Kan vi betale sammen?,The opposite of paying separately: hver for oss.,scenario;betale,
+u14-039,14,card,Can we have the bill?,Kan vi få regningen?,,,Kan vi få regningen?,en regning becomes regningen: the bill.,scenario;betale,
+u14-040,14,card,We pay separately.,Vi betaler hver for oss.,,,Vi betaler hver for oss.,Literally 'we pay each for ourselves'.,scenario;betale,
+u14-041,14,card,Can I pay by card?,Kan jeg betale med kort?,,,Kan jeg betale med kort?,'med kort': by card.,scenario;betale,
+u14-042,14,card,Is the tip included?,Er tipset inkludert?,,,Er tipset inkludert?,et tips becomes tipset: the tip.,scenario;betale,
+u14-043,14,choice,Which is correct? (Can we have the menu?),Kan vi få menyen?,Kan vi få menyen?|Kan vi menyen få?|Vi kan få menyen?,,Kan vi få menyen?,In a question with 'kan' the verb comes first.,scenario;bestille;check,Can we have the menu?
+u14-044,14,listen,Listen. Choose the best reply.,Jeg tar laksen.,Jeg tar laksen.|Jeg har feber.|Ha det bra.,,Hva vil dere bestille?,A natural reply when the waiter takes your order.,scenario;bestille;check,Hva vil dere bestille? = What would you like to order? → Jeg tar laksen. = I'll have the salmon.
+u14-045,14,listen,Listen. Choose the best reply.,Jeg foretrekker hvitvin.,Jeg foretrekker hvitvin.|Jeg er vegetarianer.|Kan vi få regningen?,,Vil du ha rødvin eller hvitvin?,,scenario;drikke;check,Vil du ha rødvin eller hvitvin? = Would you like red wine or white wine? → Jeg foretrekker hvitvin. = I prefer white wine.
+u14-046,14,order,What is in this dish?,Hva er i denne retten?,,Hva|er|i|denne retten,Hva er i denne retten?,,scenario;rett;check,What is in this dish?
+u14-047,14,order,I am allergic to nuts.,Jeg er allergisk mot nøtter.,,Jeg|er|allergisk|mot|nøtter,Jeg er allergisk mot nøtter.,,scenario;rett;check,I am allergic to nuts.
+u14-048,14,order,Can we have the bill?,Kan vi få regningen?,,Kan|vi|få|regningen,Kan vi få regningen?,,scenario;betale;check,Can we have the bill?
+u14-049,14,choice,Which is correct? (We pay separately.),Vi betaler hver for oss.,Vi betaler hver for oss.|Vi hver betaler for oss.|Betaler vi hver for oss?,,Vi betaler hver for oss.,The verb is in second position.,scenario;betale;check,We pay separately.
+u14-050,14,order,I prefer white wine.,Jeg foretrekker hvitvin.,,Jeg|foretrekker|hvitvin,Jeg foretrekker hvitvin.,,scenario;drikke;check,I prefer white wine.

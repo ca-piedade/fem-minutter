@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 26 December 2026 (Lisbon time). Added Unit 13, Meeting people (50 items; total 965 items across units, placement and side decks).
+Last updated: 26 December 2026 (Lisbon time). Added Unit 14, Restaurant, food & drinks (50 items; total 1015 items across units, placement and side decks).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -21,9 +21,13 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] 11. Linked sentences (65 items)
 - [x] 12. Everyday scenarios: café, shop, transport, small talk at work, phone, doctor (50 items)
 - [x] 13. Meeting people: greeting someone new, where you are from and live, asking about the other person, family (50 items)
+- [x] 14. Restaurant, food & drinks: booking a table and ordering, dish contents and allergies, drinks and preferences, the bill and paying (50 items)
 - [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
 
 ## Scenario units (26 Dec 2026)
+
+- [x] Added Unit 14, Restaurant, food & drinks (50 items: 42 practice + 8 check; 32 cards, 8 listen incl. 5 reply drills, 3 choice, 7 order). Sub-scenarios: booking a table and ordering food (13), dish contents and allergies (11), drinks and preferences (19), the bill and paying (7). Passing the Unit 13 check (6/8) unlocks it.
+- [x] Rebuilt `app/fem-minutter.html` and `app/version.json`; both validators pass and headless Chrome shows 0 console errors.
 
 - [x] Added Unit 13, Meeting people (50 items: 42 practice + 8 check; 30 cards, 9 listen incl. 4 reply drills, 3 choice, 8 order). Sub-scenarios: greeting someone new and introducing yourself (13), where you are from and where you live (14), asking about the other person (11), family (12). Passing the Unit 12 check (6/8) unlocks it.
 - [x] Made the app and validators work for any number of units: the friends leaderboard shows units completed out of the real unit count (was /12), and `tools/validate_content.py` no longer expects exactly 12 units and no longer requires placement items for units after the last one the placement test covers.
@@ -91,7 +95,7 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 ## Backlog / feedback
 
 - (No open user-reported issues as of 25 December 2026.)
-- Next candidates: more scenario units after Unit 13 (restaurant and food; work, hobbies, routine and plans) and deepen Units 1 and 2 (50 items each).
+- Next candidates: more scenario units after Unit 14 (supermarket and market; work, hobbies, routine, plans and weather; pets) and deepen Units 1 and 2 (50 items each).
 
 ## Running card totals
 
@@ -100,9 +104,10 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 | Units 1 to 6 | 358 |
 | Units 7 to 12 | 381 |
 | Unit 13 | 50 |
+| Unit 14 | 50 |
 | Placement | 26 |
 | Side decks | 150 |
-| **Total** | **965** |
+| **Total** | **1015** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 

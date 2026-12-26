@@ -133,5 +133,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 14,
+    "slug": "restaurant_food_drinks",
+    "title_en": "Restaurant, food & drinks",
+    "title_nb": "På restaurant",
+    "file": "u14_restaurant_food_drinks.csv",
+    "goal_en": "Book a table and order food, ask what a dish contains and explain allergies, order drinks and say what you prefer, and ask for the bill and pay.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]
