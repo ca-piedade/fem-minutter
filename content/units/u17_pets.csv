@@ -1,0 +1,51 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u17-001,17,card,Do you have a pet?,Har du kjæledyr?,,,Har du kjæledyr?,et kjæledyr: a pet. The plural is also kjæledyr.,scenario;pet,
+u17-002,17,card,I have a dog.,Jeg har en hund.,,,Jeg har en hund.,en hund: a dog.,scenario;pet,
+u17-003,17,card,I have a cat.,Jeg har en katt.,,,Jeg har en katt.,en katt (or ei katt): a cat.,scenario;pet,
+u17-004,17,listen,Listen. What do you hear?,Jeg har en hund.,Jeg har en hund.|Jeg har en katt.|Vi har en kanin.,,Jeg har en hund.,,scenario;pet,I have a dog.
+u17-005,17,card,We have a rabbit.,Vi har en kanin.,,,Vi har en kanin.,en kanin: a rabbit.,scenario;pet,
+u17-006,17,card,My daughter has a bird.,Datteren min har en fugl.,,,Datteren min har en fugl.,en fugl: a bird. ei datter becomes datteren.,scenario;pet,
+u17-007,17,card,She is called Luna.,Hun heter Luna.,,,Hun heter Luna.,å hete: to be called.,scenario;pet,
+u17-008,17,listen,Listen. Choose the best reply.,"Ja, jeg har en katt.","Ja, jeg har en katt.|Nei, toget er forsinket.|Jeg tar laksen.",,Har du kjæledyr?,,scenario;pet,"Har du kjæledyr? = Do you have a pet? → Ja, jeg har en katt. = Yes, I have a cat."
+u17-009,17,card,He is three years old.,Han er tre år.,,,Han er tre år.,tre år: three years (old). Norwegian does not add a word for 'old' here.,scenario;pet,
+u17-010,17,card,My dog is big and brown.,Hunden min er stor og brun.,,,Hunden min er stor og brun.,"en hund becomes hunden. With en words the adjectives end in a consonant: stor, brun.",scenario;pet,
+u17-011,17,order,I have a cat.,Jeg har en katt.,,Jeg|har|en katt,Jeg har en katt.,,scenario;pet,I have a cat.
+u17-012,17,card,The dog needs food and water.,Hunden trenger fôr og vann.,,,Hunden trenger fôr og vann.,et fôr: animal feed. et vann: water. trenger + noun takes no å.,scenario;care,
+u17-013,17,card,I give the cat food every morning.,Jeg gir katten fôr hver morgen.,,,Jeg gir katten fôr hver morgen.,å gi: to give. en katt becomes katten.,scenario;care,
+u17-014,17,listen,Listen. What do you hear?,Jeg gir katten fôr hver morgen.,Jeg gir katten fôr hver morgen.|Jeg børster hunden etter turen.|Jeg bytter vann hver dag.,,Jeg gir katten fôr hver morgen.,,scenario;care,I give the cat food every morning.
+u17-015,17,card,I change the water every day.,Jeg bytter vann hver dag.,,,Jeg bytter vann hver dag.,å bytte: to change.,scenario;care,
+u17-016,17,card,I brush the dog after the walk.,Jeg børster hunden etter turen.,,,Jeg børster hunden etter turen.,å børste: to brush. en tur becomes turen.,scenario;care,
+u17-017,17,card,Where can I buy dog food?,Hvor kan jeg kjøpe hundefôr?,,,Hvor kan jeg kjøpe hundefôr?,et fôr: animal feed. hundefôr: dog food.,scenario;care,
+u17-018,17,order,I give the cat food every morning.,Jeg gir katten fôr hver morgen.,,Jeg|gir|katten fôr|hver morgen,Jeg gir katten fôr hver morgen.,,scenario;care,I give the cat food every morning.
+u17-019,17,card,Can you feed the rabbit tonight?,Kan du gi kaninen fôr i kveld?,,,Kan du gi kaninen fôr i kveld?,en kanin becomes kaninen. i kveld: tonight.,scenario;care,
+u17-020,17,choice,Which is correct? (The dog needs food and water.),Hunden trenger fôr og vann.,Hunden trenger fôr og vann.|Hunden trenger å fôr og vann.|Hunden fôr og vann trenger.,,Hunden trenger fôr og vann.,trenger + noun takes no å.,scenario;care,The dog needs food and water.
+u17-021,17,card,I walk the dog every evening.,Jeg lufter hunden hver kveld.,,,Jeg lufter hunden hver kveld.,å lufte hunden: to walk the dog.,scenario;walk,
+u17-022,17,card,The dog must be on a leash.,Hunden må være i bånd.,,,Hunden må være i bånd.,et bånd: a leash. i bånd: on a leash.,scenario;walk,
+u17-023,17,listen,Listen. Choose the best reply.,"Ja, han er veldig snill.","Ja, han er veldig snill.|Nei, jeg har feber.|Brødet er bakerst i butikken.",,Kan jeg klappe hunden din?,,scenario;walk,"Kan jeg klappe hunden din? = Can I pet your dog? → Ja, han er veldig snill. = Yes, he is very friendly."
+u17-024,17,card,Can I pet your dog?,Kan jeg klappe hunden din?,,,Kan jeg klappe hunden din?,å klappe: to pet or stroke.,scenario;walk,
+u17-025,17,card,We go for a walk in the park with the dog.,Vi går en tur i parken med hunden.,,,Vi går en tur i parken med hunden.,å gå en tur: to go for a walk. en park becomes parken.,scenario;walk,
+u17-026,17,card,The dog pulls on the leash.,Hunden drar i båndet.,,,Hunden drar i båndet.,å dra i: to pull on. et bånd becomes båndet.,scenario;walk,
+u17-027,17,order,I walk the dog every evening.,Jeg lufter hunden hver kveld.,,Jeg|lufter|hunden|hver kveld,Jeg lufter hunden hver kveld.,,scenario;walk,I walk the dog every evening.
+u17-028,17,card,Is your dog on a leash?,Er hunden din i bånd?,,,Er hunden din i bånd?,A yes/no question starts with the verb.,scenario;walk,
+u17-029,17,listen,Listen. What do you hear?,Hunden må være i bånd.,Hunden må være i bånd.|Hunden drar i båndet.|Er hunden din i bånd?,,Hunden må være i bånd.,,scenario;walk,The dog must be on a leash.
+u17-030,17,card,After the walk the dog is tired.,Etter turen er hunden trøtt.,,,Etter turen er hunden trøtt.,"Fronted phrase, so the verb comes before hunden.",scenario;walk,
+u17-031,17,card,My cat is sick.,Katten min er syk.,,,Katten min er syk.,syk: sick.,scenario;vet,
+u17-032,17,card,I have an appointment with the vet.,Jeg har en time hos dyrlegen.,,,Jeg har en time hos dyrlegen.,en dyrlege becomes dyrlegen: the vet. en time: an appointment.,scenario;vet,
+u17-033,17,listen,Listen. Choose the best reply.,Katten min er syk.,"Katten min er syk.|Ja, lørdag passer meg fint.|Melken står i kjøleskapet.",,Hva er galt med katten?,,scenario;vet,Hva er galt med katten? = What is wrong with the cat? → Katten min er syk. = My cat is sick.
+u17-034,17,card,The dog needs a vaccine.,Hunden må få en vaksine.,,,Hunden må få en vaksine.,en vaksine: a vaccine. å få: to get.,scenario;vet,
+u17-035,17,card,The vet examines the rabbit.,Dyrlegen undersøker kaninen.,,,Dyrlegen undersøker kaninen.,å undersøke: to examine.,scenario;vet,
+u17-036,17,card,When can I pick up the cat?,Når kan jeg hente katten?,,,Når kan jeg hente katten?,å hente: to pick up or fetch.,scenario;vet,
+u17-037,17,order,My cat is sick.,Katten min er syk.,,Katten min|er|syk,Katten min er syk.,,scenario;vet,My cat is sick.
+u17-038,17,card,The bird has not eaten today.,Fuglen har ikke spist i dag.,,,Fuglen har ikke spist i dag.,en fugl becomes fuglen. ikke comes after har.,scenario;vet,
+u17-039,17,choice,Which is correct? (I have an appointment with the vet.),Jeg har en time hos dyrlegen.,Jeg har en time hos dyrlegen.|Jeg har en time hos dyrlegeen.|Jeg har en time hos en dyrlegen.,,Jeg har en time hos dyrlegen.,"en dyrlege becomes dyrlegen, not dyrlegeen.",scenario;vet,I have an appointment with the vet.
+u17-040,17,card,My dog is very friendly.,Hunden min er veldig vennlig.,,,Hunden min er veldig vennlig.,vennlig: friendly.,scenario;talk,
+u17-041,17,card,My dog can do a trick.,Hunden min kan gjøre et triks.,,,Hunden min kan gjøre et triks.,et triks: a trick. å gjøre et triks: to do a trick.,scenario;talk,
+u17-042,17,card,Can you look after my cat while I am away?,Kan du passe katten min mens jeg er borte?,,,Kan du passe katten min mens jeg er borte?,å passe: to look after. mens: while. borte: away.,scenario;talk,
+u17-043,17,choice,Which is correct? (After the walk the dog is tired.),Etter turen er hunden trøtt.,Etter turen er hunden trøtt.|Etter turen hunden er trøtt.|Etter turen er trøtt hunden.,,Etter turen er hunden trøtt.,"Fronted phrase, so the verb comes second.",scenario;walk;check,After the walk the dog is tired.
+u17-044,17,listen,Listen. Choose the best reply.,"Ja, jeg kan passe hunden din i helga.","Ja, jeg kan passe hunden din i helga.|Nei, jeg har feber.|Hvor er torget?",,Kan du passe hunden min i helga?,,scenario;talk;check,"Kan du passe hunden min i helga? = Can you look after my dog this weekend? → Ja, jeg kan passe hunden din i helga. = Yes, I can look after your dog this weekend."
+u17-045,17,order,She is called Luna.,Hun heter Luna.,,Hun|heter|Luna,Hun heter Luna.,,scenario;pet;check,She is called Luna.
+u17-046,17,listen,Listen. Choose the best reply.,"Ja, han er alltid i bånd.","Ja, han er alltid i bånd.|Jeg har feber.|Jeg tar laksen.",,Er hunden din i bånd?,,scenario;walk;check,"Er hunden din i bånd? = Is your dog on a leash? → Ja, han er alltid i bånd. = Yes, he is always on a leash."
+u17-047,17,order,The dog must be on a leash.,Hunden må være i bånd.,,Hunden|må|være|i bånd,Hunden må være i bånd.,,scenario;walk;check,The dog must be on a leash.
+u17-048,17,order,Can you look after my cat while I am away?,Kan du passe katten min mens jeg er borte?,,Kan|du|passe|katten min|mens jeg er borte,Kan du passe katten min mens jeg er borte?,,scenario;talk;check,Can you look after my cat while I am away?
+u17-049,17,order,The vet examines the rabbit.,Dyrlegen undersøker kaninen.,,Dyrlegen|undersøker|kaninen,Dyrlegen undersøker kaninen.,,scenario;vet;check,The vet examines the rabbit.
+u17-050,17,choice,Which is correct? (Can you look after my cat while I am away?),Kan du passe katten min mens jeg er borte?,Kan du passe katten min mens jeg er borte?|Du kan passe katten min mens jeg er borte?|Kan passe du katten min mens jeg er borte?,,Kan du passe katten min mens jeg er borte?,A yes/no question starts with the verb.,scenario;talk;check,Can you look after my cat while I am away?
