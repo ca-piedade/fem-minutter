@@ -5,7 +5,7 @@ Build the self-contained offline Fem minutter HTML app.
 Reads:
   - app/template.html, app/style.css, app/app.js
   - decks/false_friends.csv, decks/pitch_accent.csv, decks/v2_word_order.csv,
-    decks/numbers.csv, decks/directions.csv (if present)
+    decks/numbers.csv, decks/directions.csv, decks/calendar.csv (if present)
   - content/units/units.json and referenced unit CSVs (if present)
   - content/placement.csv (if present)
 
@@ -167,6 +167,13 @@ def load_decks(decks_dir: Path) -> dict[str, dict[str, Any]]:
             "Basic Directions",
             "Retninger",
             "Left and right, up and down, in and out, positions, places and compass points.",
+        ),
+        (
+            "calendar",
+            "calendar.csv",
+            "Days, Months, Seasons & Holidays",
+            "Dager, måneder, årstider og helligdager",
+            "Days of the week, months, seasons and Norwegian public holidays, with useful phrases.",
         ),
     ]
     for deck_id, file_name, title_en, title_nb, description_en in vocab_decks:

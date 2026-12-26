@@ -398,7 +398,7 @@
   }
 
   function getDeckList() {
-    const order = ["false_friends", "pitch_accent", "v2_word_order", "numbers", "directions"];
+    const order = ["false_friends", "pitch_accent", "v2_word_order", "numbers", "directions", "calendar"];
     const out = [];
     for (const key of order) {
       if (DATA.decks && DATA.decks[key]) out.push(DATA.decks[key]);
@@ -1474,7 +1474,7 @@
 
   // ---------- Card direction (EN -> NO, NO -> EN, Mixed) ----------
   function isVocabDeckItem(item) {
-    return !!item && (item.deck === "numbers" || item.deck === "directions");
+    return !!item && (item.deck === "numbers" || item.deck === "directions" || item.deck === "calendar");
   }
 
   function isDirectionItem(item) {

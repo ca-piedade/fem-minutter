@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the starter decks and the vocabulary decks (numbers, directions). Standard library only.
+"""Validate the starter decks and the vocabulary decks (numbers, directions, calendar). Standard library only.
 
 Usage: python3 tools/validate_decks.py [decks_dir]
 Checks: header columns, 50 rows, unique ids, no empty required fields,
@@ -31,12 +31,13 @@ DECKS = {
 }
 EXPECTED_ROWS = 50
 
-# Simple vocabulary decks (numbers, directions): same columns, flexible size.
+# Simple vocabulary decks (numbers, directions, calendar): same columns, flexible size.
 VOCAB_HEADER = ["id", "norwegian", "english", "note", "example_nb", "example_en", "tags"]
 VOCAB_REQUIRED = ["id", "norwegian", "english", "example_nb", "example_en", "tags"]
 VOCAB_DECKS = {
     "numbers.csv": (50, 60),
     "directions.csv": (40, 50),
+    "calendar.csv": (50, 70),
 }
 
 

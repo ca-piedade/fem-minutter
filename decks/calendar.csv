@@ -1,0 +1,71 @@
+id,norwegian,english,note,example_nb,example_en,tags
+ca01,mandag,Monday,Days of the week are written with a small letter in Norwegian.,Jeg begynner på jobb på mandag.,I start work on Monday.,days
+ca02,tirsdag,Tuesday,"Small letter, like all days of the week.",Vi har norskkurs på tirsdag.,We have Norwegian class on Tuesday.,days
+ca03,onsdag,Wednesday,"The d is silent: it is pronounced roughly like ""ons-da"".",Butikken stenger tidlig på onsdag.,The shop closes early on Wednesday.,days
+ca04,torsdag,Thursday,"Small letter, like all days of the week.",Torsdag er jeg hjemme.,On Thursday I am at home.,days
+ca05,fredag,Friday,"Small letter, like all days of the week.",På fredag går vi på kino.,On Friday we are going to the cinema.,days
+ca06,lørdag,Saturday,Lørdag and søndag make up the weekend (helgen).,Vi handler mat på lørdag.,We buy food on Saturday.,days
+ca07,søndag,Sunday,Sundays are public holidays (helligdager) in Norway.,Mange butikker er stengt på søndag.,Many shops are closed on Sunday.,days
+ca08,i dag,today,Written as two words.,I dag er det mandag.,Today is Monday.,days;relative
+ca09,i går,yesterday,Written as two words. The verb is in the past tense.,I går var det søndag.,Yesterday was Sunday.,days;relative
+ca10,i morgen,tomorrow,Two words. Morgen alone means morning: i morgen tidlig = tomorrow morning.,I morgen er det tirsdag.,Tomorrow is Tuesday.,days;relative
+ca11,i overmorgen,the day after tomorrow,One word after i.,Vi reiser til Bergen i overmorgen.,We are travelling to Bergen the day after tomorrow.,days;relative
+ca12,på mandag,on Monday,Use på before a day of the week.,På mandag har jeg fri.,On Monday I have the day off.,days;phrase
+ca13,på mandager,on Mondays,Plural mandager: something that happens every Monday.,På mandager trener jeg.,On Mondays I exercise.,days;phrase
+ca14,helg,weekend,en helg – helgen (also helga). God helg! = Have a nice weekend!,Hva skal du gjøre i helgen?,What are you doing at the weekend?,days;weekend
+ca15,helgen,the weekend,Definite form of helg. At the weekend = i helgen.,I helgen skal vi besøke bestemor.,At the weekend we are going to visit Grandma.,days;weekend
+ca16,ukedag,weekday (day of the week),en ukedag – ukedagen – ukedager. Mandag is the first ukedag.,Hvilken ukedag er det i dag?,What day of the week is it today?,days
+ca17,hverdag,weekday; everyday life,"en hverdag. The working days, as opposed to the weekend.",I hverdagen står jeg opp klokka sju.,On weekdays I get up at seven o'clock.,days
+ca18,uke,week,ei uke – uka – uker. Neste uke = next week.,Det er sju dager i en uke.,There are seven days in a week.,days
+ca19,januar,January,Months are written with a small letter in Norwegian.,Januar er årets første måned.,January is the first month of the year.,months
+ca20,februar,February,"Small letter, like all months.",Februar er den korteste måneden.,February is the shortest month.,months
+ca21,mars,March,"Small letter, like all months.",Våren begynner i mars.,Spring begins in March.,months
+ca22,april,April,"Small letter, like all months.",Påsken er ofte i april.,Easter is often in April.,months
+ca23,mai,May,Small letter. 1. mai and 17. mai are holidays in May.,I mai er det ofte fint vær.,In May the weather is often fine.,months
+ca24,juni,June,"Small letter, like all months.",Sommeren begynner i juni.,Summer begins in June.,months
+ca25,juli,July,Small letter. Many Norwegians have their summer holiday in July.,I juli har mange ferie.,In July many people are on holiday.,months
+ca26,august,August,Small letter. The school year starts in August.,Skolen begynner i august.,School starts in August.,months
+ca27,september,September,"Small letter, like all months.",Høsten begynner i september.,Autumn begins in September.,months
+ca28,oktober,October,"Small letter, like all months.",I oktober blir det kaldere.,In October it gets colder.,months
+ca29,november,November,"Small letter, like all months.",November er ofte mørk og våt.,November is often dark and wet.,months
+ca30,desember,December,Small letter. Christmas is in December.,Julen er i desember.,Christmas is in December.,months
+ca31,i januar,in January,Use i before a month.,Jeg flyttet til Oslo i januar.,I moved to Oslo in January.,months;phrase
+ca32,måned,month,en måned – måneden – måneder.,Det er tolv måneder i et år.,There are twelve months in a year.,months
+ca33,vår,spring,en vår – våren. Vår also means our.,Våren kommer i mars eller april.,Spring comes in March or April.,seasons
+ca34,sommer,summer,en sommer – sommeren.,Sommeren i Norge er lys.,Summer in Norway is bright.,seasons
+ca35,høst,"autumn, fall",en høst – høsten.,Bladene faller om høsten.,The leaves fall in autumn.,seasons
+ca36,vinter,winter,en vinter – vinteren.,Vinteren er lang og kald.,The winter is long and cold.,seasons
+ca37,om våren,in (the) spring,"Om + definite season = every year, in general.",Om våren blir dagene lengre.,In spring the days get longer.,seasons;phrase
+ca38,om sommeren,in (the) summer,"Om + definite season = every summer, in general.",Om sommeren bader vi i sjøen.,In summer we swim in the sea.,seasons;phrase
+ca39,om høsten,in (the) autumn,"Om + definite season = every autumn, in general.",Om høsten regner det mye.,In autumn it rains a lot.,seasons;phrase
+ca40,om vinteren,in (the) winter,"Om + definite season = every winter, in general.",Om vinteren går vi på ski.,In winter we go skiing.,seasons;phrase
+ca41,i sommer,this summer,I sommer = this summer (coming or just past). Compare om sommeren = summers in general.,I sommer skal vi til Lofoten.,This summer we are going to Lofoten.,seasons;phrase
+ca42,i vinter,this winter,I vinter = this winter. Compare om vinteren = winters in general.,I vinter har det snødd mye.,This winter it has snowed a lot.,seasons;phrase
+ca43,årstid,season,ei årstid – årstida – årstider. There are fire årstider.,Hvilken årstid liker du best?,Which season do you like best?,seasons
+ca44,nyttårsdag,New Year's Day,1 January. An official public holiday. Also called første nyttårsdag.,Nyttårsdag er den første januar.,New Year's Day is the first of January.,holidays
+ca45,skjærtorsdag,Maundy Thursday,The Thursday before Easter Sunday. An official public holiday.,Skjærtorsdag er torsdagen før påske.,Maundy Thursday is the Thursday before Easter.,holidays;easter
+ca46,langfredag,Good Friday,The Friday before Easter Sunday. An official public holiday.,Mange har fri på langfredag.,Many people have the day off on Good Friday.,holidays;easter
+ca47,første påskedag,Easter Sunday,The Sunday of Easter. An official public holiday.,Første påskedag er alltid en søndag.,Easter Sunday is always a Sunday.,holidays;easter
+ca48,påskedag,Easter Sunday,Short form of første påskedag.,Vi spiser lammestek på påskedag.,We eat roast lamb on Easter Sunday.,holidays;easter
+ca49,andre påskedag,Easter Monday,The Monday after Easter Sunday. An official public holiday. The law writes annen påskedag.,Andre påskedag er dagen etter første påskedag.,Easter Monday is the day after Easter Sunday.,holidays;easter
+ca50,Kristi himmelfartsdag,Ascension Day,The sixth Thursday after Easter Sunday. An official public holiday. Kristi keeps a capital K.,Kristi himmelfartsdag er alltid en torsdag.,Ascension Day is always a Thursday.,holidays
+ca51,første pinsedag,"Whit Sunday, Pentecost",The seventh Sunday after Easter Sunday. An official public holiday.,Første pinsedag er alltid en søndag.,Whit Sunday is always a Sunday.,holidays;pentecost
+ca52,pinsedag,"Whit Sunday, Pentecost",Short form of første pinsedag.,Pinsedag er en søndag.,Whit Sunday is a Sunday.,holidays;pentecost
+ca53,andre pinsedag,Whit Monday,The Monday after Whit Sunday. An official public holiday. The law writes annen pinsedag.,Andre pinsedag er en fridag for mange.,Whit Monday is a day off for many people.,holidays;pentecost
+ca54,arbeidernes dag,"Labour Day, Workers' Day","1 May. A public holiday (høytidsdag), like 17 May.",Arbeidernes dag feires den første mai.,Labour Day is celebrated on the first of May.,holidays;may
+ca55,1. mai,"1 May, Labour Day",Read as første mai. A public holiday (høytidsdag).,Det er tog i gatene 1. mai.,There are parades in the streets on 1 May.,holidays;may
+ca56,grunnlovsdag,Constitution Day,"17 May, Norway's national day. A public holiday (høytidsdag).",Grunnlovsdagen er den syttende mai.,Constitution Day is the seventeenth of May.,holidays;may
+ca57,17. mai,"17 May, Constitution Day",Read as syttende mai. Children walk in parades and people wear bunad.,Vi ser på barnetoget 17. mai.,We watch the children's parade on 17 May.,holidays;may
+ca58,nasjonaldagen,the national day,Norway's national day is 17 May.,Nasjonaldagen feires med tog og flagg.,The national day is celebrated with parades and flags.,holidays;may
+ca59,julaften,Christmas Eve,"24 December. Not an official public holiday, but widely observed; many people finish work early.",Vi spiser julemiddag på julaften.,We eat Christmas dinner on Christmas Eve.,holidays;christmas
+ca60,første juledag,Christmas Day,25 December. An official public holiday.,Første juledag er den tjuefemte desember.,Christmas Day is the twenty-fifth of December.,holidays;christmas
+ca61,andre juledag,"Boxing Day, the second day of Christmas",26 December. An official public holiday in Norway. The law writes annen juledag.,Andre juledag er den tjuesjette desember.,Boxing Day is the twenty-sixth of December.,holidays;christmas
+ca62,nyttårsaften,New Year's Eve,"31 December. Not an official public holiday, but widely observed.",På nyttårsaften ser vi på fyrverkeri.,On New Year's Eve we watch fireworks.,holidays
+ca63,påske,Easter,en påske – påsken. God påske! = Happy Easter!,I påsken drar mange på fjellet.,At Easter many people go to the mountains.,holidays;easter
+ca64,pinse,"Whitsun, Pentecost",en pinse – pinsen.,Pinsen er i mai eller juni.,Whitsun is in May or June.,holidays;pentecost
+ca65,jul,Christmas,en jul – julen (also jula).,Vi pynter juletreet før jul.,We decorate the Christmas tree before Christmas.,holidays;christmas
+ca66,fridag,day off,en fridag – fridagen – fridager.,Fredag er fridagen min.,Friday is my day off.,holidays;related
+ca67,helligdag,public holiday,en helligdag – helligdagen – helligdager.,Første juledag er en helligdag.,Christmas Day is a public holiday.,holidays;related
+ca68,God jul,Merry Christmas,A greeting used before and during Christmas.,God jul og godt nytt år!,Merry Christmas and a happy New Year!,holidays;greeting
+ca69,Godt nytt år,Happy New Year,"Neuter godt, because et år.","Godt nytt år, alle sammen!","Happy New Year, everyone!",holidays;greeting
+ca70,Gratulerer med dagen,Happy birthday; congratulations on the day,"Said on birthdays, and also on 17 May to congratulate Norway.","Gratulerer med dagen, bestemor!","Happy birthday, Grandma!",holidays;greeting

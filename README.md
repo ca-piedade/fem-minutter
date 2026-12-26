@@ -39,7 +39,7 @@ Prefer offline? Download [`app/fem-minutter.html`](app/fem-minutter.html) (click
 - Each unit ends with a short quick check; pass it to unlock the next unit.
 - **Vocabulary:** each unlocked unit on the Path has a **Vocabulary** button next to Practice. It opens a list of the unit's new Norwegian words and phrases with English, notes, and a ▶ button to hear each one.
 - **Placement test** with an "I don't know" button, or start from scratch as a complete beginner.
-- **Side practice decks:** false friends (*gift*, *fart*, *rar*, *eventuelt*, *aktuell*…), pitch accent, V2 word order, numbers, and basic directions.
+- **Side practice decks:** false friends (*gift*, *fart*, *rar*, *eventuelt*, *aktuell*…), pitch accent, V2 word order, numbers, basic directions, and days, months, seasons & Norwegian holidays (6 decks).
 - **5-minute sessions** with spaced repetition (a simple SM-2-style scheduler: items you miss come back sooner).
 - Exercise types: flashcards (Again / Good / Easy), listening, multiple choice, and word ordering.
 - **Audio** through your browser's Norwegian voice, at 3 speeds.
