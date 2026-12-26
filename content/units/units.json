@@ -155,5 +155,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 16,
+    "slug": "me_my_life",
+    "title_en": "Me & my life",
+    "title_nb": "Meg og livet mitt",
+    "file": "u16_me_my_life.csv",
+    "goal_en": "Talk about your job and work life, your hobbies and free time, and your daily routine, make plans and invite someone, and talk about the weather and the seasons when making plans.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]
