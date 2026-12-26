@@ -1,0 +1,51 @@
+id,unit,type,prompt_en,answer_nb,options,chunks,audio_nb,note,tags,translation_en
+u15-001,15,card,Where can I find the milk?,Hvor finner jeg melken?,,,Hvor finner jeg melken?,en melk becomes melken: the milk.,scenario;finne,
+u15-002,15,card,Where can I find the bread?,Hvor finner jeg brødet?,,,Hvor finner jeg brødet?,et brød becomes brødet: the bread.,scenario;finne,
+u15-003,15,listen,Listen. What do you hear?,Hvor finner jeg melken?,Hvor finner jeg melken?|Hvor finner jeg brødet?|Hvor finner jeg osten?,,Hvor finner jeg melken?,,scenario;finne,Where can I find the milk?
+u15-004,15,card,"Excuse me, where are the eggs?","Unnskyld, hvor er eggene?",,,"Unnskyld, hvor er eggene?","et egg, eggene: the eggs.",scenario;finne,
+u15-005,15,card,The milk is in the fridge.,Melken står i kjøleskapet.,,,Melken står i kjøleskapet.,et kjøleskap becomes kjøleskapet: the fridge.,scenario;finne,
+u15-006,15,card,The bread is at the back of the shop.,Brødet er bakerst i butikken.,,,Brødet er bakerst i butikken.,en butikk becomes butikken: the shop. bakerst: at the back.,scenario;finne,
+u15-007,15,order,Where can I find the milk?,Hvor finner jeg melken?,,Hvor|finner|jeg|melken,Hvor finner jeg melken?,,scenario;finne,Where can I find the milk?
+u15-008,15,listen,Listen. Choose the best reply.,Brødet er bakerst i butikken.,Brødet er bakerst i butikken.|Jeg har feber.|Toget er forsinket.,,Hvor finner jeg brødet?,,scenario;finne,Hvor finner jeg brødet? = Where can I find the bread? → Brødet er bakerst i butikken. = The bread is at the back of the shop.
+u15-009,15,card,I am looking for the rice.,Jeg leter etter risen.,,,Jeg leter etter risen.,å lete etter: to look for. en ris becomes risen.,scenario;finne,
+u15-010,15,card,Do you have oat milk?,Har dere havremelk?,,,Har dere havremelk?,havre: oats.,scenario;finne,
+u15-011,15,card,I would like a kilo of potatoes.,Jeg vil gjerne ha en kilo poteter.,,,Jeg vil gjerne ha en kilo poteter.,"en potet, poteter: potatoes.",scenario;mengde,
+u15-012,15,card,"Half a kilo of tomatoes, please.","Et halvt kilo tomater, takk.",,,"Et halvt kilo tomater, takk.","et kilo is neuter, so et halvt kilo.",scenario;mengde,
+u15-013,15,card,"Half a dozen eggs, please.","Et halvt dusin egg, takk.",,,"Et halvt dusin egg, takk.",et dusin: a dozen. Six eggs.,scenario;mengde,
+u15-014,15,card,"A packet of butter, please.","En pakke smør, takk.",,,"En pakke smør, takk.",en pakke: a packet.,scenario;mengde,
+u15-015,15,card,"A tin of tomatoes, please.","En boks tomater, takk.",,,"En boks tomater, takk.",en boks: a tin or can.,scenario;mengde,
+u15-016,15,card,"A bottle of olive oil, please.","En flaske olivenolje, takk.",,,"En flaske olivenolje, takk.",en flaske: a bottle.,scenario;mengde,
+u15-017,15,listen,Listen. What do you hear?,"Et halvt kilo tomater, takk.","Et halvt dusin egg, takk.|Et halvt kilo tomater, takk.|En pakke smør, takk.",,"Et halvt kilo tomater, takk.",,scenario;mengde,"Half a kilo of tomatoes, please."
+u15-018,15,choice,Which is correct? (Half a kilo of tomatoes),Et halvt kilo tomater,Et halv kilo tomater|Et halvt kilo tomater|En halvt kilo tomater,,Et halvt kilo tomater,et kilo is neuter: et halvt kilo.,scenario;mengde,Half a kilo of tomatoes
+u15-019,15,order,"Half a dozen eggs, please.","Et halvt dusin egg, takk.",,Et|halvt|dusin|egg|takk,"Et halvt dusin egg, takk.",,scenario;mengde,"Half a dozen eggs, please."
+u15-020,15,card,How much would you like?,Hvor mye vil du ha?,,,Hvor mye vil du ha?,A question the shop assistant may ask.,scenario;mengde,
+u15-021,15,card,I only need a little.,Jeg trenger bare litt.,,,Jeg trenger bare litt.,å trenge: to need.,scenario;mengde,
+u15-022,15,card,We buy fruit at the market.,Vi kjøper frukt på torget.,,,Vi kjøper frukt på torget.,et torg becomes torget: the market square.,scenario;torg,
+u15-023,15,card,Are the strawberries fresh?,Er jordbærene ferske?,,,Er jordbærene ferske?,"et jordbær, jordbærene. Plural adjective: ferske.",scenario;torg,
+u15-024,15,listen,Listen. Choose the best reply.,"Ja, de er plukket i dag.","Ja, de er plukket i dag.|Nei, jeg har feber.|Jeg tar laksen.",,Er jordbærene ferske?,A good answer from the seller.,scenario;torg,"Er jordbærene ferske? = Are the strawberries fresh? → Ja, de er plukket i dag. = Yes, they were picked today."
+u15-025,15,card,The apples are sweet and juicy.,Eplene er søte og saftige.,,,Eplene er søte og saftige.,"et eple, eplene. Plural adjectives: søte, saftige.",scenario;torg,
+u15-026,15,card,Do you have fresh fish today?,Har dere fersk fisk i dag?,,,Har dere fersk fisk i dag?,en fisk: fersk fisk.,scenario;torg,
+u15-027,15,card,I would like a piece of salmon.,Jeg vil gjerne ha et stykke laks.,,,Jeg vil gjerne ha et stykke laks.,et stykke: a piece.,scenario;torg,
+u15-028,15,card,This bread is freshly baked.,Dette brødet er nybakt.,,,Dette brødet er nybakt.,nybakt: freshly baked.,scenario;torg,
+u15-029,15,order,Are the strawberries fresh?,Er jordbærene ferske?,,Er|jordbærene|ferske,Er jordbærene ferske?,,scenario;torg,Are the strawberries fresh?
+u15-030,15,card,The vegetables look fresh.,Grønnsakene ser ferske ut.,,,Grønnsakene ser ferske ut.,"en grønnsak, grønnsakene. å se ... ut: to look.",scenario;torg,
+u15-031,15,card,How much is it per kilo?,Hva koster kiloen?,,,Hva koster kiloen?,en kilo becomes kiloen: the kilo. Literally 'what does the kilo cost?'.,scenario;vekt,
+u15-032,15,listen,Listen. What do you hear?,Hva koster kiloen?,Hva koster kiloen?|Hva koster posen?|Hva koster brødet?,,Hva koster kiloen?,,scenario;vekt,How much is it per kilo?
+u15-033,15,card,Can you weigh these apples?,Kan du veie disse eplene?,,,Kan du veie disse eplene?,å veie: to weigh.,scenario;vekt,
+u15-034,15,card,The strawberries cost sixty kroner a kilo.,Jordbærene koster seksti kroner kiloen.,,,Jordbærene koster seksti kroner kiloen.,'kiloen' at the end means 'per kilo'.,scenario;vekt,
+u15-035,15,card,That is a little too much.,Det er litt for mye.,,,Det er litt for mye.,Useful when the scale shows more than you wanted.,scenario;vekt,
+u15-036,15,listen,Listen. Choose the best reply.,Førti kroner kiloen.,Førti kroner kiloen.|Jeg er vegetarianer.|Ha det bra.,,Hva koster kiloen?,,scenario;vekt,Hva koster kiloen? = How much is it per kilo? → Førti kroner kiloen. = Forty kroner a kilo.
+u15-037,15,order,Can you weigh these apples?,Kan du veie disse eplene?,,Kan|du|veie|disse eplene,Kan du veie disse eplene?,,scenario;vekt,Can you weigh these apples?
+u15-038,15,card,Are the carrots on offer this week?,Er gulrøttene på tilbud denne uka?,,,Er gulrøttene på tilbud denne uka?,"ei gulrot, gulrøttene: the carrots.",scenario;tilbud,
+u15-039,15,card,"Can I have the receipt, please?","Kan jeg få kvitteringen, er du snill?",,,"Kan jeg få kvitteringen, er du snill?",en kvittering becomes kvitteringen: the receipt. er du snill: please.,scenario;kasse,
+u15-040,15,card,Do you need a bag?,Trenger du pose?,,,Trenger du pose?,What the cashier often asks. No article before pose here.,scenario;kasse,
+u15-041,15,listen,Listen. Choose the best reply.,"Nei takk, jeg har med egen pose.","Nei takk, jeg har med egen pose.|Ja, jeg har feber.|Hvor er torget?",,Trenger du pose?,,scenario;kasse,"Trenger du pose? = Do you need a bag? → Nei takk, jeg har med egen pose. = No thanks, I have my own bag."
+u15-042,15,card,Where can I return the bottles?,Hvor kan jeg pante flaskene?,,,Hvor kan jeg pante flaskene?,"å pante: to return bottles and cans for the deposit (pant). en flaske, flaskene.",scenario;kasse,
+u15-043,15,choice,Which is correct? (Where can I find the milk?),Hvor finner jeg melken?,Hvor finner jeg melken?|Hvor jeg finner melken?|Hvor finner melken jeg?,,Hvor finner jeg melken?,The verb is in second position: Hvor finner jeg ...?,scenario;finne;check,Where can I find the milk?
+u15-044,15,listen,Listen. Choose the best reply.,"Et halvt kilo, takk.","Et halvt kilo, takk.|Jeg har feber.|Brødet er bakerst i butikken.",,Hvor mye vil du ha?,,scenario;mengde;check,"Hvor mye vil du ha? = How much would you like? → Et halvt kilo, takk. = Half a kilo, please."
+u15-045,15,order,"Half a kilo of tomatoes, please.","Et halvt kilo tomater, takk.",,Et|halvt|kilo|tomater|takk,"Et halvt kilo tomater, takk.",,scenario;mengde;check,"Half a kilo of tomatoes, please."
+u15-046,15,order,How much is it per kilo?,Hva koster kiloen?,,Hva|koster|kiloen,Hva koster kiloen?,,scenario;vekt;check,How much is it per kilo?
+u15-047,15,listen,Listen. Choose the best reply.,"Ja, de er på tilbud.","Ja, de er på tilbud.|Nei takk, jeg har med egen pose.|Jeg leter etter risen.",,Er gulrøttene på tilbud denne uka?,,scenario;tilbud;check,"Er gulrøttene på tilbud denne uka? = Are the carrots on offer this week? → Ja, de er på tilbud. = Yes, they are on offer."
+u15-048,15,order,Do you have fresh fish today?,Har dere fersk fisk i dag?,,Har|dere|fersk fisk|i dag,Har dere fersk fisk i dag?,,scenario;torg;check,Do you have fresh fish today?
+u15-049,15,choice,Which is correct? (Do you need a bag?),Trenger du pose?,Trenger du pose?|Du trenger pose?|Trenger pose du?,,Trenger du pose?,A yes/no question starts with the verb.,scenario;kasse;check,Do you need a bag?
+u15-050,15,order,Where can I return the bottles?,Hvor kan jeg pante flaskene?,,Hvor|kan|jeg|pante|flaskene,Hvor kan jeg pante flaskene?,å pante: to return bottles and cans for the deposit (pant).,scenario;kasse;check,Where can I return the bottles?

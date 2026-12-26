@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 26 December 2026 (Lisbon time). Added Unit 14, Restaurant, food & drinks (50 items; total 1015 items across units, placement and side decks).
+Last updated: 26 December 2026 (Lisbon time). Added Unit 15, Supermarket & market (50 items; total 1065 items across units, placement and side decks).
 
 App: Xana approved starting the app on 22 Dec (Christmas sprint).
 
@@ -22,9 +22,13 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 - [x] 12. Everyday scenarios: café, shop, transport, small talk at work, phone, doctor (50 items)
 - [x] 13. Meeting people: greeting someone new, where you are from and live, asking about the other person, family (50 items)
 - [x] 14. Restaurant, food & drinks: booking a table and ordering, dish contents and allergies, drinks and preferences, the bill and paying (50 items)
+- [x] 15. Supermarket & market: finding things, quantities, the fresh market, weighing and price per kilo, offers, bags and paying at the till (50 items)
 - [x] Placement test (26 items, 2 to 3 per unit, units 1 to 12)
 
 ## Scenario units (26 Dec 2026)
+
+- [x] Added Unit 15, Supermarket & market (50 items: 42 practice + 8 check; 30 cards, 9 listen incl. 6 reply drills, 3 choice, 8 order). Sub-scenarios: finding things (11), quantities (13), the fresh market (10), weighing and price per kilo (8), offers, bags and paying at the till (8). Passing the Unit 14 check (6/8) unlocks it.
+- [x] Rebuilt `app/fem-minutter.html` and `app/version.json`; both validators pass and headless Chrome shows 0 console errors.
 
 - [x] Added Unit 14, Restaurant, food & drinks (50 items: 42 practice + 8 check; 32 cards, 8 listen incl. 5 reply drills, 3 choice, 7 order). Sub-scenarios: booking a table and ordering food (13), dish contents and allergies (11), drinks and preferences (19), the bill and paying (7). Passing the Unit 13 check (6/8) unlocks it.
 - [x] Rebuilt `app/fem-minutter.html` and `app/version.json`; both validators pass and headless Chrome shows 0 console errors.
@@ -95,7 +99,7 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 ## Backlog / feedback
 
 - (No open user-reported issues as of 25 December 2026.)
-- Next candidates: more scenario units after Unit 14 (supermarket and market; work, hobbies, routine, plans and weather; pets) and deepen Units 1 and 2 (50 items each).
+- Next candidates: more scenario units after Unit 15 (work, hobbies, routine, plans and weather; pets; home; city and directions; services; emergencies and pharmacy) and deepen Units 1 and 2 (50 items each).
 
 ## Running card totals
 
@@ -105,9 +109,10 @@ Units 1 to 6 are the A1 core. Units 7 to 11 take it to A2. Unit 12 practises eve
 | Units 7 to 12 | 381 |
 | Unit 13 | 50 |
 | Unit 14 | 50 |
+| Unit 15 | 50 |
 | Placement | 26 |
 | Side decks | 150 |
-| **Total** | **1015** |
+| **Total** | **1065** |
 
 All prior `verify` flags were resolved on 22 December 2026 (see `docs/REVIEW_NB.md`).
 

@@ -144,5 +144,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 15,
+    "slug": "supermarket_market",
+    "title_en": "Supermarket & market",
+    "title_nb": "På butikken",
+    "file": "u15_supermarket_market.csv",
+    "goal_en": "Find things in a supermarket, ask for quantities, buy fresh food at the market, ask the price per kilo, and pay at the till, including bags, receipts and bottle deposits.",
+    "side_decks": [
+      "false_friends.csv"
+    ]
   }
 ]
