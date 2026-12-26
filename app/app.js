@@ -1506,7 +1506,7 @@
       numbers = ' · <strong>1–4</strong> pick an answer';
       if (item.type === "listen") numbers += ' or grade';
     }
-    return '<div class="kbd-hint">Keyboard shortcuts: <strong>R</strong> replay audio' + numbers + ' · <strong>Enter</strong> reveal or next</div>';
+    return '<div class="kbd-hint">Keyboard shortcuts: <strong>R</strong> replay audio' + numbers + ' · <strong>Enter</strong> ' + ((item.type === "card" || item.type === "listen") ? 'reveal, then Good' : 'reveal or next') + '</div>';
   }
 
   function renderSelfGradeRow() {
@@ -2313,9 +2313,11 @@
       const nextBtn = document.getElementById("btn-next-item") || document.getElementById("btn-pl-next");
       const revealBtn = document.getElementById("btn-reveal");
       const checkOrder = document.getElementById("btn-check-order");
+      const goodBtn = document.querySelector('[data-grade="good"]');
       if (nextBtn) nextBtn.click();
       else if (revealBtn) revealBtn.click();
       else if (checkOrder && !checkOrder.disabled) checkOrder.click();
+      else if (goodBtn) goodBtn.click();
     } else if (["1", "2", "3", "4"].includes(key)) {
       const idx = Number(key) - 1;
       const gradeBtns = document.querySelectorAll("[data-grade]");
