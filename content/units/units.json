@@ -199,5 +199,16 @@
     "side_decks": [
       "false_friends.csv"
     ]
+  },
+  {
+    "unit": 20,
+    "slug": "services_bank_post",
+    "title_en": "Services: bank & post office",
+    "title_nb": "Bank og post",
+    "file": "u20_services_bank_post.csv",
+    "goal_en": "Open a bank account and show ID, use your bank card, cash machine and Vipps, transfer money and pay bills, send and collect parcels at the post office, and take a queue ticket or book an appointment.",
+    "side_decks": [
+      "numbers.csv"
+    ]
   }
 ]
